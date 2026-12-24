@@ -1,0 +1,422 @@
+{
+ "updated": "2026-12-24T15:06:46+00:00",
+ "assets": [
+  {
+   "key": "in_eq",
+   "label": "Indian equity",
+   "symbol": "^NSEI",
+   "mom": 80,
+   "fit": 47,
+   "r1m": -0.27,
+   "r3m": 9.61,
+   "r6m": 5.09,
+   "r1y": -3.3,
+   "vol": 15.6,
+   "trend": "up",
+   "cmf": 0.043,
+   "obv": 0.11,
+   "fit_parts": [
+    {
+     "factor": "India risk appetite",
+     "effect": 0.22,
+     "weight": 0.4,
+     "inverse": false
+    },
+    {
+     "factor": "Weaker dollar",
+     "effect": -0.87,
+     "weight": 0.15,
+     "inverse": false
+    },
+    {
+     "factor": "Cheaper crude",
+     "effect": 0.33,
+     "weight": 0.15,
+     "inverse": false
+    },
+    {
+     "factor": "Stronger rupee",
+     "effect": 0.06,
+     "weight": 0.15,
+     "inverse": false
+    },
+    {
+     "factor": "India news",
+     "effect": -0.45,
+     "weight": 0.15,
+     "inverse": false
+    }
+   ],
+   "flow_symbol": "NIFTYBEES.NS",
+   "flow": "flat",
+   "score": 65,
+   "stance": "Overweight",
+   "base": 35,
+   "tilt": 40.4,
+   "chg7": null,
+   "euphoria": {
+    "score": 24.7,
+    "level": "Calm",
+    "alert": null,
+    "policy": "info",
+    "note": "Backtest: here a high reading has meant a strong trend, not a top - information only."
+   }
+  },
+  {
+   "key": "fd",
+   "label": "Bank fixed deposits",
+   "symbol": null,
+   "mom": 62,
+   "fit": 42,
+   "r1m": 0.54,
+   "r3m": 1.62,
+   "r6m": 3.25,
+   "r1y": 6.5,
+   "vol": 0,
+   "trend": "flat",
+   "flow": null,
+   "fit_parts": [
+    {
+     "factor": "Real FD rate (FD \u2212 India CPI)",
+     "effect": 0.62,
+     "weight": 0.5,
+     "inverse": false
+    },
+    {
+     "factor": "Risk-off (safety demand)",
+     "effect": -0.2,
+     "weight": 0.5,
+     "inverse": true
+    }
+   ],
+   "note": "FD at 6.5% vs India CPI 4.0% (edit in gmd/config.py)",
+   "score": 53,
+   "stance": "Neutral",
+   "base": 20,
+   "tilt": 20.7,
+   "chg7": null
+  },
+  {
+   "key": "us_eq",
+   "label": "US equity",
+   "symbol": "SPY",
+   "mom": 41,
+   "fit": 52,
+   "r1m": 2.78,
+   "r3m": -6.96,
+   "r6m": -0.98,
+   "r1y": 11.08,
+   "vol": 22.8,
+   "trend": "down",
+   "cmf": 0.162,
+   "obv": 0.28,
+   "fit_parts": [
+    {
+     "factor": "Global risk appetite",
+     "effect": 0.18,
+     "weight": 0.35,
+     "inverse": false
+    },
+    {
+     "factor": "Falling US yields",
+     "effect": -0.25,
+     "weight": 0.2,
+     "inverse": false
+    },
+    {
+     "factor": "Fed liquidity",
+     "effect": 0.02,
+     "weight": 0.15,
+     "inverse": false
+    },
+    {
+     "factor": "US equity news",
+     "effect": 0.2,
+     "weight": 0.2,
+     "inverse": false
+    },
+    {
+     "factor": "Stronger rupee",
+     "effect": -0.06,
+     "weight": 0.1,
+     "inverse": true
+    }
+   ],
+   "flow_symbol": "SPY",
+   "flow": "in",
+   "score": 46,
+   "stance": "Neutral",
+   "base": 15,
+   "tilt": 14.5,
+   "chg7": null,
+   "euphoria": {
+    "score": 7.6,
+    "level": "Calm",
+    "alert": null,
+    "policy": "info",
+    "note": "Backtest: here a high reading has meant a strong trend, not a top (2022 and 2025 tops were macro-driven) - information only."
+   }
+  },
+  {
+   "key": "crypto",
+   "label": "Crypto",
+   "symbol": "BTC-USD",
+   "mom": 24,
+   "fit": 43,
+   "r1m": -17.62,
+   "r3m": -43.64,
+   "r6m": -18.88,
+   "r1y": -41.68,
+   "vol": 71.0,
+   "trend": "down",
+   "cmf": 0.06,
+   "obv": -0.02,
+   "fit_parts": [
+    {
+     "factor": "Global risk appetite",
+     "effect": 0.18,
+     "weight": 0.3,
+     "inverse": false
+    },
+    {
+     "factor": "Fed liquidity",
+     "effect": 0.02,
+     "weight": 0.2,
+     "inverse": false
+    },
+    {
+     "factor": "Weaker dollar",
+     "effect": -0.87,
+     "weight": 0.2,
+     "inverse": false
+    },
+    {
+     "factor": "Falling US yields",
+     "effect": -0.25,
+     "weight": 0.1,
+     "inverse": false
+    },
+    {
+     "factor": "Crypto news",
+     "effect": -0.01,
+     "weight": 0.2,
+     "inverse": false
+    }
+   ],
+   "flow_symbol": "BTC-USD",
+   "flow": "flat",
+   "score": 33,
+   "stance": "Underweight",
+   "base": 8,
+   "tilt": 6.7,
+   "chg7": null,
+   "euphoria": {
+    "score": 2.1,
+    "level": "Calm",
+    "alert": null,
+    "policy": "crack",
+    "note": "Backtest 2014-2026: when the meter had been 60+ and Bitcoin then closed below its 50-day average, it was lower 90 days later 70% of the time and fell 25%+ in 41% of cases (e.g. 27 Dec 2024, 7 Jan 2025)."
+   }
+  },
+  {
+   "key": "gold",
+   "label": "Gold",
+   "symbol": "GC=F",
+   "mom": 28,
+   "fit": 35,
+   "r1m": 2.45,
+   "r3m": -17.97,
+   "r6m": -11.27,
+   "r1y": -15.88,
+   "vol": 26.5,
+   "trend": "down",
+   "cmf": 0.11,
+   "obv": 0.01,
+   "fit_parts": [
+    {
+     "factor": "Falling real yields",
+     "effect": -0.3,
+     "weight": 0.3,
+     "inverse": false
+    },
+    {
+     "factor": "Weaker dollar",
+     "effect": -0.87,
+     "weight": 0.25,
+     "inverse": false
+    },
+    {
+     "factor": "Global risk appetite",
+     "effect": -0.18,
+     "weight": 0.15,
+     "inverse": true
+    },
+    {
+     "factor": "Gold news",
+     "effect": 0.16,
+     "weight": 0.15,
+     "inverse": false
+    },
+    {
+     "factor": "Rising inflation",
+     "effect": 0.03,
+     "weight": 0.15,
+     "inverse": false
+    }
+   ],
+   "flow_symbol": "GLD",
+   "flow": "in",
+   "score": 31,
+   "stance": "Underweight",
+   "base": 12,
+   "tilt": 9.8,
+   "chg7": null,
+   "euphoria": {
+    "score": 0.0,
+    "level": "Calm",
+    "alert": null,
+    "policy": "info",
+    "note": "Backtest: here a high reading has meant a strong trend, not a top - shown for information only."
+   }
+  },
+  {
+   "key": "silver",
+   "label": "Silver",
+   "symbol": "SI=F",
+   "mom": 22,
+   "fit": 42,
+   "r1m": 4.83,
+   "r3m": -34.94,
+   "r6m": -27.92,
+   "r1y": -37.55,
+   "vol": 47.8,
+   "trend": "down",
+   "cmf": 0.05,
+   "obv": 0.15,
+   "fit_parts": [
+    {
+     "factor": "Falling real yields",
+     "effect": -0.3,
+     "weight": 0.2,
+     "inverse": false
+    },
+    {
+     "factor": "Weaker dollar",
+     "effect": -0.87,
+     "weight": 0.2,
+     "inverse": false
+    },
+    {
+     "factor": "Growth (copper/gold)",
+     "effect": 0.08,
+     "weight": 0.2,
+     "inverse": false
+    },
+    {
+     "factor": "Silver news",
+     "effect": 0.12,
+     "weight": 0.2,
+     "inverse": false
+    },
+    {
+     "factor": "Global risk appetite",
+     "effect": 0.18,
+     "weight": 0.2,
+     "inverse": false
+    }
+   ],
+   "flow_symbol": "SLV",
+   "flow": "flat",
+   "score": 31,
+   "stance": "Underweight",
+   "base": 5,
+   "tilt": 4.1,
+   "chg7": null,
+   "euphoria": {
+    "score": 0.0,
+    "level": "Calm",
+    "alert": null,
+    "policy": "euphoric",
+    "note": "Backtest 2000-2026: at 80+ silver was lower 90 days later 56% of the time; 10 of 12 such episodes saw a 15%+ drop from the next peak."
+   }
+  },
+  {
+   "key": "us_bond",
+   "label": "US bonds",
+   "symbol": "TLT",
+   "mom": 16,
+   "fit": 41,
+   "r1m": -2.2,
+   "r3m": -3.04,
+   "r6m": -10.2,
+   "r1y": -6.02,
+   "vol": 12.4,
+   "trend": "down",
+   "cmf": -0.071,
+   "obv": -0.1,
+   "fit_parts": [
+    {
+     "factor": "Falling US yields",
+     "effect": -0.25,
+     "weight": 0.45,
+     "inverse": false
+    },
+    {
+     "factor": "Global risk appetite",
+     "effect": -0.18,
+     "weight": 0.25,
+     "inverse": true
+    },
+    {
+     "factor": "Rising inflation",
+     "effect": -0.03,
+     "weight": 0.15,
+     "inverse": true
+    },
+    {
+     "factor": "Stronger rupee",
+     "effect": -0.06,
+     "weight": 0.15,
+     "inverse": true
+    }
+   ],
+   "flow_symbol": "TLT",
+   "flow": "flat",
+   "score": 27,
+   "stance": "Underweight",
+   "base": 5,
+   "tilt": 3.9,
+   "chg7": null
+  }
+ ],
+ "factors": {
+  "Global risk appetite": 0.18,
+  "India risk appetite": 0.22,
+  "Weaker dollar": -0.87,
+  "Falling US yields": -0.25,
+  "Falling real yields": -0.3,
+  "Fed liquidity": 0.02,
+  "Cheaper crude": 0.33,
+  "Stronger rupee": 0.06,
+  "Rising inflation": 0.03,
+  "Growth (copper/gold)": 0.08,
+  "US equity news": 0.2,
+  "India news": -0.45,
+  "Gold news": 0.16,
+  "Silver news": 0.12,
+  "Crypto news": -0.01
+ },
+ "regime": {
+  "global": "Neutral",
+  "india": "Risk-on",
+  "overall": "Risk-on"
+ },
+ "scores": {
+  "global": 18,
+  "india": 22,
+  "overall": 20
+ },
+ "history": [],
+ "fd_rate": 6.5,
+ "india_cpi": 4.0
+}

@@ -1,0 +1,129 @@
+{
+ "days": {
+  "2026-12-24": {
+   "global": 18,
+   "india": 22,
+   "overall": 20,
+   "assets": {
+    "in_eq": 65,
+    "fd": 53,
+    "us_eq": 46,
+    "crypto": 33,
+    "gold": 31,
+    "silver": 31,
+    "us_bond": 27
+   },
+   "news": {
+    "risk": {
+     "score": -5.1,
+     "n": 499,
+     "pos": 94,
+     "neg": 125
+    },
+    "fed": {
+     "score": -44.0,
+     "n": 50,
+     "pos": 1,
+     "neg": 29
+    },
+    "us_eq": {
+     "score": 11.8,
+     "n": 83,
+     "pos": 30,
+     "neg": 13
+    },
+    "in_eq": {
+     "score": -27.0,
+     "n": 72,
+     "pos": 12,
+     "neg": 38
+    },
+    "bonds": {
+     "score": 0.6,
+     "n": 15,
+     "pos": 2,
+     "neg": 1
+    },
+    "dollar": {
+     "score": -18.7,
+     "n": 15,
+     "pos": 2,
+     "neg": 7
+    },
+    "gold": {
+     "score": 9.8,
+     "n": 67,
+     "pos": 14,
+     "neg": 6
+    },
+    "silver": {
+     "score": 7.5,
+     "n": 41,
+     "pos": 10,
+     "neg": 5
+    },
+    "copper": {
+     "score": -1.2,
+     "n": 37,
+     "pos": 5,
+     "neg": 6
+    },
+    "aluminium": {
+     "score": -0.2,
+     "n": 35,
+     "pos": 11,
+     "neg": 7
+    },
+    "steel": {
+     "score": 9.3,
+     "n": 35,
+     "pos": 10,
+     "neg": 5
+    },
+    "oil": {
+     "score": -6.4,
+     "n": 58,
+     "pos": 15,
+     "neg": 23
+    },
+    "crypto": {
+     "score": -0.7,
+     "n": 31,
+     "pos": 7,
+     "neg": 5
+    },
+    "macro": {
+     "score": -23.3,
+     "n": 50,
+     "pos": 10,
+     "neg": 24
+    },
+    "oil_px": {
+     "score": -5.2,
+     "n": 58,
+     "pos": 6,
+     "neg": 10
+    }
+   },
+   "euphoria": {
+    "crypto": 2.1,
+    "gold": 0.0,
+    "silver": 0.0,
+    "copper": 0.0,
+    "us_eq": 7.6,
+    "in_eq": 24.7
+   },
+   "btc_dom": 54.25,
+   "fng": 13
+  }
+ },
+ "fii": {
+  "2026-12-24": {
+   "fii": -1855.15,
+   "dii": 2211.2
+  }
+ },
+ "in10y": {
+  "2026-12-24": 7.268
+ }
+}

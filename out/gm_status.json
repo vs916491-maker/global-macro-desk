@@ -1,0 +1,62 @@
+{
+ "hourly": {
+  "at": "2026-12-24T15:06:28+00:00",
+  "record_crypto": {
+   "open": 0,
+   "closed_now": 0,
+   "filled_now": 0,
+   "logged_now": 4,
+   "at": "2026-12-24T15:07:04+00:00"
+  },
+  "record_commod": {
+   "open": 0,
+   "closed_now": 0,
+   "filled_now": 0,
+   "logged_now": 0,
+   "at": "2026-12-24T15:07:04+00:00"
+  },
+  "my_trades": {
+   "open": 0,
+   "closed_now": 0
+  },
+  "problems": [
+   "News feed CoinDesk: HTTP 429 (rate limit)",
+   "Yahoo: no 1d candles for 6 of 50 symbols (CC-USD, VVV-USD, RAIN-USD, MORPHO-USD, PUMP-USD, ASTER-USD)",
+   "Yahoo: no 1h candles for 6 of 50 symbols (CC-USD, VVV-USD, RAIN-USD, MORPHO-USD, PUMP-USD, ASTER-USD)"
+  ],
+  "finished": "2026-12-24T15:07:04+00:00",
+  "counts": {
+   "quotes": 25,
+   "news": 250,
+   "coins": 44,
+   "ideas_crypto": {
+    "swing": 6,
+    "positional": 0
+   },
+   "ideas_commod": {
+    "swing": 0,
+    "positional": 0
+   }
+  }
+ },
+ "us": {
+  "at": "2026-12-24T15:07:04+00:00",
+  "record_us": {
+   "open": 0,
+   "closed_now": 0,
+   "filled_now": 0,
+   "logged_now": 19,
+   "at": "2026-12-24T15:07:21+00:00"
+  },
+  "counts": {
+   "universe": 503,
+   "scanned": 497,
+   "ideas": {
+    "swing": 37,
+    "positional": 28
+   }
+  },
+  "problems": [],
+  "finished": "2026-12-24T15:07:21+00:00"
+ }
+}
