@@ -19,6 +19,7 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
+from . import config as C
 from . import sources, store
 from .run import get_doc, recently
 
@@ -194,6 +195,43 @@ SCHEMA = """Return JSON:
 Give an "ideas" entry for every idea provided (empty list if none)."""
 
 
+LT_SCHEMA = """Below are large US companies that a rule-based screen ranked for long-term holding.
+For each, write "why" (1 sentence: what the business does and why the numbers put it in focus) and "risk"
+(1 sentence: the main long-term risk to the business or its valuation). Use only the numbers given; no news,
+forecasts, price targets or buy/sell calls. Return JSON: {"notes": [{"symbol": "", "why": "", "risk": ""}]}"""
+
+
+def longterm_due(old: dict, symbols: set[str], now: datetime) -> bool:
+    """Weekly, or sooner when 4 or more companies on the list have no note yet."""
+    at = old.get("updated")
+    if not at or now - datetime.fromisoformat(at) >= timedelta(days=C.LT_AI_DAYS):
+        return True
+    return len(symbols - set(old.get("notes") or {})) >= 4
+
+
+def longterm_notes(db, key: str, models: list[str], us: dict):
+    """Text only: never changes the ranking. Any failure leaves the old notes in place."""
+    top = ((us or {}).get("longterm") or {}).get("top") or []
+    now = datetime.now(timezone.utc)
+    if not top or not longterm_due(get_doc(db, "gm_longterm_ai") or {}, {x["symbol"] for x in top}, now):
+        return
+    data = [{k: x.get(k) for k in ("symbol", "name", "sector", "score", "parts", "pe", "peg", "roe", "op_margin",
+                                   "rev_g", "eps_g", "perf_y", "perf_5y", "from_high", "warns")} for x in top]
+    try:
+        res, model = gemini(key, models, LT_SCHEMA + "\n\nDATA:\n" + json.dumps(data, separators=(",", ":")), SYSTEM)
+        allowed, removed = allowed_numbers(data), []
+        notes = {}
+        for n in res.get("notes") or []:
+            sym = n.get("symbol")
+            if sym in {x["symbol"] for x in top}:
+                notes[sym] = {k: clean_text(n.get(k) or "", allowed, removed) for k in ("why", "risk")}
+        if notes:
+            db.put_doc("gm_longterm_ai", {"updated": now.isoformat(timespec="seconds"), "model": model, "notes": notes})
+            print(f"long-term notes saved for {len(notes)} companies ({len(removed)} sentence(s) dropped)")
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::long-term notes not made: {str(e)[:200]}")
+
+
 # ---------------------------------------------------------------- number check
 NUM = re.compile(r"(?<![\w.])[-+−]?\d[\d,]*(?:\.\d+)?")
 
@@ -306,6 +344,7 @@ def main():
                 "ideas": {x.get("id"): x for x in (res.get("ideas") or []) if x.get("id")},
                 "removed": removed, "inputs": {"headlines": len(inp["headlines"]), "ideas": len(inp["ideas"])}})
     db.put_doc("gm_ai", out)
+    longterm_notes(db, key, pick_model(key), docs.get("gm_us"))
     print(f"AI view saved with {model}; {len(out['ideas'])} idea comments; {len(removed)} sentence(s) dropped for unverified numbers")
     for s in removed:
         print("  dropped:", s)

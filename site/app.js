@@ -127,7 +127,7 @@ function chartBtn(tv, interval = "D") {
   const sym = tvSym(tv);
   if (!sym) return null;
   return h("a", { class: "chart-btn", href: `https://www.tradingview.com/chart/?symbol=${encodeURIComponent(sym)}&interval=${interval}`,
-    target: "_blank", rel: "noopener", title: `Open ${sym} chart on TradingView (${interval === "240" ? "4-hour" : "daily"})`,
+    target: "_blank", rel: "noopener", title: `Open ${sym} chart on TradingView (${interval === "240" ? "4-hour" : interval === "W" ? "weekly" : "daily"})`,
     "aria-label": `Open ${sym} chart` }, CHART_ICON(), "Chart");
 }
 function CHART_ICON() {
@@ -643,6 +643,43 @@ async function viewCommod(app) {
       h("div", { class: "filters" }, viewSeg()), ideasBlock(v, state.view === "swing" ? "240" : "D", "No setup on the latest completed candles for gold, silver, copper, Brent, aluminium or steel. Use the direction score and trends above until one forms.", "commodities")));
 }
 
+// Long-term ideas (his request, 24 Dec 2026): gm_us.longterm from gmd/longterm.py; AI text from gm_longterm_ai
+function longTermSection(lt, notes) {
+  const title = "Long-term ideas · large and mega caps";
+  if (!lt || !(lt.top || []).length) return section(title, null, h("p", { class: "empty" }, "The list appears after the next daily US scan."));
+  const num = (v, d = 0, unit = "") => (isNum(v) ? `${v.toFixed(d)}${unit}` : "–");
+  const stockCell = (r) => h("span", { class: "name" }, r.symbol, " ", chartBtn(r.symbol, "W"), h("small", null, `${r.name} · ${r.sector}`));
+  const cols = [
+    { k: "symbol", label: "Company", l: true, fmt: stockCell },
+    { k: "score", label: "Score", fmt: (r) => meterBar(r.score) },
+    ...[["quality", "Quality"], ["growth", "Growth"], ["value", "Value"], ["trend", "Trend"]].map(([k, l]) =>
+      ({ k, label: l, sort: (r) => r.parts[k], fmt: (r) => num(r.parts[k]) })),
+    { k: "mcap", label: "Size", fmt: (r) => big(r.mcap) },
+    { k: "pe", label: "P/E", fmt: (r) => num(r.pe) },
+    { k: "rev_g", label: "Sales 1y", fmt: (r) => h("span", { class: sign(r.rev_g) }, pct(r.rev_g, 0)) },
+    { k: "perf_y", label: "Price 1y", fmt: (r) => h("span", { class: sign(r.perf_y) }, pct(r.perf_y, 0)) },
+    { k: "from_high", label: "From high", fmt: (r) => pct(r.from_high, 0) },
+  ];
+  const card = (r) => {
+    const n = notes[r.symbol] || {};
+    return h("div", { class: "lt-card" },
+      h("div", { class: "lt-head" }, h("strong", null, r.symbol), h("span", null, r.name), h("em", null, `${r.score}`)),
+      r.why.length ? h("p", null, r.why.join(" · ")) : null,
+      n.why ? h("p", null, h("b", null, "AI: "), n.why) : null,
+      n.risk ? h("p", { class: "muted" }, h("b", null, "Risk: "), n.risk) : null,
+      r.warns.length ? h("p", { class: "lt-warn" }, r.warns.join(" · ")) : null);
+  };
+  const themes = (lt.themes || []).map((t) => h("div", { class: "lt-theme" }, h("h3", null, t.name),
+    h("ul", null, t.stocks.map((r) => h("li", null, chartBtn(r.symbol, "W"), h("strong", null, r.symbol), h("span", null, r.name), h("em", null, `${r.score}`))))));
+  return section(title, `Companies to study for 1 year or more, not trade entries. Score 0-100 = quality 35, growth 30, value 20, price trend 15, ranked among ${lt.count} profitable S&P 500 / Nasdaq 100 companies of $50B+. At most 3 per sector.`,
+    lt.stale ? h("p", { class: "note" }, `Company figures could not be refreshed; showing the list of ${when(lt.updated)} IST.`) : null,
+    panel(table("longterm", cols, lt.top)),
+    h("details", { class: "run" }, h("summary", null, "Why each is in focus, and the risk"), h("div", { class: "lt-grid" }, lt.top.map(card))),
+    h("h3", { class: "lt-sub" }, "Themes"),
+    h("p", { class: "note" }, "Hand-picked groups; the best-scoring members of each."),
+    h("div", { class: "lt-grid" }, themes));
+}
+
 // ------------------------------------------------------------------ tab: US equity
 async function viewUS(app) {
   const d = await doc("gm_us");
@@ -663,6 +700,7 @@ async function viewUS(app) {
     { k: "breadth50", label: "Stocks > 50d", fmt: (r) => (isNum(r.breadth50) ? `${r.breadth50}%` : "–") },
   ];
   const idx = (name, x) => (x ? stat(`${name} trend`, `${x.score}/100`, `${x.state} · 3m ${pct(x.m3)} · ${pct(x.from_high)} from high`, x.score >= 60 ? "pos" : x.score < 40 ? "neg" : "") : null);
+  const ltNotes = ((await doc("gm_longterm_ai").catch(() => null)) || {}).notes || {};
   render(app,
     pageHead("US equity", `S&P 500 + Nasdaq 100 (${d.scanned} of ${d.universe} stocks passed the price ≥ $10 and $50M a day liquidity filter). Daily candles up to ${d.asof}.`, d.updated),
     await problemsBanner("us"),
@@ -685,6 +723,7 @@ async function viewUS(app) {
         { k: "entry", label: "Entry", fmt: (r) => px(r.entry) }, { k: "stop", label: "Stop", fmt: (r) => px(r.stop) },
         { k: "target", label: "Target", fmt: (r) => px(r.target) }, { k: "risk_pct", label: "Risk", fmt: (r) => `${r.risk_pct}%` },
       ], v.more))) : null),
+    longTermSection(d.longterm, ltNotes),
     section("Sector money flow", "Rotation vs the S&P 500 (RRG-style): Leading → Weakening → Lagging → Improving. Flow score = 40% relative strength + 30% Chaikin money flow + 30% rotation.",
       panel(table("sectors", secCols, (d.sectors || []).filter((x) => !x.style)))),
     section("Style flow", "Growth, small caps, equal-weight and Dow vs the S&P 500", panel(table("style", secCols.map((c) => (c.k === "name" ? { ...c, label: "Style" } : c)).filter((c) => c.k !== "breadth50"), (d.sectors || []).filter((x) => x.style)))),
@@ -815,7 +854,15 @@ function viewReadme(app) {
       li("Trend score per index (S&P 500 via SPY, Nasdaq 100 via QQQ, Russell 2000 via IWM): 50 + 30 × trend points + 10 for the 3-month move + 10 for distance from the 1-year high."),
       li("Sentiment 0–100: S&P trend 20, Nasdaq trend 10, % of stocks above the 50-day 15 and 200-day 10, new highs vs lows 10, VIX 15, credit spreads 10, US news 10. Below 20 extreme fear … above 80 extreme greed."),
       li("Sector flow score: 40% relative strength vs the S&P (1m + half of 3m), 30% Chaikin money flow (20 days), 30% rotation quadrant (Leading 1, Improving 0.65, Weakening 0.35, Lagging 0). 60+ inflow, below 40 outflow."),
-      li("Earnings dates are not checked: look before you enter.")));
+      li("Earnings dates are not checked: look before you enter.")),
+    blk("US long-term ideas",
+      li("Only S&P 500 and Nasdaq 100 companies worth $50 billion or more that are profitable. Company figures from TradingView, refreshed with the daily US scan. Untested starting weights: no backtest, and not logged in the Track record."),
+      li("Quality 35: return on equity, return on invested capital, operating margin, free cash flow margin, low debt (banks and insurers: return on equity, return on assets, net margin)."),
+      li("Growth 30: sales and earnings per share over the last 12 months, sales over the last financial year."),
+      li("Value 20: price/earnings, EV/EBITDA, price/free cash flow, PEG (banks: price/earnings, price/book, PEG). Lower is better."),
+      li("Price trend 15: above the 200-day average, 1-year and 5-year change, distance from the 1-year high."),
+      li("Each measure is a percentile among the eligible companies. Top 15 with at most 3 per sector; theme lists are hand-picked."),
+      li("The AI note (Gemini, about weekly) is text only and never changes the ranking.")));
 }
 
 // ------------------------------------------------------------------ sign-in and routing
