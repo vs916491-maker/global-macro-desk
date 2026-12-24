@@ -58,6 +58,10 @@ Built 22 Nov 2026. Sister sites: F&O Desk (`fno-desk`), Sector Strength, NSE Fun
 - His choices: daily brief + news reading per asset (with "hype" flag) + For/Against second opinion on ideas; twice a day (pg_cron `gm-ai-brief` 02:55 and 13:25 UTC, `supabase/002_ai_brief.sql`; workflow `ai-brief.yml`); **text only** (never changes scores/ideas/mix).
 - One Gemini call per run (JSON output); model auto-picked from the key's list (newest stable "flash"), fallback gemini-2.5-flash / 2.0-flash. Sends only desk numbers, ~140 headlines, top 20 ideas (no personal data; free-tier inputs may be used by Google). Number check: any sentence with a number not in the data sent is dropped (`removed`). Doc `gm_ai`; idea comments keyed `tab|view|symbol|side|setup`. Needs secret `GEMINI_API_KEY`.
 
+## Long-term ideas (US equity tab, his request 24 Dec 2026)
+- His choices: balanced score (quality and growth first, then valuation and long-term price trend); large and mega caps ($50B+, S&P 500 + Nasdaq 100); Top 15 (max 3 per sector) plus themes; weekly AI note (text only).
+- `gmd/longterm.py` runs inside the daily US job; figures from TradingView's screener (unofficial; previous list kept and marked stale on failure). Stored in `gm_us.longterm`; AI notes in `gm_longterm_ai` (made by `gmd/ai.py` about weekly). Numbers `LT_*` in `gmd/config.py`, theme lists hand-picked there. Untested; not in the Track record.
+
 ## Scheduling
 Supabase pg_cron → `dispatch_repo_workflow('global-macro-desk', …)`: `gm-hourly` at :07 every hour, `gm-us-equity` 21:40 UTC Mon–Fri. GitHub cron is a backup; jobs skip if they ran recently (hourly 40 min, US 5 h). The Vault token must include this repo.
 

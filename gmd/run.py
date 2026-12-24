@@ -15,7 +15,7 @@ import traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import commodities, config as C, crypto, euphoria, flows, macro, mytrades, news, record, sources, store, usequity
+from . import commodities, config as C, crypto, euphoria, flows, longterm, macro, mytrades, news, record, sources, store, usequity
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
@@ -172,6 +172,7 @@ def us(db, force=False):
         doc, frames, uni = res
         st["record_us"] = step("US record", lambda: record.update(
             db, "us", doc["views"]["swing"]["ideas"] + doc["views"]["positional"]["ideas"], frames), st)
+        doc["longterm"] = step("long-term ideas", lambda: longterm.analyse(uni, (get_doc(db, "gm_us") or {}).get("longterm")), st)
         db.put_doc("gm_us", doc)
         if len(uni) >= 300:
             db.put_doc("gm_us_universe", {"list": uni, "at": st["at"]})

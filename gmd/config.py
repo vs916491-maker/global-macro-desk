@@ -127,6 +127,25 @@ US_FALLBACK = ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "AVGO", "TSLA", 
                "DIS", "INTU", "QCOM", "IBM", "GE", "CAT", "TXN", "AMGN", "NOW", "PM", "GS", "ISRG", "UBER",
                "SPGI", "BKNG", "RTX", "HON", "PLTR", "AMAT", "MU", "LRCX", "PANW", "ANET", "KLAC", "CEG"]
 
+# Long-term ideas (large and mega caps). Untested starting values.
+LT_MIN_MCAP = 50e9           # US $
+LT_W = {"quality": 35, "growth": 30, "value": 20, "trend": 15}
+LT_TOP_N = 15
+LT_MAX_PER_SECTOR = 3
+LT_THEME_N = 4
+LT_PE_HIGH = 40              # warn "expensive" from this P/E
+LT_EPS_JUMP = 100            # warn when earnings per share rose this much (%) in a year: may be a cycle peak
+LT_AI_DAYS = 6.5             # AI note on each company is renewed about weekly
+# Hand-picked theme lists (only members that pass the size and profit rules are shown)
+LT_THEMES = {
+    "AI and chips": ["NVDA", "AVGO", "AMD", "MU", "AMAT", "LRCX", "KLAC", "QCOM", "TXN", "ANET"],
+    "Cloud and software": ["MSFT", "GOOGL", "AMZN", "ORCL", "CRM", "NOW", "ADBE", "INTU", "PANW", "PLTR"],
+    "Healthcare": ["LLY", "UNH", "JNJ", "ABBV", "MRK", "TMO", "ABT", "ISRG", "AMGN", "VRTX"],
+    "Consumer": ["AAPL", "COST", "WMT", "PG", "KO", "PEP", "MCD", "HD", "NFLX", "BKNG"],
+    "Banks and payments": ["JPM", "BAC", "WFC", "GS", "MS", "V", "MA", "BLK", "SPGI", "AXP"],
+    "Industry and power": ["GE", "GEV", "CAT", "ETN", "HON", "RTX", "UBER", "CEG", "VST", "LIN"],
+}
+
 # ---------------------------------------------------------------- setups (both views)
 # Swing: 4-hour candles (crypto, commodities) or daily (US); Positional: daily candles + weekly trend.
 VIEWS = {
