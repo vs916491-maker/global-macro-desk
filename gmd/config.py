@@ -134,6 +134,7 @@ LT_TOP_N = 15
 LT_MAX_PER_SECTOR = 3
 LT_THEME_N = 4
 LT_PE_HIGH = 40              # warn "expensive" from this P/E
+LT_EPS_JUMP = 100            # warn when earnings per share rose this much (%) in a year: may be a cycle peak
 LT_AI_DAYS = 6.5             # AI note on each company is renewed about weekly
 # Hand-picked theme lists (only members that pass the size and profit rules are shown)
 LT_THEMES = {

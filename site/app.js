@@ -861,6 +861,7 @@ function viewReadme(app) {
       li("Growth 30: sales and earnings per share over the last 12 months, sales over the last financial year."),
       li("Value 20: price/earnings, EV/EBITDA, price/free cash flow, PEG (banks: price/earnings, price/book, PEG). Lower is better."),
       li("Price trend 15: above the 200-day average, 1-year and 5-year change, distance from the 1-year high."),
+      li("A company whose earnings per share doubled or more in a year is flagged: at a cycle peak, growth looks huge and P/E looks cheap."),
       li("Each measure is a percentile among the eligible companies. Top 15 with at most 3 per sector; theme lists are hand-picked."),
       li("The AI note (Gemini, about weekly) is text only and never changes the ranking.")));
 }

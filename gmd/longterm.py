@@ -171,6 +171,8 @@ def warnings(x: dict) -> list[str]:
     w = []
     if x.get("pe") is not None and x["pe"] >= C.LT_PE_HIGH:
         w.append(f"expensive: P/E {x['pe']:.0f}")
+    if (x.get("eps_g") or 0) >= C.LT_EPS_JUMP:
+        w.append(f"earnings up {x['eps_g']:.0f}% in a year: may not last")
     if x.get("above200") is not None and x["above200"] < 0:
         w.append("below its 200-day average")
     if x.get("from_high") is not None and x["from_high"] <= -25:
