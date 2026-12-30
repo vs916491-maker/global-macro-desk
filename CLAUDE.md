@@ -21,6 +21,7 @@ Built 22 Nov 2026. Sister sites: F&O Desk (`fno-desk`), Sector Strength, NSE Fun
 | Crypto | `gm_crypto` | hourly |
 | Commodities | `gm_commod` | hourly |
 | US equity | `gm_us` (+ `gm_us_universe` cached stock list) | daily after US close |
+| AI news (`#/ainews`) | `gm_ainews` (hourly), `gm_ainews_ai` (Gemini summary, twice a day) | hourly / AI view |
 | Track record | table `gm_ideas` | both |
 | My trades (`#/trades`) | table `gm_trades` (`supabase/003_my_trades.sql`), live prices doc `gm_trade_prices` | hourly |
 | Euphoria meter (on Global macro; tags on Money flow, Crypto, Commodities) | `gm_euphoria` | hourly |
@@ -61,6 +62,12 @@ Built 22 Nov 2026. Sister sites: F&O Desk (`fno-desk`), Sector Strength, NSE Fun
 ## Long-term ideas (US equity tab, his request 24 Dec 2026)
 - His choices: balanced score (quality and growth first, then valuation and long-term price trend); large and mega caps ($50B+, S&P 500 + Nasdaq 100); Top 15 (max 3 per sector) plus themes; weekly AI note (text only).
 - `gmd/longterm.py` runs inside the daily US job; figures from TradingView's screener (unofficial; previous list kept and marked stale on failure). Stored in `gm_us.longterm`; AI notes in `gm_longterm_ai` (made by `gmd/ai.py` about weekly). Numbers `LT_*` in `gmd/config.py`, theme lists hand-picked there. Untested; not in the Track record.
+
+## AI news tab (his request, 30 Dec 2026: "recent developments related to AI, AI cybersecurity, any other AI news which can impact the market")
+- `gmd/ainews.py` in the hourly job: 17 free feeds, AI headlines only, 4 days, same story from several outlets = one row, 6 topics, tickers and "could affect" groups from headline words. **Never feeds the news tone, scores or ideas** (own doc, own feeds).
+- Impact points in `IMPACT` (High 50+, Medium 20+; how much it could matter, not direction). Untested starting values, tuned on one day of live headlines. The list opens on Medium and high. Change the text in `viewReadme` when the points change.
+- Gemini summary: `ainews_digest()` in `gmd/ai.py`, one extra call per AI view run, headlines only, same number check; a failure keeps the previous summary.
+- Rules check: `python tests/ainews_check.py`.
 
 ## Scheduling
 Supabase pg_cron → `dispatch_repo_workflow('global-macro-desk', …)`: `gm-hourly` at :07 every hour, `gm-us-equity` 21:40 UTC Mon–Fri. GitHub cron is a backup; jobs skip if they ran recently (hourly 40 min, US 5 h). The Vault token must include this repo.

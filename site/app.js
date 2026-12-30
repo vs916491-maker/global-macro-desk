@@ -744,11 +744,11 @@ function aiStory(it, d, big) {
   const tone = it.risk > 0.15 ? ["pos", "positive tone"] : it.risk < -0.15 ? ["neg", "negative tone"] : ["muted", "neutral tone"];
   return h(big ? "div" : "li", { class: big ? "an-card" : null },
     h("div", { class: "an-line" }, h("span", { class: `an-lvl ${LV[it.level] || "low"}` }, `${it.level} impact`),
-      h("span", { class: "muted" }, (it.cats || []).map((c) => cn[c]).filter(Boolean).join(", ") || "General AI")),
+      h("span", { class: "muted" }, (it.cats || []).map((c) => cn[c]).filter(Boolean).join(" · ") || "General AI")),
     h("a", { class: "an-title", href: httpLink(it.link), target: "_blank", rel: "noopener" }, it.title),
     h("div", { class: "meta" }, `${it.source}${it.n > 1 ? ` + ${it.n - 1} more` : ""} · ${ago(it.ts)}`, tone[0] === "muted" ? null : [" · ", h("span", { class: `tone ${tone[0]}` }, tone[1])]),
     (it.groups || []).length || (it.tickers || []).length ? h("div", { class: "an-line" },
-      (it.groups || []).length ? h("span", { class: "muted" }, `Could affect: ${it.groups.map((g) => gn[g] || g).join(", ")}`) : null,
+      (it.groups || []).length ? h("span", { class: "muted" }, `Could affect: ${it.groups.map((g) => gn[g] || g).join(" · ")}`) : null,
       (it.tickers || []).map((t) => tvLink(t.tv, "D", t.t))) : null,
     big && (it.why || []).length ? h("div", { class: "meta" }, `Why it ranks: ${it.why.join(", ")}`) : null);
 }
