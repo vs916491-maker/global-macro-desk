@@ -15,7 +15,7 @@ import traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import commodities, config as C, crypto, euphoria, flows, longterm, macro, mytrades, news, record, sources, store, usequity
+from . import ainews, commodities, config as C, crypto, euphoria, flows, longterm, macro, mytrades, news, record, sources, store, usequity
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
@@ -61,6 +61,7 @@ def hourly(db, force=False):
     candles = step("market data", lambda: sources.yahoo_many(syms, "1d", "2y"), st) or {}
     fred = step("FRED data", lambda: sources.fred_many(list(C.FRED)), st) or {}
     nw = step("news", news.collect, st) or {"items": [], "sentiment": {}}
+    an = step("AI news", ainews.collect, st)          # own doc: never feeds the scores
     fii = step("FII flows", lambda: macro.fii_summary(hist.get("fii", {}), sources.nse_fii()), st) or {"sum5": None}
     hist["fii"] = fii.get("days", hist.get("fii", {}))
     tv = step("TradingView", lambda: sources.tradingview([C.IN10Y_TV]), st) or {}
@@ -112,6 +113,8 @@ def hourly(db, force=False):
         db.put_doc("gm_macro", mac)
     if nw.get("items"):
         db.put_doc("gm_news", nw)
+    if an and an.get("items"):
+        db.put_doc("gm_ainews", an)
     if fl.get("assets"):
         db.put_doc("gm_flows", fl)
     if cr:
@@ -123,6 +126,7 @@ def hourly(db, force=False):
     db.put_doc("gm_hist", hist)
     st.update({"problems": list(sources.PROBLEMS), "finished": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                "counts": {"quotes": len(mac.get("quotes", {})), "news": len(nw.get("items", [])),
+                          "ai_news": len((an or {}).get("items", [])),
                           "coins": len(cr[0]["coins"]) if cr else 0,
                           "ideas_crypto": {k: v["count"] for k, v in cr[0]["views"].items()} if cr else None,
                           "ideas_commod": {k: v["count"] for k, v in cm[0]["views"].items()} if cm else None}})

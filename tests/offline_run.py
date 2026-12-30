@@ -68,7 +68,10 @@ def fake_rss(url, source, limit=40):
     heads = ["Gold rises to record high as war fears grow", "Treasury yields jump after hot inflation data",
              "Stocks rally as Fed signals rate cut", "Bitcoin plunges below $80,000 amid liquidations",
              "Nifty falls 1% as FIIs sell, rupee slips", "Oil surges on Middle East attack",
-             "Copper slides on China slowdown worries", "Sensex, Nifty end higher on strong earnings"]
+             "Copper slides on China slowdown worries", "Sensex, Nifty end higher on strong earnings",
+             "Nvidia shares plunge as US tightens AI chip export controls", "OpenAI to spend $30 billion on new AI data centers",
+             "Hackers use AI agents in ransomware attack on hospital group, CrowdStrike says",
+             "Infosys, TCS fall as new AI tool raises outsourcing fears", "3 best AI stocks to buy now"]
     now = datetime.now(timezone.utc)
     return [{"title": f"{h} ({source})", "link": "https://example.com", "ts": (now - timedelta(hours=i * 5)).isoformat(),
              "source": source, "desc": ""} for i, h in enumerate(heads)]

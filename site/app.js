@@ -1,5 +1,5 @@
 /* Global Macro Desk - static site on GitHub Pages, data in Supabase (docs gm_* and table gm_ideas).
-   Tabs (hash routes): #/macro  #/flows  #/crypto  #/commod  #/us  #/record  #/trades  #/readme
+   Tabs (hash routes): #/macro  #/flows  #/crypto  #/commod  #/us  #/ainews  #/record  #/trades  #/readme
    Without Supabase settings in config.js it runs in preview mode on ./sample. */
 "use strict";
 
@@ -9,7 +9,7 @@ const sb = LIVE ? window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnon
   auth: { flowType: "pkce", detectSessionInUrl: true, persistSession: true, autoRefreshToken: true },
 }) : null;
 
-const state = { view: "swing", newsTag: "all", recTab: "all", recView: "all", sort: {}, histRange: "1y", histHidden: new Set() };
+const state = { view: "swing", newsTag: "all", anCat: "all", anLvl: "all", recTab: "all", recView: "all", sort: {}, histRange: "1y", histHidden: new Set() };
 try { const hh = localStorage.getItem("gm-hist-hidden"); if (hh) state.histHidden = new Set(hh.split(",").filter(Boolean)); } catch (e) { /* off */ }
 let refreshTimer = null;
 try { const v = localStorage.getItem("gm-view"); if (v === "swing" || v === "positional") state.view = v; } catch (e) { /* off */ }
@@ -736,6 +736,52 @@ async function viewUS(app) {
       ], d.leaders || []))));
 }
 
+// ------------------------------------------------------------------ tab: AI news (his request, 30 Dec 2026)
+const httpLink = (u) => (/^https?:\/\//i.test(u || "") ? u : null);
+function aiStory(it, d, big) {
+  const cn = d.cat_names || {}, gn = d.group_names || {};
+  const LV = { High: "high", Medium: "med", Low: "low" };
+  const tone = it.risk > 0.15 ? ["pos", "positive tone"] : it.risk < -0.15 ? ["neg", "negative tone"] : ["muted", "neutral tone"];
+  return h(big ? "div" : "li", { class: big ? "an-card" : null },
+    h("div", { class: "an-line" }, h("span", { class: `an-lvl ${LV[it.level] || "low"}` }, `${it.level} impact`),
+      h("span", { class: "muted" }, (it.cats || []).map((c) => cn[c]).filter(Boolean).join(", ") || "General AI")),
+    h("a", { class: "an-title", href: httpLink(it.link), target: "_blank", rel: "noopener" }, it.title),
+    h("div", { class: "meta" }, `${it.source}${it.n > 1 ? ` + ${it.n - 1} more` : ""} · ${ago(it.ts)} · `, h("span", { class: `tone ${tone[0]}` }, tone[1])),
+    (it.groups || []).length || (it.tickers || []).length ? h("div", { class: "an-line" },
+      (it.groups || []).length ? h("span", { class: "muted" }, `Could affect: ${it.groups.map((g) => gn[g] || g).join(", ")}`) : null,
+      (it.tickers || []).map((t) => tvLink(t.tv, "D", t.t))) : null,
+    big && (it.why || []).length ? h("div", { class: "meta" }, `Why it ranks: ${it.why.join(", ")}`) : null);
+}
+function aiNewsDigest(g) {
+  if (!g || !(g.points || []).length) return fold("an-ai", "AI summary", "Gemini, twice a day (8:25 am and 6:55 pm IST)", panel(h("p", { class: "empty" }, "The first summary appears after the next AI view run.")));
+  return fold("an-ai", "AI summary", "Gemini, twice a day (8:25 am and 6:55 pm IST), from the headlines below only",
+    panel(g.headline ? h("p", { class: "ai-headline" }, h("span", { class: "ai-badge" }, "AI"), g.headline) : null,
+      h("ol", { class: "an-points" }, g.points.map((p) => h("li", null, h("b", null, p.what), " ", p.why,
+        (p.headlines || []).length ? h("div", { class: "meta" }, p.headlines.map((x, i) => [i ? " · " : "", h("a", { href: httpLink(x.link), target: "_blank", rel: "noopener", title: x.title }, x.source)]).flat()) : null))),
+      g.cyber ? h("p", null, h("b", null, "AI and cybersecurity: "), g.cyber) : null,
+      g.india ? h("p", null, h("b", null, "For India: "), g.india) : null,
+      h("p", { class: `note ${Date.now() - new Date(g.updated) > 26 * 3600e3 ? "neg" : ""}` }, `By Google Gemini (${g.model || "–"}), ${when(g.updated)} IST. It reads headlines, not full articles, and can be wrong: open the story before acting.`)));
+}
+async function viewAiNews(app) {
+  const d = await doc("gm_ainews");
+  if (!d || !(d.items || []).length) return missing(app, "AI news");
+  const g = await doc("gm_ainews_ai").catch(() => null);
+  const inCat = (it) => state.anCat === "all" || (it.cats || []).includes(state.anCat);
+  const rows = d.items.filter((it) => inCat(it) && (state.anLvl === "all" || it.level === "High" || (state.anLvl === "med" && it.level === "Medium")));
+  const count = (k) => d.items.filter((it) => (it.cats || []).includes(k)).length;
+  render(app,
+    pageHead("AI news", "AI developments, AI and cybersecurity, and other AI stories that could move markets.", d.updated),
+    aiNewsDigest(g),
+    fold("an-top", "Most likely to move markets", "Last 48 hours, highest impact first. Impact is how much it could matter, not whether it is good or bad.",
+      (d.top || []).length ? h("div", { class: "an-grid" }, d.top.map((it) => aiStory(it, d, true))) : panel(h("p", { class: "empty" }, "Nothing important in the last 48 hours."))),
+    fold("an-all", "All AI headlines", `${d.stories} stories from ${d.headlines} headlines, last 4 days, newest first`,
+      h("div", { class: "filters" },
+        seg("anCat", state.anCat, [["all", "All"], ...Object.entries(d.cat_names || {}).map(([k, v]) => [k, `${v} ${count(k)}`])]),
+        seg("anLvl", state.anLvl, [["all", "Any impact"], ["med", "Medium and high"], ["high", "High only"]])),
+      panel(rows.length ? h("ul", { class: "news an-list" }, rows.slice(0, 100).map((it) => aiStory(it, d))) : h("p", { class: "empty" }, "No stories match these filters."),
+        rows.length > 100 ? h("p", { class: "note" }, `Showing the newest 100 of ${rows.length}.`) : null)));
+}
+
 // ------------------------------------------------------------------ tab: track record
 async function viewRecord(app) {
   let rows = [], err = null;
@@ -815,6 +861,11 @@ function viewReadme(app) {
       li("Twice a day (about 8:25 am and 6:55 pm IST) the desk sends Gemini its own numbers (scores, key drivers, Fed data, euphoria, calendar), the latest ~140 headlines and the top 20 ideas. Gemini returns a brief, a news reading per asset (with a 'Hype' flag when headlines are one-sided and excited) and a For / Against comment on each idea."),
       li("It never changes scores, ideas or the mix. It has no web search (free tier) and is told to use only the numbers sent; any sentence quoting a number that is not in the data is removed before it is shown."),
       li("Free-tier inputs may be used by Google to improve its products: only public market data is sent, never your trades.")),
+    blk("AI news tab",
+      li("Every hour: free feeds (Google News searches, CNBC, TechCrunch, The Verge, Ars Technica, OpenAI, The Hacker News, BleepingComputer, Economic Times). Only headlines about AI are kept, for 4 days; the same story from several outlets is one row."),
+      li("Impact points: prices already moving 25, results / guidance / spending 20, deal of $1B+ 15 or $10B+ 25, rule, ban or court action 20, security incident 20, listed company 12 (or leading AI lab 10), each extra outlet 8 (max 24); older than 24 h −8, 48 h −16; opinion, stock tips and question headlines −35. High = 50+, Medium = 28+."),
+      li("Impact is how much a story could matter, not its direction. 'Could affect' and the tickers come from words in the headline. Keyword rules, untested: read the story."),
+      li("These headlines never change any score or idea on the desk. The summary on top is written by Gemini twice a day from the headlines only.")),
     blk("Global and India risk appetite (−100 risk-off … +100 risk-on)",
       li("Global: US VIX 20 (below 14 = +1, 14–18 = +0.5, 18–22 = 0, 22–28 = −0.5, above = −1, ±0.25 for falling/rising vs its 20-day average), high-yield credit spread 15, S&P 500 trend 15, dollar index 1-month move 15 (−2.5% = +1), US 10Y 1-month move 10 (−40 bp = +1), yield curve 5, copper/gold 1-month 10, news tone 10."),
       li("India: Nifty trend 25, India VIX 15, rupee 1-month move 15, Brent 1-month move 15, FII cash flows over 5 sessions 15 (±₹15,000 Cr = ±1), India news tone 15."),
@@ -1226,6 +1277,7 @@ async function route() {
     else if (tab === "crypto") await viewCrypto(app);
     else if (tab === "commod") await viewCommod(app);
     else if (tab === "us") await viewUS(app);
+    else if (tab === "ainews") await viewAiNews(app);
     else if (tab === "record") await viewRecord(app);
     else if (tab === "trades") await viewTrades(app);
     else if (tab === "readme") viewReadme(app);
