@@ -1,0 +1,64 @@
+{
+ "hourly": {
+  "at": "2026-12-30T10:40:35+00:00",
+  "record_crypto": {
+   "open": 0,
+   "closed_now": 0,
+   "filled_now": 0,
+   "logged_now": 7,
+   "at": "2026-12-30T10:41:22+00:00"
+  },
+  "record_commod": {
+   "open": 0,
+   "closed_now": 0,
+   "filled_now": 0,
+   "logged_now": 1,
+   "at": "2026-12-30T10:41:22+00:00"
+  },
+  "my_trades": {
+   "open": 0,
+   "closed_now": 0
+  },
+  "problems": [
+   "News feed Moneycontrol: not well-formed (invalid token): line 6, column 305",
+   "News feed CoinDesk: HTTP 429 (rate limit)",
+   "Yahoo: no 1d candles for 6 of 50 symbols (CC-USD, VVV-USD, PUMP-USD, RAIN-USD, MORPHO-USD, ASTER-USD)",
+   "Yahoo: no 1h candles for 6 of 50 symbols (CC-USD, VVV-USD, PUMP-USD, RAIN-USD, MORPHO-USD, ASTER-USD)"
+  ],
+  "finished": "2026-12-30T10:41:23+00:00",
+  "counts": {
+   "quotes": 25,
+   "news": 250,
+   "ai_news": 250,
+   "coins": 44,
+   "ideas_crypto": {
+    "swing": 3,
+    "positional": 6
+   },
+   "ideas_commod": {
+    "swing": 0,
+    "positional": 1
+   }
+  }
+ },
+ "us": {
+  "at": "2026-12-30T10:41:23+00:00",
+  "record_us": {
+   "open": 0,
+   "closed_now": 0,
+   "filled_now": 0,
+   "logged_now": 19,
+   "at": "2026-12-30T10:41:44+00:00"
+  },
+  "counts": {
+   "universe": 503,
+   "scanned": 497,
+   "ideas": {
+    "swing": 12,
+    "positional": 25
+   }
+  },
+  "problems": [],
+  "finished": "2026-12-30T10:41:44+00:00"
+ }
+}

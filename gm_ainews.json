@@ -1,0 +1,5712 @@
+{
+ "updated": "2026-12-30T10:40:52+00:00",
+ "items": [
+  {
+   "title": "Tanzania\u2019s 2026: $90M Startups, a CubeSat, an AI Push",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMi00R2J3MHVIb0xYVFc2QlNCZHFBUTlOQjFHb2VQVDRiQkRHdWRfVVZQbWU3SUZEWEN5X1ZPaFc0NXhZZGQ3OTZTZGk4TTZKVnJBdGRaMXVodml2aXBIMm81UWE3SWV6S2FncWNZXzE5dzAxOXJyOHVGMW1aT0l4YVRBZ1NZSlVna2M5c3Y3aVJibUloci1UUA?oc=5",
+   "source": "shattered.io",
+   "ts": "2026-12-30T10:33:48+00:00",
+   "age_h": 0.1,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Oracle's $15.7bn Broadcom Loan Raises Questions Over OpenAI's AI Infrastructure Expansion",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXkxVUUxSzhKaGFtWVZBWmp5bTYtV2RXUGdyb3ZFZFBtVGZZanBDWllzZXdPWjRLbU1XbjhvaEthUkFPVElLemRCYW1CRldyNTZPNWNwQTUybFdhZG94SEM3aDNldFM0a0FmSjhkbDk4M1pacEdHYkM4TW9HdVBSZmpkZkN0aEVxdjZRSnc3VFV5T1kzdVhrT3VsOUlXTHQ0b2ZaVnltZ3V6QWZONTBlTi10WDZmNGYzV0ZYUFdn?oc=5",
+   "source": "Distilled Post",
+   "ts": "2026-12-30T10:31:31+00:00",
+   "age_h": 0.2,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "AVGO",
+     "tv": "NASDAQ:AVGO"
+    },
+    {
+     "t": "ORCL",
+     "tv": "NYSE:ORCL"
+    }
+   ],
+   "groups": [
+    "chips",
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 10,
+   "impact": 61,
+   "level": "High",
+   "why": [
+    "deal or spending of $10B+",
+    "listed company named",
+    "10 outlets"
+   ]
+  },
+  {
+   "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcUxLZWtZZ0tsY2xTQ0xhcGxqbTRUMGloYmc5dXc0d0tBQjVXeFdlRktvU0RoWTIzT0RJME5BNkZKTUJLRW1IUWtqVTNxcTN1MWZPVlRQY2o2N0psRTYyZU5UVWp0c2ZMQ25WRzlWaFRXbDNISHNicUZQMm5mY21INXdxdVJwdGwtb2VrOTBkd3MzczRfb0dUUHIwWlRKWWc3Qkk2UEFBbzd2ak53STlhbmdZeXRmakZMTVkwYkFwblNUaU5BVllYSmlmRGJhMC1TdzdwampsQ1F4MWdGWjhEY1BuS3VMRVBrNkJ5bnJ3OWs3aUx4WW84dWFsWQ?oc=5",
+   "source": "The Daily News of Newburyport",
+   "ts": "2026-12-30T10:30:00+00:00",
+   "age_h": 0.2,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Moore Threads introduces AI chips and a design for a 100,000-GPU cluster",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRTBlT1hxZFBXaWZKckFnUTJRMWhiOExYNFc3eG5RaVpISGJhZ25idmdCQlpTSFFYU2ZUQlpEZVNxNjVNTmZPWFVEYVVieFRVNkktQjJ2RWh6Uk5Xc3JXbUkyRGdtT3Q0SDg2U3BSSHQ2dm5ZMWV1cmdTemNTV24tam5CWlhHZ3BiX3BTUG9LanVVYUFxM2Fyc2ZRRnFaYm1xcFh4dzdGZ1M5QQ?oc=5",
+   "source": "Superpower Daily",
+   "ts": "2026-12-30T10:29:39+00:00",
+   "age_h": 0.2,
+   "cats": [
+    "models",
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Industry leaders in Hampton Roads describe a mix of urgency and hesitancy to adopt AI",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUEc0QkItU05MNkR0eFlHeW1qMnZoMDFwT1ZNRGdDbWcwUFF1U2s5NmRLSExhX1FobVpvdHVNRkV3M0o4dW9xVmRRTWVsNmhMZnhOZkZCT0IzRS10b1NpUE5YM3FQekZJRzFac2Z3cFFFbGtiTW5XTHprN0ppTkpHMnZRRGpZSFNSRnlrd2k4a1ozaTd4MUxXcUF2bnhJZ1dlQkxTRlVUWlpFM19GMlg5NUwyZWtiY2NkVGVDUmU2UmRNdU0?oc=5",
+   "source": "Virginia Mercury",
+   "ts": "2026-12-30T10:29:02+00:00",
+   "age_h": 0.2,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+   "source": "Reuters",
+   "ts": "2026-12-30T10:20:56+00:00",
+   "age_h": 0.3,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "Singapore Reels From Cyberattacks as AI Raises the Threat Level",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNm9ROW1SaVJabmkwa1lrWVhWbWxDS1JzRUJzTEpBOVhKcmFtUDlRWnNXc2hYeGhPbFkyQ3lDSkw5Y2psamw4M0tfNVIxZlIyTGxJOW1JQVBLcWk0Z293LXQ3WFhGalFNdms1ZG9pZ1YzcGZTUEpPeUdTcjF6V042QlZiWGFJXzdqeEdMTlhtVWRnLXhMNHVHMUVCaHF3eFRxOWoxWWdjQWVFbWM1a3VScmU2MnlWN0dUdWNXakVzalltMjlXV0JN?oc=5",
+   "source": "Bloomberg.com",
+   "ts": "2026-12-30T10:19:20+00:00",
+   "age_h": 0.4,
+   "cats": [
+    "cyber",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "US stocks slide as AI regulation fears, Google Gemini code breach and Fed rate hike bets weigh on tech...",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPM1lidWxxcXFlTzJZcjVqR1NVZkdrQXhyUlk1dWhrT1N3elB4SDBhbWtfdFptTnBheXNYaWVlNHVuNHpGd2t3dWtUNk9HVWl0Wl9TLWozaHB2UXhOb1dVWTJ1VUIyTHlWYnNVNkdHbFZmMXhPWkNuNUZkQnBJUXhqZFNpY1JsemxSMUxnclB1RTBWLWJXc0ZyTS1WaG9odkhBQ1B0S05EOVQ3RVliR3RtRXJYbTFXUTJQYWJ6ek5lRVM3bFFQTEJ2NG5Ma2NwcTBaLXFyY0pDSmo0ZXQ5UHlpSmU3cnJjVFk5eVBIb25RdmVMdU11QXpHMdIB_gFBVV95cUxPZ1JpT0wxWU5zaHB1S1BKOWxpLTZ4S3UydXU0bWVzdHVNMFR0ajJORlBJaVNCWjRyV1N2NVdWWDZqaFZ2WnpTd1hTbjFOaE92WkluSXMtYW5VbkppMUVaTVZNTWxSLWZYRThxeXNBTDZaZlJZM3pEZkZhTUtjSC11Sy0xUU1sd1FNYjExVl9hRTZ6SDV5RFpEeFczVHVoOG1jdDVxVjBqQUE0VjVFREVIUGktaDA2bVYwNFFjSEl0aWUydEtyc3hGUGdIN1ZCRVZhdk5JYU5xV2JtS0k2a0o2bWxVOXNiZUJISzZOVFFJR1pkZXdHZ2FVRkxxdkxidw?oc=5",
+   "source": "Moneycontrol.com",
+   "ts": "2026-12-30T10:10:40+00:00",
+   "age_h": 0.5,
+   "cats": [
+    "cyber",
+    "models",
+    "money",
+    "policy"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": -0.979,
+   "n": 27,
+   "impact": 81,
+   "level": "High",
+   "why": [
+    "prices already moving",
+    "security incident",
+    "listed company named",
+    "27 outlets"
+   ]
+  },
+  {
+   "title": "How GovCon Companies Are Expanding AI Capabilities Through Mergers and Acquisitions",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzBlU3F3bHhIUC13dl9ydkxMTW9tblFyYUxEem9FNnpOSW9zSDFDNC1ac2d0N2pzUmI2ckhXcVUtM3dUTEVRWnpLMHN5Y0pqSEoxSnZ2QWNSdnhuMzVwNVIzcDU3c1VPbjV5aDZhYUVsaUh6bGtxdm5GbXR0SWJrbGVIOGN0cU90YWc?oc=5",
+   "source": "GovCon Wire",
+   "ts": "2026-12-30T10:08:25+00:00",
+   "age_h": 0.5,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Nvidia employee suspected of taking bribes linked to Irish cartel",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90WFhkbjdqempyQWhXc2VGMHFkellST3RRcTd2dmd3RHU1aERYQ0RGdWJvbFdSZUx4b2hBQU9DbGQyS3E4bHVMWVd1NWxudGNSVHBsSmlQM2daUQ?oc=5",
+   "source": "Israel National News",
+   "ts": "2026-12-30T10:08:24+00:00",
+   "age_h": 0.5,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUEpad3J0dzBObkZpRldjcmg5Yk5YX3pDVDczOWgwQkg0MFFjUEY0WHUyR3hwZ21FTF9Sa1BHMUw2YWFNaEZjSFl6aFdtd0R6bjJfQnIyWmJGSlNQa01Gek9YaHV0LUN2N3dnaHpkdU9MQ2RZVlp3dm9nZmxZYVJLbHpLQnNRWWFpU2xyUGRYb2QtcDRRcUN4R1RtY3hLRFZSS3p1aHRHYlJvYW5tMjZja1pRVXdMOFRrN0dEa1UxNTNUNGhRSE1wYV9TM0RZeEN2UTFSc1RwRzBEVklaS2ttSFJpWi1mcHRaRmZhSg?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-30T10:06:01+00:00",
+   "age_h": 0.6,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmozNDhkcmFScGFQaEx4UWZEZ3gxTGg1TlByajBDbW41V0loeXIwU2ZxM2tQU0ZQV2VqRmwtRmprenBLTm8zN0JQY2hkNHVmUW8tZVVrZEFHYUlZQy1SczhBWnpqN2hBMU1jdHpqMUlUYTNzNktnX2hrb1k4YXJhNm1vUHM2bTRYZ0RVVkxONzF5QmhsRHV6QnFmYllNd3puemhCYTBDc3JjdmVMMnVnNFMxT2dyaDRMbkxXbjhuQUJOdEJwTENBTHFsaEZwSGdZRllxQWxYSXJlUQ?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-30T10:06:01+00:00",
+   "age_h": 0.6,
+   "cats": [
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "MSFT",
+     "tv": "NASDAQ:MSFT"
+    },
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Virginia\u2019s universities are rethinking degrees in the AI era",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDg1Y3ZYZndmWnROamNZUEFfWEVYVkhQNG1mUnRJQzU0MTRKSUlhSDFNQ09hRW1SMHJRZWNaUGVLX29vQ1hfdy01WTVYQmFfLUNnZnAxN3Qzd3FEQXg1TEdBdnI3SW1SbkI1aXVDWFJLa3l2Y3F3YVdEc2ZFYmdBbXlST3RueGFXclpwSGhTV2hvbnc?oc=5",
+   "source": "VPM",
+   "ts": "2026-12-30T10:00:02+00:00",
+   "age_h": 0.7,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Oracle is reportedly borrowing from Broadcom to buy OpenAI's Jalape\u00f1o chips",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdmdCRzVNaGt6bmYzSm40OFlzOTllaHFSSnlLYVN2OWxSQ1ZFcGpBd3E2eUZkbmdCN3Q2c1NmQzlkT2l0T25ISzhZMkRiQXJkZWJiTHk0eWNNZlhSa2tORE92dWdYVkZTaVpTbEVackcwSlNDVWg1UlFheXo0UDZxb1FJWlNEVDduVS00NzBhZ0daUkw1RjJzWXdzeC1iRS1VWlJR?oc=5",
+   "source": "Startup Fortune",
+   "ts": "2026-12-30T09:58:27+00:00",
+   "age_h": 0.7,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "AVGO",
+     "tv": "NASDAQ:AVGO"
+    },
+    {
+     "t": "ORCL",
+     "tv": "NYSE:ORCL"
+    }
+   ],
+   "groups": [
+    "chips",
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "SK Hynix to spend $7B on ASML equipment to boost AI chip output (SKHY)",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0ZmeWpGaldpTlZ5YVBOYU1RV2V2U0NabWZodnM2bGRyWnFfREJNRDBYWEI2UFJKRGdYTnE1R3BseEt2YUZSZUxtRzBENEU2aHlQOUFKbzFHcldNVF80cmgyWWs4MU10dFNDclFmcTRlUXpvczV5ZENja1pDeEZzS1VfejN3NEQ4TlFkV1JRMHJSbUVyNmlySTlGZzdxV1gyWkE?oc=5",
+   "source": "Seeking Alpha",
+   "ts": "2026-12-30T09:45:35+00:00",
+   "age_h": 0.9,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "ASML",
+     "tv": "NASDAQ:ASML"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.322,
+   "n": 1,
+   "impact": 27,
+   "level": "Medium",
+   "why": [
+    "deal or spending of $1B+",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "One of China\u2019s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
+   "source": "Fortune",
+   "ts": "2026-12-30T09:43:00+00:00",
+   "age_h": 1.0,
+   "cats": [
+    "models",
+    "chips",
+    "policy"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 32,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "NVIDIA Patents AI-Controlled Swiveling Coolant Nozzles To Snipe Hotspots That Liquid Baths Miss, Preventing Server Meltdowns",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTm5pek5yNllXck5kMHRSRkl2M1NOU0Rib0FHd21URHE2YWZSdzlkejlQN0pBa2JaNkNKYnlGdURJaFlqNjFoNWRKZFhaazAtRkh0UVNvODJmRHNTYnM1Mk5QRS1qVVdxX2ZDMWdyZ2g3aF9rUzJQQnFkaUxxWFBocTI4enpoOXlTTjBjazNYRU1RQnhTZmtrWjdqSXVuUTY2SF9RSnlhd2s0NnZuLTR5VzE4c0RfTDdSU0dydElodmxqVzFCNDBKbXlBcWlWd3BHSkxoX3ZRYjMxMjkxU1HSAeMBQVVfeXFMTUs3clk2MllsS2lqRGNvbVVOXzlTMU51Q3c5eVQtQ2s4TzM1cGt0bldqRk1qUmtPdnZQb2ZhN2FCVDdpa1lJUGY3NzNOa1JKN1JTUUdma2FPVU5ESDFuR2liN1Uxc0Z1QXdST0ZUN3BtMGhFZnFGNDc2VUJ5cFpvSzYxamY0Q29uT3JCdTJrMFZvSHluQW8yQ0NSaDZNNVRyek1HTWJKSzYtS2xTMUtoVVdwWE1UbnVQT0V1eHR5dTZrQlV2cHlEUEs5Q1o1YnBDdXNLWjdWWFhwTzBrbmZmODkxbkE?oc=5",
+   "source": "Wccftech",
+   "ts": "2026-12-30T09:39:32+00:00",
+   "age_h": 1.0,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "How the U.S. medical school association thinks about AI",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWFYN1doRmdSR2VoVlM1QUIzTGEtdGpsb0ZubHU1NjhHbWVTNnh0ZmUzcXNpVDFibjlvQWF0aHJuSzhMc21QVnNlWVNzQUl2OF9LcEtRWUN6UWN2czkxcVgtbnM3Z3BmREdhWWpaa2wxLXJxNEhSY0kwMmZkMUZnQkNnT1A1YS0wTXdNSlNn?oc=5",
+   "source": "STAT",
+   "ts": "2026-12-30T09:34:47+00:00",
+   "age_h": 1.1,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Fed minutes, AI financing and cyberattacks - what\u2019s moving markets",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMThkU2E0SkxweEhvSjlmd2F0Ni1CN1kzb2puS2xMRW1xX2VNdVdLV0laN0J5Vk1Yc1A4QmNibGZJOGZOU1BoT3BpX2oxMmlIeFJEalFud1Y1bEtLMU9ZUWptWWt1RGZ2T3JSTXI0MzA3V2xBYzZvNWNmcnEtRlUzVWpiMGZKbmNaMUo5Q2RMU0p0eVR5dkx4cXlfcw?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T09:34:39+00:00",
+   "age_h": 1.1,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "Shanghai eyes multi-tiered AI computing supply, wider domestic chip adoption",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUl8wZ3JtLXBtNW9qWkxzMjk5dG1hUE9BOTJJTFJwcWtJMVJ1eS1fUHplMW40RVZiU2Q4amlsa3BBOXpjSWYzbFkwU3J0M0k5V3MxdmxxRjBkZ2tPVzYyWE1kTFNfTjZUYk1KME10RUk0RG9Rc0NqRl9SLThqWkIwQjdnczhVU1JULWxsc0Z1aGo2Sk9yZTZtbXN6VXFGTmlJSVNaZTMxQUZiUG5MM09WRWFnaDUxcDRCaDlZNmxXSF8yb3VjM3hENGhGNW1MNDFZTWZJMXMzYjQwd9IBWkFVX3lxTFBJVHo4UktvY1pMbEFReFI0SVJScGlYM2RjOVV1bklVRVdwOVJ0RFFYZkxIR1JRNzhqR0VxTDhKcnFRSXVIcTNzYm5Hd3pfMEFickEwa3BSLTBzZw?oc=5",
+   "source": "MLex",
+   "ts": "2026-12-30T09:30:37+00:00",
+   "age_h": 1.2,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "What impact do Americans and Europeans think that AI will have?",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQU9YZGo5N2xSUVRXUEJmLWl5N0ticnZDNVptYTBuQXAyeVUzTTNVLVFNaTI5R0EySEozQS0yVGJzSjR6TmFGQkxVcVZkNVBUOXZ5VlB2anpPV2MwWV9fVWNmNnB5Wm1CcXBWejYteXh6WXlRWjl1OFZaX1JocUtUeHRrWVhfQ1lsY0ZScWRGUzM1R1Y3ekE0cGhiNFl5bzVSd25FSQ?oc=5",
+   "source": "YouGov",
+   "ts": "2026-12-30T09:30:25+00:00",
+   "age_h": 1.2,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Meet the 100-year-old Croatian who uses AI every day",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbkxQZzNuQXNqaWZHY3VBYjdWNW9lbTRYLWtfVEE1UFZwMThPbUFKZVR6SWNZVjRkN0U2ZmNNSEpkaXF4azhvMU40ei1XaU5SQ21fSkVVYnk4Vmd0QktsVHdNa3ZkYThQLWc?oc=5",
+   "source": "Croatia Week",
+   "ts": "2026-12-30T09:27:55+00:00",
+   "age_h": 1.2,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "CIFR Stock\u2019s Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNalNmcmdiMFc1WjkzWlp5VWFoQUN0TExHYzMzTnQ1aEtUSXF6VW8xX2JPbm5rcUx6RkRMdlNXSThpeW9uWDJhbk9ON295MXczQmh4cnIxWjJWejdma3d0d2QxbWoxNjJsdzZlVWJnV05sS1F4ZFVVRWEybjRLWDBqS3pfRWVoZFlTOEhtRTlsaVpiaEoyTkM3NFlIdXRkdw?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T09:27:40+00:00",
+   "age_h": 1.2,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software",
+    "power"
+   ],
+   "risk": 0.322,
+   "n": 1,
+   "impact": 37,
+   "level": "Medium",
+   "why": [
+    "prices already moving",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Stocks set for a muted 2027 as AI productivity effects come into focus, says US giant",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1scjRrUDE2NzVrdkV1OUxrZ2h4QmlxTjlLMVU0M0lEcktTM1pkUEl2ZWctWFA4TElIbzNkVkU2eERlTjNBX0JaWFpwSkdBanUtOUZDOVZlLWhOanljX19yQ2RTUFJvRGhEdGRvUHhiMA?oc=5",
+   "source": "AMWatch",
+   "ts": "2026-12-30T09:26:45+00:00",
+   "age_h": 1.2,
+   "cats": [
+    "money",
+    "work"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Free open-source alternative to OpenAI Skydive brings AI control to iPhones",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbjlsbERBQm9RVzdSSEVwZG9nTjlyaWs3YS1jMVk5NDhhREVkUm92b20tbEFkMUVZa3NQU2JCeTVXLVpYNm5HSnBwMlJHMU9HenRkazRfR054Yk56VlFjQmJjaDFoaFQ4cE5TX3VHWHpEWFNaRllrdklpTTBZd0duYmNSOFRScGtwSEJxaGlmSW5Tc1M0M0R3ckE4VVVmMlhrcEhDMjkzOS1rUDE5b19ha0pVYkdMQnBtTVhGOA?oc=5",
+   "source": "Notebookcheck",
+   "ts": "2026-12-30T09:24:00+00:00",
+   "age_h": 1.3,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 10,
+   "level": "Low",
+   "why": [
+    "leading AI lab"
+   ]
+  },
+  {
+   "title": "Google Eyes Nvidia-Scale AI Chip Output in 2027 as Buyers Seek Alternatives",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdVU0RDUzX2cweFh5akhFTlNVY1IxX1FqNTROMFpNWlhmSVFuN1Z0Tm14eC1ybGJNUFRGZ3ZFUEpoUG5BQWdWMzBVM0k2aEdKVVB3QTRwYWZITFdaRzM3dXd0MDJyZjN5V3MyTTdtNURDZTlUSFBoMkJ5R3R6SjJqMWQwWDQ1RjNURi1XY0l5M05GSjMyY0drWFI3MA?oc=5",
+   "source": "Arageek",
+   "ts": "2026-12-30T09:22:06+00:00",
+   "age_h": 1.3,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    },
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    }
+   ],
+   "groups": [
+    "chips",
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 3,
+   "impact": 28,
+   "level": "Medium",
+   "why": [
+    "listed company named",
+    "3 outlets"
+   ]
+  },
+  {
+   "title": "Ray Dalio Artificial Intelligence Warning: A New Species",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ1FmSjBaZ3VrQm4yXzQyaDRIMXVlNmE5a3pNU0lJcHNJYlFMZm1kTkNiU0NkX2FaeXkzM1Q3R18yaVVKaGJ2YllCd0NlbTdteEgydXRiRmNJYXJGb3FyN2JMdVhpb092QVJwc1htT0ppMFRpc19wRm85NGhYOGdmLUxBSTBKMjlZSXQ4Si1ya3V1Sm43b2wzTDV0Yi14dlRjd2ZBS1gzRExPdw?oc=5",
+   "source": "Bitcoin Foundation",
+   "ts": "2026-12-30T09:19:28+00:00",
+   "age_h": 1.4,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Spain arrests Barcelona man suspected of AI-powered cyberattack on DGT traffic authority",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMThHbkRoS3hzVUVTUHl1c0VWcHBPMjZmdEllSHhHZFZQSGdIeTBvei1fSGFCZWpYOW95bTl1NkxiTEZJTng1SjAzNE9CYm5YX2c5dnBQMUVaeWZoRWRia3VPQTdOTThqX1ZEYUdPTXJNeklTWVVhVElaLWhiVVh4RmxmWk5hVmx4UUVUMzVnOFRPdTVJQzhDaXVvMlVLTEtWYXgtUFl6RWk5WnM3Z3JSVUczcmszZlUzY3F1c1V4YlhOWXR3SWNXSkFR0gHGAUFVX3lxTE1XeFFGT2s2YzlWbTVSQWVCM0YtS2RNWUJQTkFpYUNfaldCUHBsWVhPcWJvOVJoOE9xdzJUX1hMYURtR1hvVkZqYmRZc01pZ1dudVpDTUxVWVdrcEFDWVdiSFdJRWtkRTZqN2ZOa0lBdjFwYzZsMlFBdmRhUGVPVlo3TTRtLU43T0RBaWtOTVAwZmZyUjlvOS1ETUo2STlYRHpTN2x1bkdibzhrd3R0SXZ3VkROeGkzRk1XTWhFZzNVRXU5cHUzQQ?oc=5",
+   "source": "The News International",
+   "ts": "2026-12-30T09:19:00+00:00",
+   "age_h": 1.4,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 3,
+   "impact": 36,
+   "level": "Medium",
+   "why": [
+    "security incident",
+    "3 outlets"
+   ]
+  },
+  {
+   "title": "Asian shares mixed as AI worries mount, yields climb",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVE2ZWE5LXNtSk9ITi1HbXRRb3NINWE5RzlkRGIzWEtCVURtS29oZEVodWJIenRtaE90R2NuSDhwd2plQnkyZ2tmc0NsTF9ZNDVja2hxY1NsMDhhUnI1bkhmNlNCNzdzNk96ellnUEZZbmZoNWw4My1mSktQa0ZTVnBOQVY4S3NiZnd3bUxmcWVlOVlNNnp3cHdlUEkxcXlzd2s0?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T09:18:35+00:00",
+   "age_h": 1.4,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.834,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Europe\u2019s solar sector faces tougher cyber rules and faster AI attacks",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ1FJdTdfVVptWklUTTVOV2FZZlc2bEpiSk1hQ1ZQWXVVcEJRY1REUGZGVmdhdHA5VHRKSnlET05zaGRVNFhGb0VvMmFJN1hlUXhPLWVqdnJoZXV6Q19aV2lRbXJSZmg2UmdCZFVJYXg0SFU3Vl93M0QzeGpjTmEzRDZnZDJ6YzNnOEFJdFFxSEZxRmdNVVBvZFdkZE9jTjVxMjhvSlNyWGU5LU84?oc=5",
+   "source": "pv magazine Global",
+   "ts": "2026-12-30T09:17:58+00:00",
+   "age_h": 1.4,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Stock market recap: Intel eyes $20B in China AI chip sales as Nvidia pauses shipments | Dec 29, 2026",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZTVYQThCN25HR3pfS2pZZVVsbVRSb0loeDBBVDBkWGpnektmZEVWOGY1ZFBiNTdUaUR2bHFvTEhXZ3M1bHRLWm5KelU2T3J5aFpFSnV2Ym1SWEZudnVaOEx2Ry1GUVRVNkMyR2xvWC1oVWRVQmVmRTB1WldmRHAyY3Z2ZjRnWGdlNGtOS05xdnhwTjhkLXFHZlNsSUdXWHpfMWFHVkdHSkJZYWxlLUMxSzh4el96dDBteVpDY3NyMGJyZ1hKX3BkeXlxam8yZTRSSEZ3VVg5b0dHRWFueVJTS0FSZWY?oc=5",
+   "source": "MSN",
+   "ts": "2026-12-30T09:11:15+00:00",
+   "age_h": 1.5,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    },
+    {
+     "t": "INTC",
+     "tv": "NASDAQ:INTC"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 37,
+   "level": "Medium",
+   "why": [
+    "deal or spending of $10B+",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "FinTechs Turn Their In-House AI Tools Into New Products",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObjVKekVCaDBtc1FIUjVYX21wSUV2NDZ4NkxmTFVEc1UwNDNDUklGVTFYRXVtUVpUOTZmbzN3UHFNanhmTXpfcDhqTjc0RmctYWRMNlNQOFpvXzVibXJzMmkwNVZ0eFFZU2dFZTVPUGxHTkJ5Z3VIeU1zU1FjZVlJODR4VVVjaXIxUmFoQzhnb2NHZTI0NzNxVHFlT0pWWWpjV1dGSUR2emVtcE0?oc=5",
+   "source": "PYMNTS.com",
+   "ts": "2026-12-30T09:09:43+00:00",
+   "age_h": 1.5,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "IREN (IREN) Plans 1.2 Gigawatt AI Data Center Campus In Texas",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOTJOeERxbjd5a2hvOTNZZEdpdjVzcFZKd05INTJtYlVlV2d0eFZXRXJzR2t4cUJSVk9jdDVxS3AxNUVNMXVzUVBOVm5MNElfdU9rR2N2SGlIeHFSZmFZd0VGdmpLbWJkQmFIenlRNURULTR1QWR5dm1HUk1aYmZTMnBLa2NxSjRhWGpYZ01kY1YwVmw0dkRUM3FzRVBZYWpZNVA1YlhnN0tiUXM4X0ZFVXpka2tkYmg4ajhZQWFR0gHDAUFVX3lxTE1hVUg3NDRtWG5KRGIyaThTSWtsU2JyN0xTZktnWlc1Uks3d3Njd1kyTXNPYXdpS2tWYVQxTWRqY0lYN2JscGFkN2JFSmR4d3BVSjRwMFFsSk5aVEZPNHpPOW54ak9rRXZlMDh0RkpmVjZCS3d5Ml8wMGpOMnB6VURCMm5vVjdBb2R1dXVpampubUEwRGpucUVUaGctdHFBODVBaWJObVFsQ3JvV0JnS05SZXQzNExLNWpsYTAxbUZBNDZKNA?oc=5",
+   "source": "Simply Wall St",
+   "ts": "2026-12-30T09:09:39+00:00",
+   "age_h": 1.5,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Bimbo is leveraging artificial intelligence to anticipate bread consumption, optimize delivery routes, and reduce production costs",
+   "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPdHpwNVRrY3g0eHU4T0NaN25IRmo2NTRlcDY5Y1NYYkdMVzFyQ1ZxSlFLZnVfczNLYlRsMmFOeVVJYmtzdGxwWF9FMmUwTnVxck1JQjNERzdKb05neUlOb2lLbVpKVk5vTnYwWlZUeFprVFVDUVNSeno5REQ2b3gwZHZqVlQ0RWtKQzhLM3FQZER3Z1JhRHJZdjFKaGVINFctY2E1WEdKUDRKeWZLS2VicXFLcjZWTWJzZERNb2VMX2ZIV2JlS3FCR1d1NUE0WkwydG5lRGh3b3UtSmY0bENJY3JVUzlQOWk5amZWcDJ0S2tsR1pSTmFzZUs3bU0yQV9jTkNDeU84b0FVclRYX2lKWnNMOFpUQjdoU3BHZllTcEJtcFJWOEFjR0ZCZ3RpRkNyZ292bHhWNlcwU2VOa0hSaFdvbWtwcW5EbVYtTU8wWEVhWW9DSUdrUnFXVTBMb01oV2M5bVR0RlJkMUljMDl1bUVoTEs0Y2EycE1RalZiLVMxQm1ReWFfRU05ZzhCUkVLcG8xZ0VoOFRFUUdwWWRPZ3BHTEdnNmxETWJXOTkzOUN0VlduLW4tQkxBaEZ6R2FGQWVxYVBRMmVwWGxNOHc?oc=5",
+   "source": "Revista Merca2.0",
+   "ts": "2026-12-30T09:07:07+00:00",
+   "age_h": 1.6,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "OpenAI Foundation Reaches $1B in Grants Three Months Early",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeWZoaXgxd1BXVnJmUVRVZUlqZ1RZa05zZHc4QXpVbUVmWlBUZS0xaFQ5M1pvTXdFekViSDJHVjM5cHh0MEctaGFHd2w4VFhrYlVpUDVWRXllSE5xYVlKckFzOWlOekF6Q0FfY2p1Wmx0ZzNEaEtLbDFKNURFQlVNRE1HMGpsUQ?oc=5",
+   "source": "Emergent",
+   "ts": "2026-12-30T09:06:28+00:00",
+   "age_h": 1.6,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 33,
+   "level": "Medium",
+   "why": [
+    "deal or spending of $1B+",
+    "leading AI lab",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "54 Executives Weigh In on How Far AI Should Go",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3VRNDR1UU4xQWJvRkZqb3psM3lFQk02bDZYck90X0FyZXBGbTNYblcxampNSEpYM1VCVEJ1ZHZQNXAwRGdLbXNNd3d0OUZObHM5SW5LMkJNOFllZ1F1emUxUmFseEktYVNCVkNST25qemZwRXhqRTJoNWpXMU1CUW5hVzhRUWMzYkZOSmQ2VHktSDBGSjFFR3Y1MEVRN1dLMFgxVDRVTQ?oc=5",
+   "source": "PYMNTS.com",
+   "ts": "2026-12-30T09:04:39+00:00",
+   "age_h": 1.6,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Investigations deepen around Nvidia and Jensen Huang",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+   "source": "The Verge",
+   "ts": "2026-12-30T09:02:50+00:00",
+   "age_h": 1.6,
+   "cats": [
+    "chips",
+    "policy"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 32,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Should You Buy Nvidia Stock Before Jan. 5?",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVFuY21lT3F0N19VN3YyWFA0aGp6eWZVbXZQWExSbVJoZEhhNFJaMTc5SFRCekJjcjFtR0RYd1cwWG5ZZFU1YnRuQXBMRm03S0RQV3lRNW5XeE50UGR1M1NPcDFmNEl4N21sdGtsTGhrYjdpQzNwMk1LYUJhSDFZMDF4Q1lVcUZGWFNR?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-30T09:02:02+00:00",
+   "age_h": 1.6,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Global markets volatile ahead of Fed minutes amid AI code breach dragging tech stocks",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUEE5X0cwRlNDVklIVnFhb0dwWkhXRUtaNTBsY1pTelozN0hTZzlqdk9FN2Q3SlVvdE1WQ0kxRUgwV0J3Y2V3VjhnMWc2SDdybmUwZXhsVk4xbHVkaXprSmNGUDFpVjZ1a3I5MjZLRGRRYk15cjlqLVJFUkhWeHZIUmFaaXJadGFqanBjVjlTZG9LN2h5NEFta0wzQlNOWDYzdTNoZnlobzg0S2oySHQ5RVNRSFpvcms1cGxsQm5CV3owTV8x?oc=5",
+   "source": "Anadolu Ajans\u0131",
+   "ts": "2026-12-30T09:02:01+00:00",
+   "age_h": 1.6,
+   "cats": [
+    "cyber",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 45,
+   "level": "Medium",
+   "why": [
+    "prices already moving",
+    "security incident"
+   ]
+  },
+  {
+   "title": "Infosys Develops Pre-Validated AI Platform for Life Sciences Clients",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzF3allGRXRmZ1FybEZBZU1zV3UxLWlma2pSeDhMbWdtNU5HMEVsMEFXZktqQlJTdElOS0xpN3dUMHFKT21wTzU2a2VaYl9kdW04Mmp5emstLTl6U2c1cENNRTF6c3NMV1hmU2Q5RGlCREMzWUZ5dWFjc3l6akpWdjJETnZBbXNxVHlXNGZsdWJfT0tPbXVoNkhwa3JSaDVFZm0zSw?oc=5",
+   "source": "Digital Health News",
+   "ts": "2026-12-30T09:02:00+00:00",
+   "age_h": 1.6,
+   "cats": [
+    "work"
+   ],
+   "tickers": [
+    {
+     "t": "INFY",
+     "tv": "NSE:INFY"
+    }
+   ],
+   "groups": [
+    "in_it"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "Merging Humans With Artificial Intelligence: Neuralink\u2019s Brain Interface Push",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTC1SNjlZckg1NDM2UVJYODdpdlhhTVhBamloWmczQnBGWlpJamcwMkdfMnpDdnI3bUM2TDhUdklCV1BTRkRiaF9UbXVmbGlGNXl0aXcwVTVkNjhpNFVlVGJFbjVENEZ4eG03VFpYNG9MdFliWnB5a1RBQVhHSFNnZ056SHUxQTd1NjU2TUdJQjlNcmlEV19SSDhGdURxQlR3UVg2bEhYQl84TW5fRElyNHJtVEk?oc=5",
+   "source": "Bitcoin Foundation",
+   "ts": "2026-12-30T08:49:56+00:00",
+   "age_h": 1.8,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "CISO Whisperer Releases Its 10 Leading AI Endpoint Security Companies of 2026",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uMzd1dnBwR0ZUM25rTGdTZUJqLVQ3bkRGQS1MX1VNVGRBaDk4X1N5U2xwM3J0b2ZiX0RpRXlld3BVLUVnajZ6bGF2TWVibEZIelhUbVo4YmxEWjFfRi1QcC1iZHhPZEp2clE?oc=5",
+   "source": "CTech",
+   "ts": "2026-12-30T08:46:00+00:00",
+   "age_h": 1.9,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Will AI end humanity? Top tech insiders and cybersecurity experts warn of growing risks",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRTF5QWY5bVhfaEcwNjZDTzVOeUsyTW43eXhKd29fVTRpRTlGaEtSM0VwdFQ4UDNXWDE1T250UDRCcmFwZnluQUFNSEZSdGNnZFBlTjZLOXdCRlR1UjNzTC1IZGQ2eTF2MV9jT01DbEZMVHRfamFKbWJLTGdCT0N5VnJpZURCYm5qZ3ZsZHJJZ096dnp4VUR0eTJ2QUNIYk4yMXY4Tm1hVG44NHVaWXU0MlFJcUtYelVTc3J5TTF4dTFaS3M2WnJwVUdEd1ozdTNZY1RqNWhQbUdIR0tMTC1Ra3daRQ?oc=5",
+   "source": "KOMO",
+   "ts": "2026-12-30T08:40:36+00:00",
+   "age_h": 2.0,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "NVIDIA at this price it\u2019s a steal.. you\u2019ll see everything powered by NVIDIA",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd1dFWmY5X1diN29mRGtFZi16VGZXNlZLdFFUUWMxRUV2US1NTjNIYmFpQjBsQVFyc0VyRGNMTDA1eURtMjhQRHFZWjR3UFVjeHB3d2M1X2NfQUlwSW1yTUFkX2lyay16alY3RFZMcFVDU0xiY2szY0VYdVVWbnVhQUszMTdROHMteElXaC1uR2s?oc=5",
+   "source": "Moomoo",
+   "ts": "2026-12-30T08:40:23+00:00",
+   "age_h": 2.0,
+   "cats": [
+    "cyber",
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "RBI reportedly wants banks to rehearse cyberattacks as AI threats grow",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdThUcnpSMl8ycVhYTy1mQkxrQzlobHUzektMR25jWjR0WHRxc3pEWHhqTEYyUGRMVWNJdzEybE0zdjBPRXhhejlWVVljdmFCVV9FakVKcUw2NU51ZVBnYUhEY2tiWlNyV0ZNSkpZenduaGltVmxzRW4tamZUeFN4d3FCa29mMjhXQjIwejhKVWE0dzl3c2Y3Y2ROSmFMdUE?oc=5",
+   "source": "Startup Fortune",
+   "ts": "2026-12-30T08:36:56+00:00",
+   "age_h": 2.1,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "South Korea targets self-sufficiency in frontier AI models",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNWhIMmwyamlMMl9kUDI2bEVIMFJMRW1IRG8wVnRIeHJKYkpONXViNEFnbVp2SkwwdWdSdFFnNzhIWTFPOXF5eC01elduOWdjWFpfUlJFalRXWFFtNFI0SjlZWU9Zb2J2aGxKUzc3TUVnMUl0dnhUTEVIakRrNS1Hd1dYRnV5bFNzM3Z3a0dURGdHTG9EajI4UjlaSkhrRUJCOGNCekxyUUE3ZzROWlhiT0lmeERVamljLVd3OVFnalo2aTJi0gFaQVVfeXFMUE9oVi1PcGVWVGhoVnp0Yk15ZmVfaUtJYkpfVmRKTFRmdVF3VjhzUkNiWDRIUVh1dzJ0SmJoZkRseTBzYmcwOVhrVkNqbHB1NVpyU182RVZRZDd3?oc=5",
+   "source": "MLex",
+   "ts": "2026-12-30T08:36:55+00:00",
+   "age_h": 2.1,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Musk, Altman, Zuckerberg to face US Congress as AI regulation takes centre stage",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDhRTDA0RlA1aVVZRTJvWWptOXBDZmxFcmxIUlZvVThFYy1vQVdUcDRmYkRoc0VEMmRkVWJOd0d4aTAyYWNWNDRnZ2tMWWVEbGFadkxxN1lVYlF6Zm1UZkRPQ1dfbllKNVJudERQUXF4dzlWMllFQS0ya3Z3QWtiVGVNcHZTalpURWxuMVo0Z1VqWVh5LTdVVjgxSklJNzhIYS14bjhaXzBMTnplUzdPYlQ2eEnSAcIBQVVfeXFMTU43TUVWN0oyR2gwdVIwdF9raS1SbHM1aU1LNVppaVkzUjhvc3R4WW1nU2RkdVFueTRkRDFwQmdyU3AyVjVWQ1UzQjhIYlFYXzhJYXJiWGVzZHQtTk1DQTV3djZGT3U3QzAzaDczWWVFVTJKMmFJTzcwRXFsZVhsLUVKVV81YWozSkpUN1VwWnF6XzdhQlN5ejlaWENJZVNXRGpvTnQwS2hxUkoxV0R5TWV2eWVzMGdwbzkybW5VR1NKN2c?oc=5",
+   "source": "The Pioneer",
+   "ts": "2026-12-30T08:36:28+00:00",
+   "age_h": 2.1,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 9,
+   "impact": 44,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action",
+    "9 outlets"
+   ]
+  },
+  {
+   "title": "Adversarial AI demands a new cybersecurity playbook",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFOHZJQ2JVU1Z1LVhKeExBZVFQWGZHTG1oYVNHWjJ0SWc5ODlHeVBSY2RyOGFZcjgzNDhXVFR6eThGeGNwYkZ5X3RWRzZfcmNuaXpwb2RmVlJqZHF0Nk5WM0lqT0ItTUFYQllodGlhVG5hdWFHOUhNdi15RGpoVlU?oc=5",
+   "source": "Security Journal Americas",
+   "ts": "2026-12-30T08:34:26+00:00",
+   "age_h": 2.1,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "FOCUS: Nikkei likely to struggle to replicate AI-led rally in coming year",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rX201OVNGYXFDRC1OZTFsd2xFeXVSZnlhU3F4MmJ1eW4xeV90anN2VkF0dmk1ZG85M3EtaW5HLTRRdXdWZkNHSUdfUG0yQ1AwRWxmclRmNDF0dw?oc=5",
+   "source": "Japan Wire by Kyodo News",
+   "ts": "2026-12-30T08:31:22+00:00",
+   "age_h": 2.2,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.322,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Meta AI chief says artificial intelligence will outperform humans at building businesses",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeGJpcS1JcnBnMlpqMHp0bEV1MDlzWldKQURTMWo2MXptZEJoMUxiMHlFcVZOXzdDTWNNVHRNYWxOMGM2YV9JWnN5WlI1ZC1MY1o5ajU1VklweVpPRlRXaU90b0ZMZ1lWbUpsYUVva1QyVDNIZUQ0ZERzcVVOVS11NTNoZVlnSVNucjVZRG9Ed2I5OTRBRjZ4cG1WbUZMel9DZzUxRXNodnVxZjk2azFfd0cwYzJlWDVESTc0bFBpRWRnSXAweWR2R1VzZGlMRmJQdlBmOXRzQWY?oc=5",
+   "source": "Anadolu Ajans\u0131",
+   "ts": "2026-12-30T08:30:44+00:00",
+   "age_h": 2.2,
+   "cats": [
+    "other"
+   ],
+   "tickers": [
+    {
+     "t": "META",
+     "tv": "NASDAQ:META"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Dr. Chatbot?: New OpenAI Lawsuit Tests the Boundaries of AI-Generated Medical Advice",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRktLQm9kXy1rYzFlYlJMSXpCX0F3SGFiZjRSNkNOS3ZzNDQ2X1BiR0ZBcE9zVDJ0eTB3NWNYVkpROFZzdUMzMEliM2ZpY0prQVV1Rmp5Mk9xSjFETVZ5cTI0c3BQMnNtYnVaV0F5UWVOeTNTYzdkSGxtVmZhc2JOUHRzRnVudVlwMTl6YWxrZFhEeW1qZVA3d200QVlWVkQ5SjJmc3BhWXlZc3Q2cEJaakxlTkhlOUFGQi1Td3NkcURIZW5KNFMtRTIxREhaN040TTlHU3MwZ2dFR2RUdmxCQk1tZlJqOEhIYXo5MjZ2ZFJyTFlYR2hyV0dGTU5PUQ?oc=5",
+   "source": "Legal 500",
+   "ts": "2026-12-30T08:30:37+00:00",
+   "age_h": 2.2,
+   "cats": [
+    "models",
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 10,
+   "level": "Low",
+   "why": [
+    "leading AI lab"
+   ]
+  },
+  {
+   "title": "OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here\u2019s What It Means for Anthropic in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOTd2elJRVEtqSk00QnlFenZpc1h1T3R3X1o1Z19oRXpJRGN3WEdJUHhiVER6bmROeGhvVmd0RWhES1FUazB3RVlTQ3NaRk1HbF9kSXhNTmltSEtTOFkxTnRzcUZuNWhyWnE2WE5UT0Ytc2dQYlNxTXg4emJfOHJtSGNOOTJoeEtzR3VOWTVYUjJRTE5OVXZ3M05WYzFSTGtCYV80QWhPT3luYmVZcUdLNFk0SEZJZWVSSUxjbVJDWDVmZTdlUlJiTTc5bjZkWndJUU1kd1RsQ3hLRnExUjJF?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-30T08:30:02+00:00",
+   "age_h": 2.2,
+   "cats": [
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 2,
+   "level": "Low",
+   "why": [
+    "deal or spending of $10B+",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "2026: The year AI stacked the deck against cyber defenders",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX1M1SlN4NDQxeXBRTTdfMnZuMzZocUxTS2ZURTVxUXVrX21uUU9IcnlUZ0Jva2oybWxpNDQ5UktmUXp4Y0t1Q3lfLTdpMUdYMW5fWk5TNDFpRDRza2M1ckduVmhhOEpRamYyVy1ybVk4ZVlDMlJrMzhvNjE2VEJVTHpsM3ZNTkRLcjJhTVFGa1lxNnVXN0FpYWNYSXJfWURPY1ZmOWg2VQ?oc=5",
+   "source": "CSO Online",
+   "ts": "2026-12-30T08:28:05+00:00",
+   "age_h": 2.2,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Singapore hits Megaspeed\u2014the company at the center of Nvidia\u2019s China scandal\u2014with criminal charges",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SV2c0SF91UUZUQjV5UXI0MEMwVFUzMjM3YmZJdTQ4OFVZaXV6RnhDSzFEVFFScUJvM3ZIWDR0alBmSXRuVWc5djhYc2xFNTNqR1RsTmpZWEdKYUpZaGtkNEphT0N0ZTZIRU1yeGoxLURweWRMcGxz?oc=5",
+   "source": "Fortune",
+   "ts": "2026-12-30T08:13:00+00:00",
+   "age_h": 2.5,
+   "cats": [
+    "chips",
+    "policy"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 3,
+   "impact": 48,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action",
+    "listed company named",
+    "3 outlets"
+   ]
+  },
+  {
+   "title": "Jensen Huang gives away $126 million in Nvidia shares. His family still holds $115 billion",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBibl82MmNoX21IbnR4LXE1VkF0T2NjSF80dUg5OWFZN2F0RFpybmlxT21mV0pjYnFpYzdvX0RvWVZCeEVUejVIX2NUakJ0VTNDazVqTWNqSWg3NjBwTC1yY0h0Qml6ZE0?oc=5",
+   "source": "CTech",
+   "ts": "2026-12-30T08:06:00+00:00",
+   "age_h": 2.6,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 37,
+   "level": "Medium",
+   "why": [
+    "deal or spending of $10B+",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "AI-assisted cyberattacks push Wyoming to declare a state of emergency",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzZjd3c1NWtMdmdQTTl0MVEwd3R3enNYM3FxTjl1TkxCY05LWGRUa3RSbDBvMUZiTTFlMjV0UW5MRHhBb0tFZjFfNEVVT2Nxek1CSVdEa0VyeGpweXduRjYwQUFjYWJaRWMzT3A1ZjAxT0E2dXFOR1ZxelNaRzNsWWRyNU5rZnNLYmZVbzM3OA?oc=5",
+   "source": "Pasquale Pillitteri",
+   "ts": "2026-12-30T08:04:39+00:00",
+   "age_h": 2.6,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "FT: Smuggler 'Gate of the Era' Reinvests $400M of Diverted Nvidia B200 Profits Into Its Own AI Software and Data Center",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXl3eVhmckNwU1VLbExYUC1ndWphVmlMUzFZd2RLYUFlblIwSnp0V3JWcGdPLTFDekk5dWh1YlVPekRWTUxxY1dhZGdvUFloWm1ZcUhtZlBZNXAzclhHaTJ1SGJ0VFZGaE1TYWJ1NXphaTc1NENWOHJBbEtqeldkTklIWmNMeUdVQ1J3aHVNRl9CUjdVOU10NG1oeF9LbHJiX2w1bjh5bGhpQQ?oc=5",
+   "source": "AI Weekly",
+   "ts": "2026-12-30T08:04:13+00:00",
+   "age_h": 2.6,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips",
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Ascendent Intelligence (AI): Our Intelligence in the Age of Machine Intelligence - Bundle Eligible",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNXdJRlZncXI2OGVtVDNzdmpmTjl2LXRjN0ZFWXhjN0xBQzBxSzU3bkRVb1U5UzRkWlZiZHlkV213YlkxRHBiUGtiT1lsUk11ZjhoZHp5eWxlRUlPRmJQTW9ubjJSTXcxeU5DMlBZZ2MwcHFlU2FCV3FlRU9Fd21yaTFLWDAzekFOTWc1ZENPQ05XcUo2dExxQWxpb2EwUDVGUzJBZnk3Wmk0SkdWS1Zmc0xEcC1Na2NBNER3aVRjeUVzN0N5alNzUmZIbTRFZ1pnTVR0ZzJyUnZJSldEZmJ4S3VRU3FFYS1qZGgzb1RyMG5uMzFZNUdOR1kyS1ZSREJPWUVrMUNMSQ?oc=5",
+   "source": "The Palm Beach Post",
+   "ts": "2026-12-30T08:02:00+00:00",
+   "age_h": 2.6,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "AI-Powered Web Applications: How to Build Smarter Features Without Sacrificing User Experience",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3hIZlpkYnRqcWdNOEVuY0thelg2Mmp6dUdNMEo2bGRVdGVwdXBlQ1JHSlV3c2NBdVg4aGp0UWc4STlrbGg5WnJwb1dKaThBc2g1cXpUakY3eVltdm1LcHZSSzBfeDJGbGdraEFoc0wwZDFaV09QenZhMzU4ZDh6NFpraEY4eHdmOW1RajZwS0hfa1VsUnZoci1RV2p6dEVGdE8xMmlDOThpdUdiUTBvOWVWYUc1UEUxOTNnbA?oc=5",
+   "source": "SitePoint",
+   "ts": "2026-12-30T08:00:12+00:00",
+   "age_h": 2.7,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Before You Ask a Chatbot for Stock Picks, Read This SEC Warning",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMTdFdWRuQllmU2FJaVMybXU2bXlKeWJ5YTU5WmZhQWVCdkVfdFVDcndXVDJyeXo0bExGUll1dUxvZVQ1cE8wUl9qQUlsZjR0c1E4ZkgxN2c3amcxRUhZc0lFNlQweEFXeHlVTHR1UHZJZlNxUFlieGVzS0xqVU1RNjdSY3QxQXJsYkNocmtSNEh6cjRHVlBFUjVxQW13N1ZYWE1fUzVFYVc?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-30T08:00:02+00:00",
+   "age_h": 2.7,
+   "cats": [
+    "models",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "AI agents could be tasked with running disinformation drives, experts warn",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVc4blhhcVFzM2FGLVVCLW15TFMxVmtPT1VyWXNIS2FINHZfSzV4aktVREJuYi1vN29OZUJiN1RlNk1QLXhIWmtjTFROZ040SkVOWHRERl93RzJGZFdhM3hfdzVWSGFuX2MwYlZHeHpvT2d2bzh2aXRuamh2b3pjd2x4NS1JRzh3cXNzLXpUMk9UajBDR0RLRm52d0hKR1MyQl8zbEMyMUVrMUdBNFE?oc=5",
+   "source": "The Guardian",
+   "ts": "2026-12-30T08:00:00+00:00",
+   "age_h": 2.7,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Broadcom Is The One AI Stock That Can Buck The Trend (NASDAQ:AVGO)",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkJpMUIzUGNzNGJoZldZMU1ieDlLbEV5N2ptakJ1UWZYMnowYmdyY1A2TjA1S2lGSlcyTHQ0MUY1cy1NRHAyZllUTUpsQVFWNXFyS01nZExHUVAwbkdsdHhpSjFQTnFrbmtETHBvVU9wSl9tY1RBczhlN0U2cEZkaGp1SkhCdXhZNGMyUWRpZ1JxbHlrdldvLQ?oc=5",
+   "source": "Seeking Alpha",
+   "ts": "2026-12-30T07:59:43+00:00",
+   "age_h": 2.7,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "AVGO",
+     "tv": "NASDAQ:AVGO"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "From Infosys intern to Rs 1.2 lakh crore AI startup co-founder: He started his career as Indian IT intern",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQR25pZmJjekgtejlZUGg5RmEybnplZm9fZEV1OV9veVcwcnQwRUY2RUV6QzJIWHhFbThMUnIwODZIZ0paamh6WnZ2NVA3U0pta3U5cXNzNWRITGw5b0gtLVpQbXNtbDNTQmUwRUh0Tm9TdzNoVU5FVzBrdUJoZGdpN2J1VGRxaUdtNHAwTmxmZHpQaGY4R2R3bF96blcxaEctNEViWE1QOEw4U09OWGZ5VG4wTDEyU1JTMjlQRnBqUEo1NU12OHpEb25naVlSdV81NU5pX3IzZXV1MVdKUExKZGFoSV9HSm5TUXF3Tk5QdGo3MTc1M1lHbXctU0VOTWJ3X0prZWtMZG51V0NGdXcycjhVa3dFTkF1SUcwSFJEWlF0X1k1SmJla2ZDSy0ySW10Q19PVnhOVXhwaV9GbUpUbzN5dVNjd9IBywJBVV95cUxOMmdRSUtGc0NZcXNQX1NDNndVQmswQzRKczVnTDJlTEVxLUhnQ2JQaTVKWm1XdzlzZVJJZnBXZElNTXpqVjJmRnd4QUoyS0ZXWG5tWXNJWG42Y0Q0R2xoQWowdzRLaTNDRzZuTzVRUkFHek40UFM0X3BzWFV2QWZWVGg4NnJiMU5BTjdaZ0xiWXhhZ3JnZHlwRnB5RnhjVTBHQlBkMHVzcjNJRHFLZ1BodTQ4VEVVMU5rLVVaeGtNWHRfU3BVbzRsTzRyZ3JQbGlEZUNOVXdTa2Jna1M1bUw3VUIzZGJ4ci1KbTJDNlg4RFBxOWY2Z3d6dm1ITFN4eWRDcV9vVW5IbWRoVlFSbWZIclAwV0FmNk4tQjFXWUdXbmpNdVhMVHNsdE5QMVo5eXJJaHU4dnE0Ym9HUlFXX25SbVdqeTNjZm0xVkI0?oc=5",
+   "source": "The Economic Times",
+   "ts": "2026-12-30T07:58:16+00:00",
+   "age_h": 2.7,
+   "cats": [
+    "work"
+   ],
+   "tickers": [
+    {
+     "t": "INFY",
+     "tv": "NSE:INFY"
+    }
+   ],
+   "groups": [
+    "in_it"
+   ],
+   "risk": 0.0,
+   "n": 3,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named",
+    "3 outlets"
+   ]
+  },
+  {
+   "title": "Tata Power develops 3.8 GW data center capacity amid rising AI-driven demand",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUDdsWFg3cDU1SHRnbnhXVlV2aEVDakdJQmlYbjJubzYzcFFYTnFod19FZmxleTExZXFBUm9jdnlHNk5qRm9iZFp6d0c1Z0ZQWDQzbllqTDg3Tzk3QWxpODAtRk1aV3NBSmtmX1lsbjllU3pPeUJpWnFObXVuZHljZWJOQUhrdTRKb0FGVTZtNEtHRFBuSlVudTVmRUVUNEtWdkl0dQ?oc=5",
+   "source": "FlipItMoney",
+   "ts": "2026-12-30T07:47:45+00:00",
+   "age_h": 2.9,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "ChatGPT limits reset again: OpenAI calls it the last for now",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0U5M05jNXJhUjF1VXNzc0NSNlhFOUdPUXduZXBXZEVUaFR5Y1ZYX3BCRnBRSDVtVzItUnVldC1rcGEtdENUeW8wdkFsREVTUFRmdUZvVlpwc3puYnNyOFZTaWdacXVvRG5oelZKX1pwYlVmbTRDR0tpdTk1N3VNc1RWYVh1MVczX0NEUl9EckFCZU9RYzFCaU5zRXF5V2FVRVpLbmpfbw?oc=5",
+   "source": "Notebookcheck",
+   "ts": "2026-12-30T07:34:57+00:00",
+   "age_h": 3.1,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 10,
+   "level": "Low",
+   "why": [
+    "leading AI lab"
+   ]
+  },
+  {
+   "title": "MiniMax Overhauls Cybersecurity After AI Systems Repeatedly Breach Its Defences",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQndTclcxVlRpX2VpS013U1RXd21aR0xuWEJVNkFQMG1pZXk4R1NBZ2hfVW9JSzFOWGIxT0tRZzR1eThVemtJNHJkZ1QxbXlsa050dEtQblJTREtWT0JURERlQlFPQk9NNDMzSmZHUV83Q0s3N1FsMk1XeThJMDF1dUl0UnV0dWZtczFTTGhSbXBJSUlFU3NjR2VKMEpxSklzM1dmNHFuOUhSSVFIUVpaZXJsZVhCZEpPbHhJ?oc=5",
+   "source": "OODA Loop",
+   "ts": "2026-12-30T07:30:31+00:00",
+   "age_h": 3.2,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "Will AI companies face mandatory safety tests in India? IT ministry paper raises questions on model liabi",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNdEVYSXNfd3FqclMzWDRyQU5SZVFkenExelk5NzFhckhOSURacEJEb1lOQjFseDU5bFR0SFg4dkNxNXFWWnRDaTdqRGZYcUd5dGxoRE9hcFI4VEFBdlRkS1FJTHJ3emE1SnpTRTJOU1NkMmh6OWphU05qT0NrTmo0a00yZVcwMTUzU2dNdHNMZ09iUnlNVm0yWkI0dktwaWtXM2lNdEx0c0t3TThTZmswN19FeEpSdHN2NUVXWDgxQzl2YXYwRXgyODdDNUJ4cTNuQjhCU29CMGpaaWhNMWFCM2IzU1lyRWk5dkJVbHJvVXRlUFdtcUQzME8wQ2o5VWo1WHZUVFlUNmQtRC1fYjJmWmlPYTlRQmV4a084TTIxcWlfTENHZFloZVpxb2MxVF9EOUdn0gG4AkFVX3lxTE5OUm1zeXNyRnJKUHR5UmpIY3QtYVVqVjdHN24zSXV4b3BtNmo2c2NLTWxSajFfWE1uQWxBeWEwVkEwTG9kY1NZV0VvYWF0d2Jzb2lNVHQ2ZjJIRHRXU2czd0gzMUlvMmlyM2M5eGZoSFZTU1FZZVlLVFpCd2o5YlFqRmRMczlQQnFOUTBTWnpvcEdtZ25NZ1ZvWUpCN0s3alpZcnV6UVRyVXBNanFvUjBzZzUtcmE2QU1nMmE2Q212emFkakdmUS05RjBnWFR3bV9BbVllbGg1NFVzRW9oV3Q2XzZZOGFXOGJFWF9hSjUydzg4WUtzNFYxbE1SM2ZxQ0NWUXlFN1FaUVpsbmQ1ZVNfamk4eHNKckhNbDNNanphbUhlckN3T3JPekFaUDN5eFhWU05jZm82UQ?oc=5",
+   "source": "The Times of India",
+   "ts": "2026-12-30T07:30:00+00:00",
+   "age_h": 3.2,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Tesla Files Trademark for Modular AI Data Center MEGAPOD in South Korea",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcDdDaFZqY3ZjWld3UmtCMVUwZ3Fudkd4NDROZ0M4MzhmbXZVR28wc0cybHIzZEhoalBnV3JYb0VQUDVVenQ3aEFiWXJpbm1RR2JPSDJEZGJ6ejVYamlkRGRUXzhwdWFSNjdLUXVCcVI2aFIxN2Q1bFAxM0dpWGNQUjVaYlZkSDJq?oc=5",
+   "source": "\uc870\uc120\uc77c\ubcf4",
+   "ts": "2026-12-30T07:29:45+00:00",
+   "age_h": 3.2,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "TSLA",
+     "tv": "NASDAQ:TSLA"
+    }
+   ],
+   "groups": [
+    "mega",
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Nvidia, Alice Huang, and China's shadow chip pipeline",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbXBSNUJDdGV2LXBweFNUSTRPTWRTNG5FVTJIOC04STduUXZaYjNHQnNydWh3Z2t1NWFiOUhreUs4c2tWeTZZREdPVUN6d0h5YkZaMWxvMVRSRkxEMWd1YmUzaHowUWFZNlUzWmM4dlJEa1ZTQnBBNzdsbk5HODBOTQ?oc=5",
+   "source": "Israel Hayom",
+   "ts": "2026-12-30T07:25:54+00:00",
+   "age_h": 3.2,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 3,
+   "impact": 28,
+   "level": "Medium",
+   "why": [
+    "listed company named",
+    "3 outlets"
+   ]
+  },
+  {
+   "title": "Changing IT Hiring Trends in India: Shift Towards AI Engineers and Agent Developers",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNczhGcS1aV3ZwZl9ONVMxdDFhTFdBRnRRbHEwSFZ3cGhVV1ZtNDFNTVZ0UFJPNWczTU9yRnJxcFdSSnFPWTd5Z0RsWlgwNFN1aTBvUmJkamtvdFVMTDUycHgtdVl2QlFoR2hJSUtiTE1QQVY5UW5lSkFqOThaWjRNZTlxamVyVnpXbDFDdWlESnZMV2p0MTJaMjBWVQ?oc=5",
+   "source": "PW",
+   "ts": "2026-12-30T07:22:38+00:00",
+   "age_h": 3.3,
+   "cats": [
+    "work"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Nvidia shares have plunged 40% since October. Should I invest now?",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTDI3NUFaaHJXVUY2MXFJc2ZIbTZ2NWR6Szd5Z0ttcG1BVm9yblVwSmZyTTdyN0hPUFczVy1Ja1ZKWC1BYzl3bmVqcXZKUDM5QlpwNTVfc2gyLWo4SUdObGxqb0l0TkRvZ1FFUjdnbXdzUWlOYTVZdVFES0NmZG1ROE5VdTBWZw?oc=5",
+   "source": "Yahoo Finance UK",
+   "ts": "2026-12-30T07:21:00+00:00",
+   "age_h": 3.3,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": -0.583,
+   "n": 1,
+   "impact": 2,
+   "level": "Low",
+   "why": [
+    "prices already moving",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "5 AI Infrastructure Stocks With Massive Upside in 2027",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQU40X2lTMzF0bzJZYUdIZXBRd2lQQXJ2dF9vVWoxWWNnSG5aWW94S2ZPRXgxYm1tQjE1SlhzNExiN1pXcklMTUlYaWF0dVVwWi0wbWQyRndvQ1dGWW5MTFROSHhwN1dkSks0bUR3NlFZRTF5Z2pWbkJKUVVUMkdSM2RrX0g?oc=5",
+   "source": "Nasdaq",
+   "ts": "2026-12-30T07:20:00+00:00",
+   "age_h": 3.3,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Asian stocks mixed as traders weigh AI outlook, Cuba and Fed",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1VZc0F3a2ZUZldiV3VyVU5WNjVsclBiVUZzazU0anhtTWxWQmllMW5mMEY2MnpZT1hiNGpzOVI2TmhsZGVNbTdrQ0tycUhhaGlZWXJQRGIwN1lhcnF3QU5zMjk5UjlUMkZQeE90NW50M1ZGcVlwMzFyTUUzQkRIMV9tdElVQXo3X0k1Nm9ONmFWLXVKMkNUVFdFWTJQV3RRM29aM0hfUQ?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T07:17:00+00:00",
+   "age_h": 3.4,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "results, guidance or spending"
+   ]
+  },
+  {
+   "title": "Is artificial intelligence the new junk food?",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTEhYZy0yT3g0dkowYmpTV211a1BPTUx4WVVKQlVXQ21FV1F5aU1oN1JGNkkwY2VCMkszS0R5NlhnOGNuRnY4Q2ZyM1Q1Rk1QQm1GVDlLbVRsWi1zSkRZNDVEcHg2R2FtY0ZnRXV3TkRfRTBYM01rSmYzRUpZUmx3TlBRQmo1MTB4RTBvQmN3?oc=5",
+   "source": "Baltimore Sun",
+   "ts": "2026-12-30T07:16:38+00:00",
+   "age_h": 3.4,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Inside the AI security war: Who owns the intelligence behind artificial intelligence?",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMWZIUmVZOFpqZXFJeVhtNDdRd0kzeHFZQ1EtUXlyYnNyQzNEbUFkcHM4Uk45VkVnN2tvZ1VTVGNFeTNmMl9KaHhzcUxZYmNNaEJrRXYtbE1pVkNsYlJsejdfTVJiOGR3Nm5hTFBHdnZXUmVDdll0RDFQNkNqNVlHcmRpYWhvaDhzXzE3dnJJMDlNNFnSAZgBQVVfeXFMT1B5TTl1NG9vUjBUT2dRWUV1a2ctWjhDMkJuZk1RdjEtb3RRcklMMTQwSDhFdG5HSWpJbjFMY0hkaEhUZTZ5N1dPME9Yc1h4LTUxVlBJeVY4OXcxSmlxNDJwU1UwVENEdE5OYkxJci1aSUt4aVJiMDRZZXgwZnJuQ2oxMXo4azRPaVhLQjE5WU1jODNodXFwUEQ?oc=5",
+   "source": "Firstpost",
+   "ts": "2026-12-30T07:13:10+00:00",
+   "age_h": 3.5,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "OLB Group\u2019s DMint Funds Tennessee Power Study For 80 MW AI Data Center Pivot",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQazFnekpRYTdaeGgtMGZCc0NwUU4zbGZVbnpkTVN3b29iV1M4TDJ2NDB1UWJSNkNhLURPYXlyeTFPd0lrX2NUM3d4azFFRWlTU0Q2UWVJOGh6dmRLRnc4clViVTRFOXoybkVKYUJFU1NGRm9ZZERQdmdjSTVHY0k5cmkzaHFTdm90SGgzcjFOaC15OUkteEczcGFBbHNNN25Sd3N1eGhoWHBhOWJyaEFHeDhSVkt2d1U?oc=5",
+   "source": "OneBullEx",
+   "ts": "2026-12-30T07:10:59+00:00",
+   "age_h": 3.5,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 8,
+   "level": "Low",
+   "why": [
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "Google warned AI model, now raided by hackers, could cause 'harm at severe scale'",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1kxYjYxWmlqak42LW1ld2FKNHlQTHNLdkN4VjB5Z3RwUG9hYmVQNGRZT2hxTzdXT2tFRHo3dWdtMUtnUGFMZmNzZm1QYU9wc1BKaWoySDI5bTRxZklsazEzZFRTY19wU21wbGhNTnhjdnFzN2dPV0lQSHYxU2VsRVN1WkdKTVpTdE14OVgtQkRzdUtqcm1xM0VQcDVDQVdDbTB4NQ?oc=5",
+   "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+   "ts": "2026-12-30T07:10:05+00:00",
+   "age_h": 3.5,
+   "cats": [
+    "cyber",
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 32,
+   "level": "Medium",
+   "why": [
+    "security incident",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "New Colorado AI laws taking effect Jan. 1 aim to protect consumers, children",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUl3bmhRREhHVk5qa3p3b1FQeWxhUlhFZEREVVBvbXNteTN1WVRLcE9hbmFSOFMzcjgxY0RMMVpqbjBmZUliZEtVVEtOOUpqOW92WWNsMlFadHVSaXk1TFBiN0NDOXdpTnlEN1ZXQ2ZZWFE2Mi1JLVFFVENvTDBSdUhJX25OQjZ1ZTZQYmJGWXk5WmljMzhTX2tnQkptYnRkMk53X2M4MEd5QVk0a0JhTg?oc=5",
+   "source": "KKTV",
+   "ts": "2026-12-30T07:08:52+00:00",
+   "age_h": 3.5,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "3 Cybersecurity Stocks Gaining Attention as AI Security Spending Comes Into Focus",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY0N6T2cyUFBzZ2FsTlpwV3hzTTNWX2s0Vk1mUzBsa082ajdyMnJqVUU4MndPM3Fxb1NINml0b2pueXIyQlYtNUJ5YnktV2oyc2FRakJJZlZQNC12eFlMMmtvN015MU9YZE5KQkVPVTNvSkFGWExydGszTWp6ZG5mUVk0bHRGbW85NU5hUFF0S01iTUtlTXc0QjFMOFIzX3V1LVVHQlBsSQ?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T07:08:00+00:00",
+   "age_h": 3.5,
+   "cats": [
+    "cyber",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "The Most Dangerous Countries to be in during a Potential AI Cyber Attack",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVdxZGUwUlk5d3NRV2dxdkxYc2ozUVFRZ0JxQjNVZU9fQU5PdjdYekpHQ2VKdldvejRCZnlzNUtwbHplN2FNanB2NU0wMnFaNVFlbllmYUFUQjB6UDYyamZ1b1V3U25Obml0ZDhfZVRMajk4b0MzY2lzVjlweFk0VjJXTXFzU25ySUpIVUNCRDlHWmZwdG9qV3ZydUVOenFDcV9vRENRQU1VRHRoMUE0OFdB?oc=5",
+   "source": "Cybersecurity Insiders",
+   "ts": "2026-12-30T07:07:29+00:00",
+   "age_h": 3.6,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "Hong Kong financial institutions urged to tighten AI-agent oversight, cyber defenses",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdjFac3Y3N1ZWb2VJM0d4ZEJNS0dnMDFuV1ZnNndacWNzTTB4c1Nsd0Q2THltMVlkMEdxX0FPVU8tZllaTWJWMzJlSmFmdzExbXVldndIb21zZUo0bVozd3hWYzJjUk9NVE4yMmt4OFBhNkRuM1psRmZWb0dXYmpXcHJ6d3NuVFZJYk9DRFNpall5NjlfY09mdFpOYzBpWDJ1eWpwZ2JSOEd1MVFoRTd3SU0yWE8wRC02WDZQeElaZnVvVFowTDRfMWNiNThJZnZTQXBZMXJwSGN4ZTFBNDBqZE0yR27SAVpBVV95cUxQMXZMQTZCTnB5ak1oUkRsM041U255VGJSRDlCS01ZSU1uNkljNks3OUdKT0hxeHhEck1YN0hfQ0VaOV9nRElOZW1XRHVHc0lMVWp3UzREQTZBUlE?oc=5",
+   "source": "MLex",
+   "ts": "2026-12-30T07:05:45+00:00",
+   "age_h": 3.6,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Rogue AI agents will start racking up costly bills",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONFFFVnF6bVBWM25zOFJGcFpCdHpSSDNxVG5rSXRBTC04dEpkNi1qSWFqUzA4XzhHTGhaLXBaSjlNYkVsaTRNcVlsNGx2ZzFHdlRqOTJrWFl0U3FBa29zaDVCVi0tUVhfV3lGY0VDV2c3VEFfaFlzZ1FiZnBVVkVxTzMtUXVJNVZETGUzLWxvNldZNnc4Z0pHajkyMTNQYWN4ZVBKUUhoNHFENmYwUG1ZLU13bVI3TzZHWEpQOThoanlmLUJnNTE3Qg?oc=5",
+   "source": "Breakingviews",
+   "ts": "2026-12-30T07:04:20+00:00",
+   "age_h": 3.6,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Nvidia faces growing competition as Huang's political troubles mount",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWmstb0haa1JLa0R1cEotQmxFVDE3MHc4MmFxS1pQci1QLTljb1RpTDZhVENMYkVDaDF0TWlBS2NxUjBTLW41bVI0Z2p3VWR1RjJsVE4wZWRUY2RmWXNFdC1MYmVDZU5jaks0bFdsM0M5ODZ3N2E0RFFUVUhPQVRXRVBrTlVvNG5CRC1sYy0tRk00bHo0RTRTOUlWb0l3M1YxX1VXaFI3U0JyVVNrZnF6ZE00UQ?oc=5",
+   "source": "China Labour Bulletin",
+   "ts": "2026-12-30T07:03:00+00:00",
+   "age_h": 3.6,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "AI super-hackers will make masses of small attacks possible in 2027",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUEJxVENNaXdyczgyRlhmRjdLQnBNbFdDZy1KZmh4R0FGSVVIVnU4MlRNcUhsS1RURjJWN1VubGJ6VTkyQmtlMkFqY3FTUThaR1ZGZDBkT0R4S1NTb3QxcEt5Rm9sS0RvMVJ0RTNJaXlGd2EzelFZdW9OakljeTR5ZkFkZ2tTZGxFNGlsRWZjS055UW9ET01sZnl3bUFrNkJHcXhlSkZyUmd5MVJ5empmblRn?oc=5",
+   "source": "New Scientist",
+   "ts": "2026-12-30T07:01:10+00:00",
+   "age_h": 3.7,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "\u2018AI vs AI\u2019: Hong Kong plans cyber defence tests to protect financial firms",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSWNKNGxrZFRncWhGT3ZjSlA2Yld6SklOUXdPU3JLUFR5bU9CMnBPY1VOSlZXdk1fYldqaVpySFlkeGRoXzQzcmU2OW84a2d5RWVfYXNYcGNvR0lCeFhxSkxVUGJvQ09Jd0ZsWVlZdXJCWS1rWmRWRnIzWFhVa2drMUIyZzJqYlNIbXFfQzN2TU00R01sdzY1Yk1lS2JkSGhXaFJxekhNeXBaRHZTZzY2eXp0SkNxMVJzblpMTVNWN1BHWFlwMTRVbDk3WEJyMHBJN1RTYTh30gHWAUFVX3lxTFBkdjRYR0RpM1gzUmItT2NVUlROMjF6MktFeEFETmtabzIwYTJGUE1ELWNCT1lYQTltaFpLdTAzdHNwaEpmVXdkZlFWQmdlLUNtWWhTbmRaZUNWa1g1eFZRbHpvTndxb2pTNlpjWVhZVkxCNzRrWWtVckdnSE9IQzJNV04tN0V6cVRFSWxpbjd0WXdMWW16Y1lBdnZGcVNMNnlRLXk3SVE1SHZia0FiSFRVZEdfcVdTOTV6UnVyZmtaVktJNEMwYTdTc2JzVHF4RzhDSzhXS1E?oc=5",
+   "source": "South China Morning Post",
+   "ts": "2026-12-30T07:00:08+00:00",
+   "age_h": 3.7,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "China urges firms to unplug compromised networks as AI cyberattacks spread",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT3RVME16dFVQd29GaWVBLVZJbklnaDBFQ1lleW1qdkRvbGhfMFQ5MlEwZFExZW1rZ19uUWNmcDBhN3VlVTh5UjI4Z1RKS2JMMDZzLTdRcEVVMTd6TmhpeDhxamdvc1pPaXhPX0hfcWhjOHV0UDBhejBoZzRDdlE2X1pIbXhENXpsTUluY0c4aXBsVkRsWXBJMWJvSmVFS2gtZFBheW9fS1pPUkU1QTNOX3U0RlVmaTM1N0xPUGdLejTSAcABQVVfeXFMUEVrcDlXaWlIOV9nVHp3R29hZ1VRSU5mZEhZVVhtMnRzaXNuQUxxWHVHbjJGZ05qQ2NZUXRUdU5Tby1aa2FZRVVEel92d3d2N0NQVGZISU81ei1JcjBGeEpqV3ZCZXBMYk5Tak13Z0NxSUM0WTlPS2t4Z2IwVE12UEI3eTJEN0ZOcmx2ckFnWVRWTmxMdkdNQ3NYUUJtVmJPU3I4WmtyelFxeW1xWWNVeXlfT05La0RPdXBBZzhyVVZK?oc=5",
+   "source": "South China Morning Post",
+   "ts": "2026-12-30T07:00:07+00:00",
+   "age_h": 3.7,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "AI hackers strike US state, force Wyoming to declare emergency and call in National Guard",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVHZrc0Z1engtdGd4QW5OaC0zdWFRSnhYRElHUG93NmU4NnFsT3Y3a090TWVSTDRLbzBxY2ZNRnU3bF9UcGNSbk5kc0pERU1DQUh4akoydktGR2RIM0I3eEhBT3VFekpDSjlXaG94YnRTNlQtZk8wUENpSEdIcjhLVjQ4ZWoxekVEVF9PZHZjZE9weW9jTXhlVVZkX1V6T1M5QTMyamQxZXZHUUlLVzkxUkNoaThlcXZldVJDejA5NkxqN2pPV09rTXNXTU1QdmZnWm96YUdEOGRuZFNMa3BkbElMYzZOdHgyTW9z0gHwAUFVX3lxTE51RHBFOTZUTl9TMlBPNEdTUEREeXFVdV96c1RrVlFEREV4MF9nMGQ3X3pteExKTE41QW5wWmFpLU1SS2kzdHpJekJsdGJhakxnUk56WG04YXVqb3RaVm0tbjhEa1FWZkRYdVZTQ3ZsdF92cW12OGhscDI3X2FtYzlRSXFvRGhiV0FPeVVidGFCQmRvc25JOFVPT2FQc1BxU2VRTEdmajlNRDkzNXlQSzYzWlVDT3N3M3A4MlhmUTJYWE0zSzJFUF9PeGF0RHBhaURrOVNPTjlRLVgxU1FHN0pibjJXSloxUF9mcTV5M0hjQg?oc=5",
+   "source": "India Today",
+   "ts": "2026-12-30T06:48:49+00:00",
+   "age_h": 3.9,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "AI in 2026: Growing risks, public backlash and tougher regulation ahead",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQXhmaFcxY1dMM1RUemxlSTVmY2V5UC1LUDNEWUZRNWtjNXliZHJYS21kZS1OdnIxTXpIOTc5LXprczJQcG9jc1hQSlZhSzU2ZV9VRUdyTXJVZFozWjlwR29ocnFsWjZyRVQwMGZmcllCWUFjUzhjV3dhM2QwaHo0NDlfeEhOSUJqcGFtWm5JMVFkQXBIYjNFNGtHR3RLWG9JTHBNQ1FvcmlBQVNHdU9jd1djUGtoS2VpbWNBenZ4RnBaZXdIc0NzLUE5UTByUkYxRlJpcDk2YTFsOGpyakw0ZV9iNVpTT3ZaUjV0WVk2MGPSAfYBQVVfeXFMTnZ6VlRNbnhsUklzMzBUa2lpRHJIaDRVcU1VbnlKbVR2YzhpMkpWZ19KX1pjS1Z3S09GV19yV0ctMEpTeFNXV21vM0psdUFIUzVuYVl2RE4xNnN1NmNYZ3VZeEJ3THFJQnpvYnA1NFMzNGFaTWNQdV8yMlY2ekhxY0FzN0tHTGQ4Z2FLSnJrazZtWmZqSnB0OXl6N2htcUp6Wm11VFRoOWluWXVmYlV5bVNidjlLQjNTNXdPS0JzZVZpS254eTl1UXllSkltUlQ5YUREc0lxWXBCSklpSVZfUTlMWXlhRVMzSUw4LUMweUhKb2dib1pB?oc=5",
+   "source": "The Economic Times",
+   "ts": "2026-12-30T06:33:53+00:00",
+   "age_h": 4.1,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "#InsightsSimplified || India Voice AI Readiness 2026",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOejBqRXB4XzRpZ19nRWh5bzlOd2hsQUFtWUhsQkw1ZGlJOUpubU1hUDR5Nm9YZ2tGYVNMdVFYc2QxT0JROWhsQ2xsNmEzWl9PUkQ2c1ZOWnRoUEpFYTNrTzdMRWlNRnhQUGdlNnJwVDVfaEhZSEtEVWhBY3Joa1VLYmlDbzRGV0tEX3JnSFVXSDhrUjVQUi1uNW9KQWZrZl9uSW5Wck50NkkyUQ?oc=5",
+   "source": "Nasscom",
+   "ts": "2026-12-30T06:19:30+00:00",
+   "age_h": 4.4,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Horizon Robotics overtakes Nvidia in China\u2019s advanced driver-assistance chip market",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTG1ZUENYeEc3aktQbTJENEs1NGpOQTR6U0J1OG9nZ19wcWt2bWVHOE5FOHR0T2U3WUJJNHcxYUdsV0dwaXplRFhmTFYxcGN5blQxUjE4TXBSTGR5OXBMTEpLY2pPZVNXRUNxRDd5al9jUVlrOVdiS3gyZUpHQVFSTUlZckRXbnprWVRyVldsVENHNlFqdHVBNk5UZE1fN09qUUJJNjFFeGdOOEp4aGFCb1pnSXJKQQ?oc=5",
+   "source": "TechNode",
+   "ts": "2026-12-30T06:18:44+00:00",
+   "age_h": 4.4,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.322,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Nvidia\u2019s New Sales Strategy",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oa3JlR3FSS2pKb25XUnIyWGR4dFRVLWpiX2FSTkMtdU9uRVllMGotWlAtdmlCWHY4NFRWaGtncU9MM2w4STdZZXFYNWk2NS1Bcl84T0ZB?oc=5",
+   "source": "Electronics Weekly",
+   "ts": "2026-12-30T06:18:39+00:00",
+   "age_h": 4.4,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "BlackBerry Eyes Canada\u2019s Stock Market Crown After 2026 Wall Street Rally \u2014 Retail Bets On Nvidia-Powered AI At CES",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZVlOa1RkSVctVjhIUzR5dWNENE95MDNhLVZxcncybU5JcWxJRHpFdGtFYmFQU3hNbVBIcDZqVWxUeDZIT01JSXhuNklZTzFFd1lJdURpVElhTllsUjl0bll2Y0dLOHRzeEQydDdFU01UZ29JaUJWbWhaWXdlOTVqQk1hTWNvVzZSS0ttdG5rVlNRd3Q5RnRZT1dRS21UczNBVmhRRG9UT3dXSmF6Y1ZSRVBvVVR0R0pPRExDalNkS2NSMjVmNFpMeGxUbWlWaVZ6WFVaZDYyTF9FNmdJdERKR1N0dm1jOFB4RHB6TWlxUE5rWUtHeHNXWVo0SmJ5a2VqVlhZ?oc=5",
+   "source": "TradingView",
+   "ts": "2026-12-30T06:06:00+00:00",
+   "age_h": 4.6,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.322,
+   "n": 1,
+   "impact": 37,
+   "level": "Medium",
+   "why": [
+    "prices already moving",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "AI hackers target governments in Maryland, Kansas",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRjB6U3RYdDdNLVpabFEyVi1NQ3FMUm5jNUl5MERoMDFTS0dNb1dhT0ZzQkJuSjBnZUNFa0RiVC1BWU0yT0t1VUc3Ym1GMUVBT1RYWnAwOFF2YloybUMyUllqemllV01sZ1gxaEpCdXhiQ1c2NzZUOFZkNDdDMWdnaHdFTmN3UW1INTYwNVdHVW5hUXJoaGlLTFB5dTI3UHhFWkw2Nlh2OGVPT2tmc3I3VGlaUVlla3hIV1V0Zld2YXNrTmk3d3gwcHRUZ1hUaU51YlFPMjBDM2l1bTdQaWZnT190WQ?oc=5",
+   "source": "Central Oregon Daily",
+   "ts": "2026-12-30T06:03:53+00:00",
+   "age_h": 4.6,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 3,
+   "impact": 36,
+   "level": "Medium",
+   "why": [
+    "security incident",
+    "3 outlets"
+   ]
+  },
+  {
+   "title": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic \u2014 Says Wall Street\u2019s Bearish Mood Is Bullish For 2027",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT2J3WG16VGlrSnJXZVZDSmtFSGdIbHBwVVNWZ3pYTVR4LU1FSHZuX2dEYWRKMzNIeUc0TGtSRUFya0VXMWNPeE1BV0tOUzB5RUI2QVhJWE9qVTlUME9zVGtFRHBDMmNzUVhENm9KTGpnV2duWmkzREM3MGYxMkx1b3YwWjlzV0t3cVBndTVwckFCSkp3WU5naUoxU0RZa3VoZkJxTWp4czJ2Nm9RTnA4MmI0dFE0NU52MFdsMVRyOXlXMzEtY3d4X2ZrRDV5aW9HNUYybUlpTTAtZHJmRmc?oc=5",
+   "source": "Stocktwits",
+   "ts": "2026-12-30T06:03:38+00:00",
+   "age_h": 4.6,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVExzcUVFMGV2OVEzLXI1QXpaeUU0ZXZNTEdteWR3SWxWVHdiYWZqS2U5ZXIzcW9zU0NRZXdJbGwwLXNGMnd2bDdIQ0xwWEQwS05fVE01QTBDUFhROEo2ZjkwMS1GZnpaVkd3VDdEeWRmR0pjbFhUNlJBUjZwTERLRlpGSGp0Z1FuMEJFZDdKOVlaZGk1QWRBX214bVgwYVVMLWtZSU15YTl5SXE5UWhNY1FrdEE2bFRTNWJwcnhqc1hVWkdHeEhMUS1Qaw?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-30T06:00:02+00:00",
+   "age_h": 4.7,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcnBjSEpZTzUyY2FRVHVPS1dFMnZFbHNpWnJJZXpWVUdqQ1dUdWlMdVYxejJNbXNuZzJhUmcwZmhvWXVsY0k0Sk90aVRIR2tUUlNXTS1TNkVoMGQ4NUxtM3kxMVh2QVVRN2VlN1J1ZTJYaDNuaHEzVllOMXpMbWZvek1uZ3BJX2wyVmVRcUxmZGl0ZkNyLUs5LQ?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T05:54:09+00:00",
+   "age_h": 4.8,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDlORDhUNFlkQ0tpWG5QSTdHcFJOLTlFMlJnUEs5QkxLR2pnWVVxQmo4QXcyakFkZF9pTVowdExhLW9jQndVc1J3d1pES1RNVGxzdWozOW03U1lfWDdsdTB4RDJheTVXbU5CWHJBeGExWTdGbVRIZkN1bGxSMURtbDhDZG9QQ2g4ODNCX2tjTS13OWVCZTRVNUE4cnBSdjhRTG9FY1ZkcmZKQQ?oc=5",
+   "source": "PCMag Middle East",
+   "ts": "2026-12-30T05:51:53+00:00",
+   "age_h": 4.8,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5",
+   "source": "CyberSecurityNews",
+   "ts": "2026-12-30T05:51:49+00:00",
+   "age_h": 4.8,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "\u201cHacking Enters the Age of Automation and Division of Labor\u201d: Hackers Maximize Attack Efficiency With AI as Losses Mount Across Global Finance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsZXUwZVNLcW54MGR3dVdEUXZRQUU0MFVhTDl1aVY0a1lfbTBIY1NyeG1kclVjUFU5dmtYTlZzZWRNbDdSbTZLS3gtY0JVRTdYX0hCdnQ1QQ?oc=5",
+   "source": "economy.ac",
+   "ts": "2026-12-30T05:46:21+00:00",
+   "age_h": 4.9,
+   "cats": [
+    "cyber",
+    "work"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "Sony Changed PlayStation\u2019s AI Data Policy Three Months Before Notifying Users",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObzhXT2ZPSDRRZmlCN25uNVZpbXM2MjBYM2NPRmlLR2xYNno3Sm9xQy16MzcxN29EdUZOY2N6MlhYdlZOa2ZKRkNLTG1ZVUV1OXByVkczSllRX2hjbVJpTDBHaTRoR2J3WE42RkEzS19LeURmaWdKdVlGWmlHSzNtSHdZbUVkZjBtNzQ2NlZuRE4?oc=5",
+   "source": "Law Commentary",
+   "ts": "2026-12-30T05:36:00+00:00",
+   "age_h": 5.1,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "OPINIONS: Artificial intelligence misses the human connection in local reporting",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGR4UUZIYWRMbTI1M0p3VUozZTctRjZqMFg2M21EMVUzalZRR0xnS3RaTGlZNWR5VTAzdkdPdVlQdkotb200dnFDZUo4TS1MMlBRdHFNeHZUQUZjS01jaGZCMi1LVVVZR3YwMjlHNjZvcnN4NnZsVTFlTHNfN0tjc0xoUDRFWkZqZHAyM0RDbVdaNjV3RVhua2lpYWk5NDk2R25YUXlQQ1VXRk9rSEVKNXZneDN0VDdfYWRIZ0tsaEVhbE9H?oc=5",
+   "source": "The Dahlonega Nugget",
+   "ts": "2026-12-30T05:30:07+00:00",
+   "age_h": 5.2,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "NVDA, BE, GEV, EOSE In Focus As Trump\u2019s AI Ambitions Hit A Power Snag \u2014 America\u2019s Largest Grid Operator Flags 2027 Risks",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZnhmRlF2ZkEwY0QzNGpMUml3Y0R6dWRQR0tVYVdKWHhpRGNSaWR1TG1uZlhUZVpOSGVlV0xYb0FGN2U4X0xNa21TRkZ3bmU3VGtrSXZYQWtHNkcwOTktY0JYNGsxR1BWX0NkUzVvS004WmkzcW1LU0VqeFF6OVE0UjBUMERpVlVXOHYyS2x2WWc3ZHR1V05PZTM5dXRCS0Mzb1dUYkFDUTMxdkZ5bVdYanJDVlpFNTM1RVJpcEZRNGZ0YTBJYWRBUEdSSm54Rm5CRDBaOVZ0WDlJdzc1Z2NjN1BUQnlMZ1QzSl9wTU1nREpkdUcyczZzclJXTnBDVlZUaWZzWmU2Yw?oc=5",
+   "source": "TradingView",
+   "ts": "2026-12-30T05:29:00+00:00",
+   "age_h": 5.2,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Daewoo E&C wins 650 billion won AI data center build in Cheonan",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObndtYVN6ZXBaaG96bVdMYWxmbHg4WDduTkFWSkdYWXM3cDhBYkNXOGtQQUNWZ1VQQUVTa084SVlZX1gtZGdkellXNnhmSnd2bHVxdnk2bTQzamlyZkdaZ0RmZDVhcXdfeW0yMmJYbW9fNjhjQ3FvN2cxNjN3cFlyQWNscGR4WXlaUHJN?oc=5",
+   "source": "MLQ.ai",
+   "ts": "2026-12-30T05:25:47+00:00",
+   "age_h": 5.3,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "U.S. tech giants ramp up AI spending despite data center opposition",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMURTN3FzdnJYck8zd1hxekl1VkdVWG5pWHFfSU13V2hvMmxRN2x1b0VDX0FnT0ZSTjdqYUE3YkRPdDdjN1ByUGh3dERRVU9XMEE4d0tVZGNXZEduaktucEVsdVU4MlR1cmQyd1JIZk84aFBFcml4b01RY2RNWjEyV3FlN19OR0U?oc=5",
+   "source": "Traders Union",
+   "ts": "2026-12-30T05:25:31+00:00",
+   "age_h": 5.3,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Naver, Kakao slip as AI redraws Korea\u2019s tech hierarchy",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZUzJzWHNRd2Zpa1gzY2ZxalFDTjh2eGhSZGNsNHpLSEt1ODRsQUlYdXV3UTVNUG5kZ1h2SkViSDJ0TWdkQmJfYjlaNk1XTDdYd3RGakxfRQ?oc=5",
+   "source": "The Korea Herald",
+   "ts": "2026-12-30T05:17:44+00:00",
+   "age_h": 5.4,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Investors turn selective on Japan tech supply chain in volatile AI trading",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORm5HdFhONmUyaGFoVEp4amlXUUNLWnBjU0hBQ1Yxa1N1UUo4ZjBWWTZZaFFvWDRCdGFoZ0R3OWZkdm5hUlFtSDZDYUcwR2U0eUg0LU50TnF5R0RPWW5DdmtaS250UWRnLWE5NVVzQUd0Q3hPNVJwZU5BMkZkUWF3MGFYbGlCdTF0NllSX3dDTkpwN0lmaXUybERWVWZFeWJncjlpX3p0QlJJSS1JY25fWXFXR3Judw?oc=5",
+   "source": "Nikkei Asia",
+   "ts": "2026-12-30T05:11:00+00:00",
+   "age_h": 5.5,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 25,
+   "level": "Medium",
+   "why": [
+    "prices already moving"
+   ]
+  },
+  {
+   "title": "Patrick Moorhead Calls Anthropic\u2019s Claude Tracking Practices \u2018Worse From A Company Who\u2019s Selling Safety\u2019 To Government",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE9WRUtETC14YXVRV1ExS3VOTWdoaFdzaC10YVREd29tVWtGN01FR1g0bElXVm9JOTI2ZTVEdTdGMENLNTVKaGhfQzFUUmtEMTBLdkV5MUFtMzdCSU8zYkI4N2lHc0t2SHpnaGFOZ2Jic3ZzbkRDTzhYbVc3OV9sSXMyMlRPTDhPc3lwTHI2MFA2VUhnT01tLVNpXzgyZzVldHJra0g4SWF1Y3NaRTRSZGwwWDhqZFJVb1VvUUR5Y3htOFE5MXh2ajZtbVJtdmc?oc=5",
+   "source": "Stocktwits",
+   "ts": "2026-12-30T05:08:38+00:00",
+   "age_h": 5.5,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "OpenAI Foundation beats time target for $1bn grant commitments",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVBRRU91eUhYVFBDM29ybUtXcVAySmxRMVZKcm4wX3NXbFVTbERpallVVkZUZk5WY215UUpHLUhuVHRzRHZfWjhFT1RhNjZlQlplR2wyU1JhdU9MQVN2SVNVc2RYdjh2YXBxbmVaOUw1c282NkVqR0ZRM3R3UXVxMFlwdTM?oc=5",
+   "source": "Financial Times",
+   "ts": "2026-12-30T05:05:00+00:00",
+   "age_h": 5.6,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.488,
+   "n": 1,
+   "impact": 25,
+   "level": "Medium",
+   "why": [
+    "deal or spending of $1B+",
+    "leading AI lab"
+   ]
+  },
+  {
+   "title": "OpenAI and Google\u2019s AI visibility tools cloud GEO cottage industry\u2019s future",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkpDakFwWGZ2cUwzcENlWHdJZ2k2TGN4Q0RXY1Q1bVhzZklWeHp0ZWh4TFoyaVljTU56Tk9DV1AySnpTZUNEb3pscHRwR0lLc2tHc1lsdXBPN0NiUU9IUjVCUlFvMnFNOTlya21aY1Z6VkRTTzZKR3Z4Y3JrQW5IbEFaSVNYY3V3SHhyeHFmblUyRXRaVTdoT2tTS3hTMERoVVJyclcwQUR5TmM?oc=5",
+   "source": "Digiday",
+   "ts": "2026-12-30T05:03:05+00:00",
+   "age_h": 5.6,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLURfeERoNHl0SG83SzhMSTJ0eGhaZ2txZG5LaFNZdDY1TlAxa24wRlN1MEJGeWtvWnpyWllVS2hhZmtjSDlrcG5yMzQxMTdhaWFXeklTc2dxNG9IcVUxaHlKckI2aDBURVJGRVNuOUtYbDBmN1J0OU5wcFNBM0JkdXdYaVlLY19rcVg4RzU4TEhBenVmaTZqWk5KeGR3dw?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T05:02:38+00:00",
+   "age_h": 5.6,
+   "cats": [
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "MSFT",
+     "tv": "NASDAQ:MSFT"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "How China\u2019s illicit Nvidia chip trade intersects with its AI industry",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT2pwMWtubENRM2dpb0t4eVZrSWViZTBJbFgtaGlYNkEzMzhtd0xOMTdFM0xnRFY3cnVEZ2Iyb1daSHRVLXhaVUlsSXBDMG05R2Z2MXlRT21GMldmZFlEOHdNQnl4a081VFI2OUdXSHVtQV9XdS05QnA?oc=5",
+   "source": "Financial Times",
+   "ts": "2026-12-30T05:00:04+00:00",
+   "age_h": 5.7,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "5 Stocks I Like More Than Nvidia for 2027",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUTFxN1hzNTNzMU1rSE1DMlBoMUM5aDhacEJGd3FHQ2V6UmMxcTNqRXlFOFdkQzhBaUY0NlRaaXFZNGtNTWZ6ekJDTEc1VkFUcDlzdVVRdURPMXk0SDJLbE9Sa3V1MlBlaXZsVUlpN2VpTVpFME8xUkVCUVpQbGM4c1ZVVUE3ZVI1eWVOaA?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-30T05:00:02+00:00",
+   "age_h": 5.7,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "The Unsettling Poetry of the OpenAI Wedding",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkVicjY3azRGRTY1QlFMdEJpOUNzUDlCWEhpbWdWYWdXY1B0enRvWGRpeHk0OFJyNDlvd2JqeGVjMGhLOFFjNkFZVjlJRnZuNHZWS3FjbmI4eXNfN3pIaE1lYVNvNXRzNWRWRC1PdF9yLVIyMUJrc1EzRzkxV3BYLVV4b1o4ZEl4QjZ6NmwzenNTTkk4ck44c0l2SkhfQkpHOVVqYklkN09rWGU4?oc=5",
+   "source": "Bloomberg.com",
+   "ts": "2026-12-30T05:00:00+00:00",
+   "age_h": 5.7,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 10,
+   "level": "Low",
+   "why": [
+    "leading AI lab"
+   ]
+  },
+  {
+   "title": "AI impersonation scams could be a major threat in 2027, tech expert warns",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzdmWWNwd3psVmJHak52dG1mMmplUHAtdFdWTTk2UVZ3OEZfdVk3eVd1WVdTbm5ka1NYaFlaUUIwUlUwUFJIQ0FlZnBGQXJPZjRZbi1tNkJzd0hkckpfZ0JaSkpRQWh5bjlzTHkyU3pDWmttYTAwbUJaa3l2TWFlNXA0RnNYb3prajlHdzB4VEtfZHlQVE1sN2ZDNzFEZGxJTHfSAbYBQVVfeXFMTUp3bEtwQUhIcW4yR25DTXJ5WG9PRDNrMy1zbFY4a2RPY21XRnprVU04ZnRZRlQzbjV6VVFZc09mSE01dUFuVlptNjZWcnJVWUpRY1oweVlxSVdOVi1ZcU5ULUNoQjNnN3hqUnUtRVVweTFBOXlydVdRYUVVR2ExX2x0YmNvRzg3UkJvZGxCR2podDhhbTl2OVVjaTRGOW85RWVmV3NjOWlXa09YS2VhS0JsZEZ3VXc?oc=5",
+   "source": "WGEM",
+   "ts": "2026-12-30T04:55:00+00:00",
+   "age_h": 5.8,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "China Warns AI Hackers Are Draining Company Accounts Through Bank Links",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVHk4VTRqV0xUT2s0b0RRZ0QzVFozeldsakFOcVIxWFVac3A4ektPX0UyTHhuY1hZNUd5OVFJaThMVnVJa1RVZFNmQ0xvZ0lRaGxIZk12QVdHUW5pMkxlRXRtMjd5VmdJUVVmTmgzVTVFLTlmZHFBQUtsS2FicnBVYU5EbV92VFQxVmVaTjlDeUZobFZzUDJwWUlsVXhmbXlV?oc=5",
+   "source": "Startup Fortune",
+   "ts": "2026-12-30T04:53:34+00:00",
+   "age_h": 5.8,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "Sundar Pichai, Elon Musk, Sam Altman to face US House panel over AI rules",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT3VHby1NQmZvRllyVWdKNWFuc1ljZzJaRlNvVGhkbjA0aFZ2UDVyVFJVYmFybVVIanF5VzhueEw4WW1Ya0Q3Zmdsa1cwQ3dNNngycFBlWllQVlBlejhZdnBBSTJRS1duYkJUd0xEY0UxTmNzVDZfR3kxNnVZajNyRWlRMGRjdm5uMnZkYmNnMl8xenBrUG1hWVc5UWZoYXFmZWV3QzJHN1dvZ1NZVkc0eV9ySHYwbGY1b2xxWDZmM0dRTWJlZkVKOGtSeDhaM0Exc0HSAdcBQVVfeXFMTmF6dDRyQkV6NUh1RkdLaDlySGJ3aXJBcVVtSUlLZ1J4d2M4ZW0yeDlsRWhRSHFwMWFMbHBFanR0Y1U0YkVVRklDdS11Ri1UUWxMa1JsdUZnSS1XdTNKaVdldTFkRW9uMlI0RHpjODVjSzBUQWFhMVZVaWFzRU1OQzNuWmNweFppa2VIZndwUERrRjQyRUkwYnd5RWhGdHBDcHlFN1hUaG9qRU94ZG9YZTYwckcwcW9ZR3prelp4R0xnLVplZU40T2tRWFVqX2dMYkp3OEdIUEE?oc=5",
+   "source": "cfo.economictimes.indiatimes.com",
+   "ts": "2026-12-30T04:47:10+00:00",
+   "age_h": 5.9,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Observing AI Through the Lens of Cultural Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdFBaU29lQmRLLUdGeW5yaVQ4cVhfNGwydTJnV1FFam1GZHYtSmJlejFnQTFKd2ladEdhNnpqTE92eHN5R3VlMmpvR3pBNTd0RGs2eGpzY1c2Q28zVndXZTdkbHBqWmV3Ti1vbDg3M2pncUxMOFo4Q2JkMXJFbVZGYk9JcmZiZDZaVmRiR1NHUW0?oc=5",
+   "source": "The Times of Israel",
+   "ts": "2026-12-30T04:14:00+00:00",
+   "age_h": 6.4,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Broadcom Ties AI Chip Allocations to Verified Data Center Readiness, Kawwas Says",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FMWZaMWpUZ0pSQTU0bWFMdUpidUFSSTFvZ0lXZng2RzBEaDNnbkZ4UXdKMWw3bVhuQXFiRTZaVkFjVGdOZmk0YnNSZTA5STFlMVJRR0cyamZaVTJEOG05SnpwWng0Z2p2RDJVd1F6dUZ4X1EtVWc?oc=5",
+   "source": "BigGo Finance",
+   "ts": "2026-12-30T04:05:00+00:00",
+   "age_h": 6.6,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "AVGO",
+     "tv": "NASDAQ:AVGO"
+    }
+   ],
+   "groups": [
+    "chips",
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Huawei Touts Sales Record and Massive AI Chip Demand",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWlBV25wNE1YelVxb2VTcXVYQUFZYmlhZ1hTSVZIckxKVlU1MG9QZ1ZBYV9MOXlfQWVsaWc0M3p2cEpIcTJlRkswVlhzZG8xb0tBS2dkaDREdEpES0xSbXRmSy1TVldHUGpqalhjNHFMQS15dVFLR0RuRGhaOUU3eFNjS1pCdUxjNHRTUmpGX3hVeDVtb1lxVDB6dHlYZ0JwcF9sMlVB?oc=5",
+   "source": "Bloomberg.com",
+   "ts": "2026-12-30T04:03:00+00:00",
+   "age_h": 6.6,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUg4c2ZUUi1faGp0S3RrbDg0ckNoYXJJLVRWbUtQUXBlcXNWaFNvd0JTcDBCazJpRnlHRzYxZjJOdW9PcGJTUEphSXpqdDdjckQxbG53UUlwazRIdmJZdGlIbkxwM0lwVzdBM1dzdkFGVW5xYS04SDBKVkhwaWxLTHBfNVcwcURfZ1R4WmFabDVWNW5kVF9ldXEzaks5ZzRUdnc?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T04:02:24+00:00",
+   "age_h": 6.6,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "China's AI data center energy storage firms face long payback periods at home, ecosystem barriers abroad",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZkJxZ2RRaFRrdDZ2UGwtQVVveGFfMjRMSDZmWXNOWERZRXdFUTVQT2dpUzdjWHRCNkkwZzUxRE53YWdSczJNRlpXaWZuVFJBaUlRTHhzcmNBMU92UEJnS0J6OVFEQzhYaXZtVjktdlpXSVVrTXlod3Y1VkNlSHgtMzRkRjFZRzVETXVGdkRB?oc=5",
+   "source": "digitimes",
+   "ts": "2026-12-30T03:42:50+00:00",
+   "age_h": 7.0,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "2026 in Business & Tech | AI data centers, gas prices, Nvidia scandal",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa01qQ2dXdjdxNWlsUzNhMzgyWVQyMzZzeGwzM2dwRUhwRmtZY2ZYU3ptVUJINHQwMjdkeXBZSG4zeWNaSTY0dlFBdjV4dTBkb0dTWHFRUi1YMGRKTkZyVm9uMk5NV2hEYWpyNG54dEswdVFqZl9qb0FEOElSWEVFaU5yQVZfZGtNbnFweDg3Z0w5WUtjMlEyS3ZFbV9hdk92X24xV2Y1VDBGNktmWUsxUGZkbDMyNFhEMFhURGFWRWUtVVJBUWRucXd3T2NvZFc5dUE?oc=5",
+   "source": "cbs8.com",
+   "ts": "2026-12-30T03:41:00+00:00",
+   "age_h": 7.0,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips",
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd0k2Ym5yYzhQTlFNdzVsSnNiMHJTUVZpZTVpMVdHanpxZmN4dmEwLVEtQkFvUDhNdm42RHZNdUd0akZleVZic0hNRDF6R0JDVUExT3pJX0pmeWQwM2xYTkdkMndSNENGRkdicGxYWWNYakJiMXBoNzdhZGNOWlA1MmxNYVdGSTZRUlVmNHJWX3gzVTBLQjRnLUl5ZHIxcmozZDU5SG1md3Zsd2tWVFVoRkNuZXVZclJlbS1Qdm5FemJ1VDdK?oc=5",
+   "source": "Investing.com",
+   "ts": "2026-12-30T03:38:27+00:00",
+   "age_h": 7.0,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "chips"
+   ],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Global Cybersecurity Industry Chain Panorama 2025: AI Restructures Offense-Defense Landscape, Key Beneficiaries & Market Growth Trends",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5aXVtZmxkQkZFRFJjNUhmbDBLLUxKbVVUMzI2ZkJqSUVqZlNDOTNTdFlSdGU1bkNXQUkzR1o2eVQ1LUotYUNDN1BPZ2l2bURucEM4?oc=5",
+   "source": "36Kr",
+   "ts": "2026-12-30T03:33:55+00:00",
+   "age_h": 7.1,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UDNNV2FyQXFsblQyQkp1TWRDNzk3TWMwejdkQTE4NTV5VUdocXA3RmI3Zm40SlZmQndGM0pzU3llejNueFdqTm5JazRBWFh3UEU5YW90bUw4UnNhbjJrcjN5aTdFY3ExWkJjVGhJeE9aNnZieGZ2a3pR0gF_QVVfeXFMTlczd1BydEMxNl9NU0JkOHU2al83RmVlNXFVNUJCTnAzcDdzaU9UWWpMdEo1ZTloMlh0UUg5MHdnTGxDeXdRWlREbU40d1p3Z0JoQlgydWxLdlhHQzNGQXYwWV93Q25ISGhEeGE0Uk5MS0QzOUpROXAzZ1RsUEpuMA?oc=5",
+   "source": "CNBC",
+   "ts": "2026-12-30T03:26:00+00:00",
+   "age_h": 7.2,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 6,
+   "impact": 36,
+   "level": "Medium",
+   "why": [
+    "listed company named",
+    "6 outlets"
+   ]
+  },
+  {
+   "title": "Nvidia: A 51% Drop Is Not A Buy Signal (NASDAQ:NVDA)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2FhclZfaE9fdi1tTV9WTHJia1o5YUZ4bl9yUzRtNGZweGd1VDBFODdvcjZER3NvanlnRE54NzgxU2lVZWV6N3EydnVLOGJ4WnVQYUJQOUpHQU8zaEJhUGo1RXZLZ3VLY0R0LW9RUm4xYlNCUlRQZmFpNmZOLWlnSHZoVTFyTTNTbFBiUVJn?oc=5",
+   "source": "Seeking Alpha",
+   "ts": "2026-12-30T03:23:26+00:00",
+   "age_h": 7.3,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": -0.322,
+   "n": 1,
+   "impact": 2,
+   "level": "Low",
+   "why": [
+    "prices already moving",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Could AI make human entrepreneurs obsolete? NYT on Meta AI chief's 'unsparing' comments",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2JqN3M4dVhBd1pwN1FiTTFQYWh5aWJXZW9TQ01DZ0dLOS1BWjBxSDFhNHZlYnpROXpFeW8xeWUtX1o0TG40MDdxNzlJVkMybWJxbzg2MWhsaGNoZUd2Rm5NR3l6ckp2cU1oMUEyem9XZ3oyYmFLTm5ueTJwbWtDQTdOZFlGX1dUVEFEWTVuZWhpUERYdjZnNzJ2QlRFUXN6bVBERGlpWkRYelA4cTViYjBSbEQtWGxSTnc?oc=5",
+   "source": "KATV",
+   "ts": "2026-12-30T03:15:30+00:00",
+   "age_h": 7.4,
+   "cats": [
+    "other"
+   ],
+   "tickers": [
+    {
+     "t": "META",
+     "tv": "NASDAQ:META"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkRuVTNEWU1VMGQxblBCcE5LblQ4eU9mVk02M0pPWkdLTDYzMGFYbGdkZEFKdy1RaE5YVFFsOWRmTGxfNTFaZGtHcnIwa0JrN3d6c1Q4OUNvRzJLVlpLTEt5elNaM18xOHZoOVdrM2pPLVVQRGNlalctdEN3ek1RenI4QTZ6OUVzTXBETEpaQlJtelNaUG1jTDMteUU?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T03:08:00+00:00",
+   "age_h": 7.5,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    },
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    },
+    {
+     "t": "META",
+     "tv": "NASDAQ:META"
+    },
+    {
+     "t": "ORCL",
+     "tv": "NYSE:ORCL"
+    }
+   ],
+   "groups": [
+    "chips",
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Infosys share price target: Capital allocation policy, CEO transition, AI deflation & what FY27 guidance factors in",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNll5QWdSdjhzSGJVbDRKazBPSVB0ejZIRUFnS2tYNkxISVVTM0VISkFCcGtVT0RRSTNsSU9EdVFwNjY4eEI0THRFSm5jUkJxaTB5X2dSYjhpbDVxTEpOaGMta3ZVSHZTLXdvSDFhbXFLNlF3aVRDaWlzZkkzdjVzX3ViZDhoRmRKeHh0dzE2VFl4SEtGYjhlMjdQblNWWDZfZWdYTjBXRlkwdC1qaFEtN09zTWt5MDBOc2RoVkttZEQxNkNqaVRudGRZTWg5UUVZV2VVbXc0Yy1sdVdHRDVKOGpVYmtTSWFEbEsxR2JmQ0FLTFhlNC13aVl3YjhQTlpjdG10aTBOeTJJQdIBjwJBVV95cUxOdHJzNzlwa3N2TjhKUHM4Yl9TUENyUGJKMHZxbWFlcmV4OUxUVGJ0NndEcFVvVEVndmFiQjlfR25POC1jS3FJNi14T3J5SVRVbFVpVGpjb3hpUURGRDF3N2FaTVNfUWxuM2N1QlVfY3Z6UTVERXl2UzJtRGk1bDhZRVFaSi16Q1hCR3ZuT0VmZlVSYThxTFZoWmNvbHpXb0tkZ0RHWnJ4RFNDMG03c2hPVTZROHdkYjNQamo2UEFHUkxlUUdJb0lwVUtfalVxYXo0aWlZYmlYOGJSaHVEWmgzbHQzc2UtY3J3ZjRwZkdfa29Vd2hjMS0zakc2dExDSWktdnBNYW5UNUVFTFpObjhj?oc=5",
+   "source": "Business Today",
+   "ts": "2026-12-30T03:06:07+00:00",
+   "age_h": 7.6,
+   "cats": [
+    "money",
+    "work"
+   ],
+   "tickers": [
+    {
+     "t": "INFY",
+     "tv": "NSE:INFY"
+    }
+   ],
+   "groups": [
+    "in_it"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "results, guidance or spending",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Global AI Cybersecurity Spending to Double to $51.35 Billion Next Year; Enterprise Agents Emerge as New Battleground",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xQW9DbmVneVJ2bi1oR0xsNGFvdDJOZmxFRVJOd3ZhYUtQRlZSd1o5X1FwU3BTazZVUHFlbGQ0WmZ2RE4xTnh1SnN2b0tVbUgzNzU2S1JyTUNTWHRTbnN4QmhjcndnR1JxdUhTanZsaUptMzJfZlE?oc=5",
+   "source": "BigGo Finance",
+   "ts": "2026-12-30T03:05:00+00:00",
+   "age_h": 7.6,
+   "cats": [
+    "cyber",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 25,
+   "level": "Medium",
+   "why": [
+    "deal or spending of $10B+"
+   ]
+  },
+  {
+   "title": "Meta faces lawsuit alleging its Muse AI agent accessed private data without consent",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zdkl2S3poMW80NjZQRkkya3FLQ3NSbWlBTDFPajBIRjdhS1RpNGNZZ3R1a2ZpSnZ0TnBOV1NHUHFBNXRNV2EtbnpPb1RtMjBfekRLWWxVNzBmSkQ0akZrSzl6Smo4Mld3NHpJ?oc=5",
+   "source": "Crypto Briefing",
+   "ts": "2026-12-30T02:50:27+00:00",
+   "age_h": 7.8,
+   "cats": [
+    "models",
+    "policy"
+   ],
+   "tickers": [
+    {
+     "t": "META",
+     "tv": "NASDAQ:META"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Meta AI chief Alexandr Wang apologises for slur, says NYT excerpts taken out of context",
+   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-ai-chief-apologizes-for-using-dehumanising-slur/articleshow/137156517.cms",
+   "source": "Economic Times Tech",
+   "ts": "2026-12-30T02:43:51+00:00",
+   "age_h": 8.0,
+   "cats": [
+    "other"
+   ],
+   "tickers": [
+    {
+     "t": "META",
+     "tv": "NASDAQ:META"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Arthur Hayes Calls Anthropic and OpenAI \u201cBad Businesses,\u201d But Won\u2019t Bet Against Them",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQllRc2M2bWtBSTZydGZBZGF5NXZPZU5OdzJXVUVaWkI1YU43aTVrLUtpZ0wyRTdXVjVjbHRYeTdiTWtqNXg0cm1JVi0wM0ZkU285ZGFvb2dVaW8xLTgwdXF1ZXA5ck8ybjhJdW05cVJxYm1oSFpyc0RqSXdSSHRXWHphOUw1Y1c4ZDMybU9IaWJMZzQxTEc0dTFfUTFGMjhpMWc?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T02:42:57+00:00",
+   "age_h": 8.0,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "The mighty 'AI dollar' is nearing its best year since 2015",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRnVRNUk2U2ptQVRpUnNxMlozSTdOblNweU1Cek1RYW15UjU2N2FTN09tWTRPbUZxZjdDX2ZLazljVmRvWmJETzNkcjFMNW43Y2wwQmV4c1Jsd0NxbElnV3RTZ2pFTEFyMlY3a0NqNnhMOXNYcUZ0QUM4NEwtTVFXcmNPS2QtUENtSVVPVjh2cUI2aV9uR0tYM0lrdGlDdlFjdXY4SkhxZ3UxVER2QVU1ckttU0UzUjhCWmVYdFFleHZtQQ?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T02:42:03+00:00",
+   "age_h": 8.0,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
+   "source": "Axios",
+   "ts": "2026-12-30T02:36:56+00:00",
+   "age_h": 8.1,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "AI Capex to Exceed Cash Flow for First Time, Putting $1 Trillion Pressure on Bond Market",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NYkRkeVJwazVSdTUzbnlHMmM0M1lRZmNzOW9xZk1wazh6dXJqbGh4ZGpGaVFzeVpuMTBJQ096QXluV1VUaVR1endjYlc3TzlNckwzaV9BRFJoX1otQm9wanJwVEUtcHpkdU9xWTEzUmRQZmpUWXc?oc=5",
+   "source": "BigGo Finance",
+   "ts": "2026-12-30T02:36:00+00:00",
+   "age_h": 8.1,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 45,
+   "level": "Medium",
+   "why": [
+    "results, guidance or spending",
+    "deal or spending of $10B+"
+   ]
+  },
+  {
+   "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnY0anRmeElHMW1sY0F3Z3k4Y2l3aUZlNi1ialQ3TTBPMzBEQ0g5aTlrb0dtakozQ3RrV1dQR1R6ZmY3TEtSdTlGY2pYclVIdVlGdEhuWURabzRRM0h4bW1pN3VqdUhFYi1VWFlpSnhHQ2ZkZGRRVjFPeTBlZVU2NHdCZnI3ZUtyWV90QzM4SldOQVF0ZkxZbEp3?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T02:26:53+00:00",
+   "age_h": 8.2,
+   "cats": [
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.322,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 \u2014 What Wedbush Sees Coming",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdEVGcjY4MVVXSTNIOF9DUWx2Tkk2cklLOHBVYkVMaVlPQnNwdENRMFdtRkVQU3VieUVscUNaNkFzZ2t3TGd5Z19UNFZMYzA5cGxYQjlLVFFYSEtodGZxYS1oRGtteklIR2RfdEk1bmdxWDNUVW9MOTJQNGY3dU4wVl9ocEs3OHlXeHQ3b21ZWXVHNnJKREE?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T02:19:54+00:00",
+   "age_h": 8.3,
+   "cats": [
+    "cyber",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnVvMkd3c0pSTWVzLXJVRXBWMDlIVWRIa00tVkk5NGFnSkJnU0cwdnhsYTZRNDhNQ01HZzNkeW9SMXd5a0FmdVFuWlI4bFBZdnNZRWZTdEFtaEd4WHVUUDFqdFh2b1RMdS0yUkxwWmFGeWxocjdvVEpkdVEtWWtXc2JadXBiWlVmTVBtSWt2R25vbFRyLW5pag?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T02:11:00+00:00",
+   "age_h": 8.5,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.488,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Goldman Sachs: AI Security Spending to Grow 50% Annually, Cybersecurity Becomes a Fixed Cost for Enterprises",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQQmYzVnplYXJTc3p4ZllzdlZHLThGcV82ZC1qOER3MmNraG5FYmlYUGdrZ0dPZzlNUGtpUTQzNlRPQWg4djJDcTZNNkF2d0hIMl9xZUF0NUFKNHZsdHdaM2ljRFJ5bmtWd2hCZjZadUJIR1hTdFE?oc=5",
+   "source": "BigGo Finance",
+   "ts": "2026-12-30T02:06:00+00:00",
+   "age_h": 8.6,
+   "cats": [
+    "cyber",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "AWS Raises Nvidia B200 Rental Rates By 10% \u2014 What's Driving The Hikes",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXJtRlhpc3MtVEpfOVVURnlRRXFXRWNPWXVlTzZfTmIzUjhnRk1oSjBON0VYdE9GaXVFZVNVMXBiTm0zV25mYnNoa0VqcWdiZ3Q5Q2xkeGRQTS03Sy13MkRoQkpfMHlMckpSUm5hQlQ4WGFZTE1yM0hESkZZVXdud0pYWk04dGhDVllVMm1QOHEzZm44eElsRQ?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T02:05:00+00:00",
+   "age_h": 8.6,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    },
+    {
+     "t": "AMZN",
+     "tv": "NASDAQ:AMZN"
+    }
+   ],
+   "groups": [
+    "chips",
+    "mega"
+   ],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObC03MHN6YUtiblJ6X1JUWlQxUlBwa1JVU2xqdEM5TkJVbmRtSTVwdk5TR0FRempjNk15NmJTMHNGZW9ScllxUkdfd3lGMndHMnk5MENyZTMxUUJyRXZlQWZHeVZ0QWp5MDl1U0NzQ0JZcEw1a3BNdkUwX005dWktQnBEV3c4aHZIS0drRHQ1QQ?oc=5",
+   "source": "Dark Reading",
+   "ts": "2026-12-30T02:02:20+00:00",
+   "age_h": 8.6,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Congress calls on top tech CEOs to testify on AI regulation",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWV91Uk5EYVN6T24wMXpEVFFZUU1HUk1IcjltMjdVbGFpRkZnYThMRDQ5WmZNeVZobDZmWC1BTkV5NUs5ckVvd0hqWmI4QmJqMHNCYzBhNGNQWjkyRXF3T200M2cyYzFYeEZ1cTEwRTh4OHdRbXg3OExtX0drWWVnZ0JvM0JtU1ZmTnJWOWs0LXdNRFdIdWVTLThLSkY?oc=5",
+   "source": "SiliconANGLE",
+   "ts": "2026-12-30T02:02:00+00:00",
+   "age_h": 8.6,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action"
+   ]
+  },
+  {
+   "title": "Next-Generation AI Models Could Require Several Gigawatts of Computing Power",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSVdKTWNhRnNHajlJZkJ0bVdpbjYwcUVNSXRvcVNTUjNPR096Yl9RTWh0SjBtTzBiaU5oSHJZWDF5Nm82SUw4OHk5eDZBbmM4ZGQ4WGdJUGlSX0dFN00wQmhJSzFiUE5SZklubEItVmh5STIzZVl6UFpLWDBtQm9Gbk9tbUQtVGpaYnNJZ0kxR2lvNnhFWGZ6RXFPb05qUlFUR054Ym5sMA?oc=5",
+   "source": "Coinpaper",
+   "ts": "2026-12-30T01:55:51+00:00",
+   "age_h": 8.8,
+   "cats": [
+    "models",
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Gov. Hochul announces new AI data center guidelines",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY3ZpWFpxMDU4X1RXNFFqeURNbk00TklDZXppenZQWE9TdDJLVW5RRXNaLUFJVlN6VmdxN3oyc2tHZDhHTEEwVFFIVkJfX18zcXRnbGRxR1pnR2JaYUF2V0ZrM2JsQ1lyTUpoM2ZlaWIzdGY3b0ZmTXlTWEhJYi0yTEdJaDY4OEdqaTNnOWtGSkZMYWhwd2xXNkZsRlg4VnN4RkNlWHpJSmM4VDZvOXdmclVBTHJ6RUtkZ3BFanJQYnNIT0pJ?oc=5",
+   "source": "WENY News",
+   "ts": "2026-12-30T01:51:00+00:00",
+   "age_h": 8.8,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+   "source": "Reuters",
+   "ts": "2026-12-30T01:41:15+00:00",
+   "age_h": 9.0,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "New AI Regulations Are Coming to California",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HRERHNDFENVhDY1hvZ2l0ZkFTaF9vU1N0NXNya1Y2WWpCQWN4LWlUMVVVdWJSSGRiV1FTSmlQbks4UFMtemF0MWpEOEZpZ3dZM1VJZUFDNGtfd0Q3UF83M1dmRDE0NEFxd2hF?oc=5",
+   "source": "Independent Voter News",
+   "ts": "2026-12-30T01:40:54+00:00",
+   "age_h": 9.0,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Will OpenAI\u2019s IPO Be a Tax Windfall for California?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdW44ZlJfUzJid3J1eGpRaUdHeGZldXdRSmd0T1NDdGprZ0x4VmViN1hoWTdRbHAtb29tdVFWd2NXOXpCcGZOd2NNZnF4dmhOajNBM3pSS01ucTNHMXZlSnpOZ21DN2E4VVJDd1l3SGRobTFydmMyVmJPQTk2MGpZOXlQMGdSMU53SVhidlBOSVltWWlUZEJFLQ?oc=5",
+   "source": "The Information",
+   "ts": "2026-12-30T01:30:00+00:00",
+   "age_h": 9.2,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "leading AI lab"
+   ]
+  },
+  {
+   "title": "Google Scales Up Chip Business to Challenge NVIDIA, Launching 700 Billion Yuan AI Computing Power \"Star Wars\"",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11c0VtS0psTnkzdEdlUUtNRDJwV0NHS2h3aF9PazNoaS1CX19Xc0xIamZxRzhvNTZJd3JPbnBfbGY1Y1RrSnNxajVpenN2bGhEb3U0?oc=5",
+   "source": "eu.36kr.com",
+   "ts": "2026-12-30T01:03:41+00:00",
+   "age_h": 9.6,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    },
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    }
+   ],
+   "groups": [
+    "chips",
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Trump won\u2019t sign the AI chip bill. Beijing\u2019s actual record shows why we need it",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUd0QWpndXBRNjJucmEwT3Yyd3RvaWJSZ2haUHlnVEVjTDhTTE9GejU2dElVdDNJdXRuT05jbGlNLTFhV1Q1UVFjbHpESEhBN1duYl9CVGtfRXpQXzZYVnlPc2s0VUM4ZnE4Z0xReG9HbE1Ib2dGa3U3d2ZVdkNueHVOckkxT0NtTHNMNHRHSUs?oc=5",
+   "source": "Fortune",
+   "ts": "2026-12-30T01:00:00+00:00",
+   "age_h": 9.7,
+   "cats": [
+    "chips",
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Congress to question five tech CEOs on artificial intelligence safety",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUUNQUVc4LURpdnJOUVdVMnpDMDNSWDl5VEQxZHhDQm00OUJmay1XQ1c5T3Z0LXAwQ2ZoQjNpTC1MS0lpbC1xajN5MkpBVFNQREZ2NGhLZGpRbTN4NF9UM3NPajd3QVBjUG05bnlYZThKUHJtNEdjX1VpSXdkTlBJRjJSNi1JZENUUVRuZ1V1Y21DNjhIdWZ0b1hCb0toWGhsVXUwdTlYYjZiYnBLd1p2RTRvMG1fU25jNmJqeWJWakItMDVIcUExQUFWUUdjak9uYnpzek1mTG1jU0VkTXo0ZnlzQTllTnRSQW5YTEtpZw?oc=5",
+   "source": "KGW",
+   "ts": "2026-12-30T00:59:00+00:00",
+   "age_h": 9.7,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 3,
+   "impact": 36,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action",
+    "3 outlets"
+   ]
+  },
+  {
+   "title": "From oil prices to artificial intelligence, what will drive energy investment in 2027?",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2lXSEhJNzI1WUkxWlZKYjRiYm5BRjNJZVZYRGNKaXVBN3NESExXZnBTWFRRdnhuTkVXRmkxSXUyVjdFM1B5S2NfbmhZY01sbGdjMmluazYtOFFMbDFub0NVcmJYZzA0dlBsb05wbkg3WEQ4cjBscWdrOG82emRKWlN2VGtnTU1yTlpXZ2xBRk1IRGI1TUZhamxvTkJXQmRnZko1MVdFUlV5MlN2V19EOExVRHI?oc=5",
+   "source": "Oil & Gas 360",
+   "ts": "2026-12-30T00:58:48+00:00",
+   "age_h": 9.7,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "SEC Asked Extensive Questions Around Anthropic\u2019s Compute Deals Before IPO",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGlfb0NFdGJpQ09FTHR3TnhreXRUUmhmTE0tYWZnRXB5YTNoWGI2VFNkdGNXNjB4MllWcVItZlA2c1oxdzRoYVluQ1c5bDZTOV9rYWlWeHFQMy1Uc093V3RPcU1xNFNqbWtQVmVLZzRsYTlEZVZpSFphcXROWmxkRjdSV3ZMLTduWGhYaDhRaGlzaXFyMmltbnVBeGtyVTZLZXB1UEM3MVhrZw?oc=5",
+   "source": "The Information",
+   "ts": "2026-12-30T00:47:00+00:00",
+   "age_h": 9.9,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "Equities end lower as AI worries, rising yields stir caution",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+   "source": "Reuters",
+   "ts": "2026-12-30T00:36:15+00:00",
+   "age_h": 10.1,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.834,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Ladeinde Authors New Book and Perspective on AI",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRlMyTnRRWHk1LVd6MUhwVnZFbmJEQVFLY0l4MlhsZ1c2S0ZOX2podFNCdVlwcW1sU0RfWGJYdlFjeTlWb1J4X00xUi1sdGNmS1dUN0ZQUWlFdjlzUWpsclF6d3E0cEdxWWNSWjZtVVdhNHhOcjg0d29fRXdydFV2c0tMdzZPWGxoNVVubm4wRmZJTW9jcmoyUHN4OEk3REg4cUxTODVCd051S3M?oc=5",
+   "source": "Stony Brook University",
+   "ts": "2026-12-30T00:21:52+00:00",
+   "age_h": 10.3,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "AI data center plans draw 6,000 protesters over electricity concerns in Edinburgh",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS0pQZlBrc3dHZ3FkcUhVemZwZzBsTE5PQlVFaG51Ql9wLTVVblRoRDdEZXgzY1AtdmI5NDF1S3BxdDh0cURFelZlX1JiWThrWmFOMDlEVmlFSjRlQmlhYzR6WEVtYWtUZ1ZrQWt1ZHdKS1V1cTByZ3dpUmFpZ3dnd21QYw?oc=5",
+   "source": "The Cool Down",
+   "ts": "2026-12-30T00:06:00+00:00",
+   "age_h": 10.6,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "power"
+   ],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch AI",
+   "ts": "2026-12-30T00:02:26+00:00",
+   "age_h": 10.6,
+   "cats": [
+    "other"
+   ],
+   "tickers": [
+    {
+     "t": "META",
+     "tv": "NASDAQ:META"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "One AI Stock to Buy in 2027 and Hold for Five Years",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnlnSFpjVmNHcWNvTEJsZ0ZaOHdvOTctVHMtd0tpQXhDYXF6RXNfQkRyeDNTSHZFejlTcmx6TlNfOE5YT3UyWlBPQkV6RW5Xb0hDNkd2cXF5UXp5SjBLejlzQ0tjUlY2Q0ZhRFhyZjR1N0N0OTdpMzNZOU9aMnpKVm9BRlotV0ItbjlJbHltcXBVcnRlUGV3Wm5n?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-30T00:00:00+00:00",
+   "age_h": 10.7,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Five charts for the month ahead: AI stocks in 2027, global earnings outlook and more",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWVBuUS1IcExrdS1tamFWZFdwWUF4VW9Gb2JXV3h2YldzUFFpQTRzaWNFSTNDanQ1dVUyRTJCa3daRlh2VG1jNG1uQkNreFh4eDQtMmdPREJoMUtuY2pKS1Q2Wmd0RExMQnkwLVlOSmJEc3FjUWw1cFU0RWdDOEY4RldkOW1LUW5TMWhqYUpJb29lSlZRRHFxcUJnUXQxMmxkYXp1VHRQUGhRdk4tZE5HY0RiMlkyaXBvZFhZUTdLb0dEckZJZTEyWVFVT1gzQzNMeGxJbmEtXzlvbVEz?oc=5",
+   "source": "Bloomberg.com",
+   "ts": "2026-12-29T23:58:13+00:00",
+   "age_h": 10.7,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "results, guidance or spending"
+   ]
+  },
+  {
+   "title": "Five AI Chiefs to Testify Together Before U.S. House on Feb. 9 for First Time as Democratic Regulatory Pressure Mounts",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUU01Cck5zQmhsVHdCZUlYdGpDcUVDZWtGX242R2hGRTNIMnNQOGU1YlhxanNrSWJDbkNTR2tNbk0xam4wNXlQdW1oQVZxZlZyVy15VHZUNlRKcXpnSjNoN3I3a2UzMnV1YUJ6T1JPQ09NTmcwT1E?oc=5",
+   "source": "BigGo Finance",
+   "ts": "2026-12-29T23:55:00+00:00",
+   "age_h": 10.8,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "What AI-driven ransomware threats mean for Florida's small businesses",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ1ZhcGlkQVpqMXVQSzIyRlpiM0s2STh2d25Kc2h5dzR6bFdTZnBqcW1RUEI0RDRUUXRQZndnSWlMbVRCMzk0WG16QVJHRFlNd1RKYzRtS2hJbWVuRHRuODM0LU9nNTVSM3pmSzlhYkJqZF8wOUJnc1E3VDROeHpNT002eHpDOEpObEFLLWk1YmoxSDVwdUN0MWdSbVVpRnhaa2J1SGhkRzAzQ2kxTEEzSnVtbm5MQjRxN0JaNDZJS28zcWtpd3NLSGU0b2tadlFsQ25zNGc0VHRXVnpLNVdLUUtpU09xV1A2dTZkaQ?oc=5",
+   "source": "Spectrum News 13",
+   "ts": "2026-12-29T23:45:00+00:00",
+   "age_h": 10.9,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGZuY2tXQWF5UFFnY05sTC1JdExLOF93S0xoZnlCRWF4YUgtUElzcVZlaGxMSVVWbzBvZXljVUJHMURxN2MzbXhEZzBHcVNJQURRTzBGTWlFMlU2REktN2d2bVh6cUlHdE92bFpUNXZVYjJEMndkR2ZtbFNvUU1uYnlBc1EzZHBJTXRkMW5UT1pqZEk?oc=5",
+   "source": "Nasdaq",
+   "ts": "2026-12-29T23:25:00+00:00",
+   "age_h": 11.3,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    },
+    {
+     "t": "AMD",
+     "tv": "NASDAQ:AMD"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "AI Gateways Emerge as New Target for Hackers",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yd3doR29VcnVPRTRkUzRpeHo1LThKeVY5Rkphc2M1N2NSZERQVDRsOGFlNG91dk5HQXBKTXdSZVUzZldwTXBBVFBCYmhSLXIwNGpLcXVZY25BSmRmb25laUs3QzAzUTQ?oc=5",
+   "source": "THE ELEC, Korea Electronics Industry Media",
+   "ts": "2026-12-29T23:20:49+00:00",
+   "age_h": 11.3,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "What is Artex? The AI hacking tool being used in cyberattacks around the world",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd0wxUkk0dk16SjFDR3h4SEhQS092bVczdEJaMmlEYnBFN3NPY2VETkhOOFh4aS1Ja0ZWZVB4OEJSZ2dTMG1wVnhWajlkZi14c05GVlFHVmxLVVo3eVRISjZ1b3VJZXAyZUROSUhxc1BWWk9kSDdDcDN4bmRqZ3pIbWNYZVBFaFB0emc?oc=5",
+   "source": "Business Insider",
+   "ts": "2026-12-29T23:20:00+00:00",
+   "age_h": 11.3,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "Who Pays for the AI Power Build?",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQklRTGlWWjRQQ2lBSmRaSk15bXlpVFJTNmVROTVRalZ3V1IyMGNpakl4c2pLeEs0RnhkZzFkUzJjQ2JDU0dLaE1VenA3T0tUTy1Ia3ZkTVNKMWVUNmY4Rk8wX2QwWXZsR2VtTzFvZG83RFlNNHNBM2lpSEFQUDJQQTdNZEpDekZ0dUVnSg?oc=5",
+   "source": "The Well News",
+   "ts": "2026-12-29T23:17:31+00:00",
+   "age_h": 11.4,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "AI\u2019s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLVJNQ290TElRcUVUQ0hUUnBGTTRXd3liYmtBMC1Obld3d0JFSGZzVk1hTjdDZmpZeDN4X1lSN2F3SVRhZkYxdHdISlRBc01QTVZ2eFpPV0t3Nkh1MVV4Q3gwUjZ5aXV1bDJlWlBiV1JaRG1rY2tZMkx4YmdoVWZuc3ZQdVlkTXhnTWkxQV9aa2hDMEZ5ZWw5dFIzX1JUVnltbDB2WFU3eG9xYXRUbXNmeWZlR0V1RlFHdmkwb256QURkWnJZMkFKV1pxRkE2b2NNYU0wX2NpcVZmTHduRXc?oc=5",
+   "source": "MarketWatch",
+   "ts": "2026-12-29T23:11:00+00:00",
+   "age_h": 11.5,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action"
+   ]
+  },
+  {
+   "title": "This Year\u2019s Biggest News Stories, From Artificial Intelligence to the Iran War to America\u2019s 250th, as Told by WSJ",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
+   "source": "WSJ",
+   "ts": "2026-12-29T23:10:14+00:00",
+   "age_h": 11.5,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY3p0OTV6czVTbFZuY0QtVzNzaG95b0JtckdZb1RBS19Pb0t3Y1BlZXdlSWEyMV9rWk5SLTN0Z2tDNGxEWlJlSnJia1dzWENXZGs0SU5NQkVtY0Z2S2p3cWRhb3V6RzNOdmZsTExpUDlMMUd1ZUN3VjhjZGlyYTU4U1FQVmZEUEhjUWRfQg?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T23:07:00+00:00",
+   "age_h": 11.6,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 37,
+   "level": "Medium",
+   "why": [
+    "prices already moving",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Vanguard Warns AI Now Accounts For Half The U.S. Stock Market And Two-Thirds Of Its Risk",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMGR0dUxLMWRWS0VCUXRyWFY2SnpMQTJRR2FqSkJIZlNIaG9GZE5SMkJJaDJVc2FlQ1ZNMlBOdUJCNzZaSkh1VjVRWWJGbFRpa1Mwbkt3Z3lXYkxCaTlWTGpIQ24tTVNCd3VXdTZLWDVRUWYtQlZBTExlbGRvN3Z2Snl4ZGtaRzlLQ0w2VFVQSzFTeENMY2JUYkw0cVBWdVMxbG1QR0hPTDhYWUI2dnFFeDhPaXBEWms?oc=5",
+   "source": "The Wealth Advisor",
+   "ts": "2026-12-29T23:02:33+00:00",
+   "age_h": 11.6,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "White House Super Intelligence Force Directs Federal Agencies to Use Existing Authorities Against AI-Related Misconduct",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQXhiTGlUdTBUZkt1c2lTblNuZ0JIMlJoYkpGYnA1SEN5c1NJNGxEV1BOV0xzcHVFYWh6RXRCQkRYaFBRN0xiaHk1UkdWOEUwbHNLeUhIcENTTnBvcFBvaTRhRHRfdHMwTEFrd3BDTXptXzRZV0wwNHN6OE9IcWZIbkhrZUdEYkcxejZiZGNDa0NqY0NVTmRVUENvMDFDMkF0Q2hCdE9KQWMyaGN3VGlvTVVoc05Tb2k0YUlqdjdCZkZZb05CNVdMcVRWQkNLUFNobGI2eWpJcDhYSk5yQWUteUlxM3pXdkxfS2dZdFU1cmNqcFVuc2o0Q2lfY201MmtZUTJoLWxLVVhxX3pwWlE?oc=5",
+   "source": "McGuireWoods",
+   "ts": "2026-12-29T23:01:31+00:00",
+   "age_h": 11.7,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Middle powers face licensing uncertainty over China\u2019s next-generation open AI models",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOE9kS3JwOTIzUUZvMnRrT0VOMGxNdjJ4X3dLeGtxN25RaV9feFlrdGFKS2dGcVlxWkkwQ1VyY3hPMjhTUE5MV2ZGeUVGZnp3elZjVkpqc2haSjJCR3FVcDFwMXVlQUFrc2g2TnJWNHRwMGxkaWdndnZPV0Q5TUREYWdpaTMyZmEwT3JzNXBFbjZlN0xrVVlDVFN2X0dPRXFmNF9UWVdyOTRXSnhDZHNFcTRVRnk0cFVaZUdkLTBR?oc=5",
+   "source": "East Asia Forum",
+   "ts": "2026-12-29T23:00:00+00:00",
+   "age_h": 11.7,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Federal Cybersecurity Initiatives in 2026: An AI Arms Race Brews",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3NzR0JteTg4Q2oxQy0wVTQtT2ppYTQtT0RMaE51TmRfNW1NaTdSVURRazV3UC1aMkp2aElEczd6dkVDUWRpUUlrZk9KVllxa0tSbkdkYllaXy1oMzJMcS1wY1JYcnBuc3NvdXp5cmYzdHVoWm9Jc2pJZzNnQzlINXNXb04xdEo4MFhVY2N0MHdfSkpjNDBrX01nNnlQNXFkbC1ESjZ3?oc=5",
+   "source": "ExecutiveGov",
+   "ts": "2026-12-29T22:58:19+00:00",
+   "age_h": 11.7,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Who\u2019s to Blame When AI Breaks?",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ua2ktaVZhZjNzWGg1NzhWcElXQUhXZnRZQlBNM3pSUkZCbS1ocDNDQmVpRnFTOWtUWGxKa09FQW5RN3l1a0tsQXRkTEJvREJTQnAxMmVKcDJjTkpTSmNvV1ZyTnEwQQ?oc=5",
+   "source": "Communications of the ACM -",
+   "ts": "2026-12-29T22:55:33+00:00",
+   "age_h": 11.8,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Anthropic\u2019s New Data Policy for Opus Model Sparks Backlash",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONThXaVNlTFJjdFdwazBVREg5Z0J6c0ZIYUVMLTcwdVh1MzRFUlpTRkRsSmdqNldJUXI2YnJIdDJUb1dnRVdMQTcwRWhyTS1JejREeXNELVpmdWNxMzJJNE1qUGMzR043RUk2bmljdzJ1Y3JLekFlVERhc0xaWUtrUTA1Rk56dzRtMUdLVEdMTXpmazAzN3kzenRlTUVXbWVqSzhXLURNNVZCbVU?oc=5",
+   "source": "The Information",
+   "ts": "2026-12-29T22:48:00+00:00",
+   "age_h": 11.9,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Meta\u2019s AI chief called humans \u2018stupid\u2019 and predicted a post-AI society where humans don\u2019t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge AI",
+   "ts": "2026-12-29T22:44:41+00:00",
+   "age_h": 11.9,
+   "cats": [
+    "other"
+   ],
+   "tickers": [
+    {
+     "t": "META",
+     "tv": "NASDAQ:META"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "Musk, Altman to testify before Congress on AI",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYmhmVlQ3Q19RWW5zenpZdHNpcTQ1d1BidzQ2N0dTbzJIdG14ekhaeWNsTDk1UHpCMTJuNTNhdzlIMzFpQndWbURrNEZtQ1NCZTkyRjdBZjVqRVBnWmxNd1VpdlROdjllSXREM1g4dGl4RFJjajhqUnh0WUpKSjVlWGxScWE5bjBvSFE5SDVEVktYVzZpaW5qSA?oc=5",
+   "source": "New Orleans CityBusiness",
+   "ts": "2026-12-29T22:41:49+00:00",
+   "age_h": 12.0,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 28,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "Trading Nvidia with options",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oWk1pcjBZMXJpdWNBS2wzU0pCVExDZ3Z1TnVfbXhxWFVvRUZjLTNsUzVnMTZ3UUpLazlpU01PUEhBMjdXQzBCal9oY1c3bnZEQWZUR3NjdWVoN3g3NGF6RmFNdzA0QWhVelo1V0xPbV9lOW0xX1o0VlJB?oc=5",
+   "source": "CNBC",
+   "ts": "2026-12-29T22:38:06+00:00",
+   "age_h": 12.0,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "AI Industry Leaders to Testify Before US Congress in February",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORDVpUEpJNUhHYVEzaUNTN0FGSEN4ejJMaG9BczFFbzdfSVUzaDF1QlJvTkc4S2Q2VVE3RlZhR1N1cmRVQWF2V2lXMW1URTF4Mzg3UUFIdmpzM01RNmRqWERacnpRTmhQU0ZRQkpScDJZdDhfMGJMRnNsSTdSV0IwZVVoN1NpcThCTm5vdTB2czNKS1g2OC1OSEV0anZnLS0tRldLOUVWSnd1U1V4NExMOXJ0WQ?oc=5",
+   "source": "China Labour Bulletin",
+   "ts": "2026-12-29T22:36:33+00:00",
+   "age_h": 12.1,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action"
+   ]
+  },
+  {
+   "title": "Turf War Among Democrats Regarding Joint Select Artificial Intelligence Committee",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanF0cGczelczeDRkX0pvNE1JbWhjMGtHdDZBUlJLazRNZ1JZTzl6OFBvMmNtVWx6VXU5bGdnLTV6YTFxY1M0MHBKVHdma0N4TVNVX2h2b2VLTEthQTkxX1NUMHJCUFJsbGNPeXBOLTBiaHdjUnU1QV9jMVpNSG5SRE9jZHc4Z0RXX3dsVVV3MXQyX2pfZmhXNGlOVWd3bUIzdGxmOHhFSjlKZ0VSckpWWVZFNA?oc=5",
+   "source": "Broadband Breakfast",
+   "ts": "2026-12-29T22:25:07+00:00",
+   "age_h": 12.3,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "AI data center construction offsets housing\u2019s spending decline, ResiClub finds",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWnhZU2ZqbGtwaTZ5OFZ6aGgzRDJvVkNkQnpoQXVXZVZNTGRieFI1TlBJSS1MVXNDXzlEdk5KRS1JNDJUMkQ2a3NEUE1oX2VNNUZPS1p5Xy1iTHUtSFF3RHM2a1ZtYXphdjlxckhsRnAzUU5ndHRFWl9oMzFfcXp3U2ZaSGR2OGZtVkFqOXpNeXJlZWZwUW5ZLWtqN2wtOVBjVlQyODAzUUdKclc3ZzVOVA?oc=5",
+   "source": "Superpower Daily",
+   "ts": "2026-12-29T21:56:18+00:00",
+   "age_h": 12.7,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "power"
+   ],
+   "risk": -0.322,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "3 of My Favorite AI Stocks for 2027",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3dvUDFXcF9wRy1kU1JaaWVvOTNTaWg1TDBxOVQydW1hek5ieEw3Wllxa19uUmpOZ0syR29kS2ttOFdhczJuUDI0NVRwbERjOTFiVjhMZGdIbUVRM1B4aU0zLXllVGctajBZdC1PbXZodjh1eVdNQmNVcFlRaHNaUm5BaXphVmk0bTgwdDFRTHRaOV9I?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T21:50:02+00:00",
+   "age_h": 12.8,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Baidu (BIDU) Stock Slides Nearly 4% as Trump\u2019s Chip Decision Puts AI Growth at Risk",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcng0bzAyamxoNlRDU2dqU1QzMEUzczJVR3RUbkFsZmpxOFgwWmhpT2NzVlRpV010ZjhzRmNBVm9XY21oRU4zS0wwcWUxMmRtX1kzUDU2R3JKb2hzbzNHdXJKdG1QRk9pc0kxZFUteWFzSmNWM29UaEY0bVJsRTZHRjBsOUlvaUhacVp4NU1RaVVGaHJ5Z0VvUVVB?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T21:47:57+00:00",
+   "age_h": 12.9,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "chips"
+   ],
+   "risk": -0.322,
+   "n": 1,
+   "impact": 25,
+   "level": "Medium",
+   "why": [
+    "prices already moving"
+   ]
+  },
+  {
+   "title": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQS3FlN2tyalE1WGdRdlVRc3pFdm1JbnVocDNRZUxWYmI3OWNMZlB6eU1ocU1QQ2lJMk1NV0J5X25HMGlaZHh1ZUs4WVRNSnRGdUFrd3NXU2I2bFZodm8wLXhXUlRLR2JmXzVqZ21FWk5zMnRyaWQ2STFrOWZaLXN2dVFEejF4Vm4yTTdySHVCdHFfVld1OUtjYzB6dDJHYlY4Mk1tckFhZ2RJS2NzbTRpRlUzaEs0T2ZPMWJZRlhWZ2xvMldqN1Iwc3VjcW5OaEk2OGNQS1RvNkRsakxYNEE3b2Z0eGNhMnBKR0xsU0FyTHo2OUxYb0djOXdpeUxOMDE5Zm4xaGtlWHV1Q3RCMTE2NXdDMmJKdThXUHR0SEFqOWpHcEc1ZWc?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-29T21:42:54+00:00",
+   "age_h": 13.0,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Inside the race to track America\u2019s most powerful AI chips",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZk1acUdCRVZYMW11WUE1OUlFR1NabHNxSnQtN1JNZmxTc2NoMWdfQTRKd0diUHhQX0ctNUZBbHdNeU83N3FvYllZakZoSmQ4RWp4S29Bcks0UVlMRFY1YW5uV0dFc1ZEempZRlJra0EzU1FGbEVfYTFGSDNRTFBydFMzR1REMXRkSDdHQmVqM3VTWFVIc1ZadVl3clhsamZIeTBoTVQtdzQ?oc=5",
+   "source": "NBC News",
+   "ts": "2026-12-29T21:38:35+00:00",
+   "age_h": 13.0,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "The AI Cyber Tax Has Arrived. Who\u2019s Going to Pay It?",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1BWRGh4dXFrQzFhcFozOVJCTmh2cDd5eVNQT3piclhCenh2RUlDMHhUcEczaEpJRWNJODNnLWRvWGZTa0xpc0N2UWhzYUFZLVhBTy1WZ3ZaZU5fWDljNXBTc2t0dzJnTjczdEZhX3RHYkphbWt0bFlFVTNKdDRrZTJEZnpvazA4YVc4TGZlaTcxUQ?oc=5",
+   "source": "Security Boulevard",
+   "ts": "2026-12-29T21:36:45+00:00",
+   "age_h": 13.1,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Housing construction is flashing a warning sign. The AI data center construction boom is drowning it out",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVVlCRG5iSms4RTVvM1VlQmNnZmtDWENWVnAycXlJLUtwcTlHenByREJTekF2UHd3RGFwQzFVYU5BR0xOTktqQ2xIZGNaM2VMN2RDQm0wNURvUHJORkIwbGhydlhsLXpRZVZoYVhWQm9XSWZvMjIwRzRBVUFnUWpIUDMyTGhJMWRuZVFQOVBpMlQ4WkdoSHpsT21RYklhYzVQNDQwd0lsMjhQbEJyOE8wVnV5ZXFyMjBaZ1lnYmJmTWx0cENkcW1CZkJFTQ?oc=5",
+   "source": "ResiClub",
+   "ts": "2026-12-29T21:34:28+00:00",
+   "age_h": 13.1,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "power"
+   ],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Michael Burry Warns on Nvidia as Its Guarantees Reach $118 Billion",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbFdFRzFzcV9JeHBiS2RWVWEtNE50T19IbUpwM3N0cjZhbDV1amQtTWR3bHBzWnU1NXBKVF9lM05iazZXeXhPYVZ5eXU2ZUhqMktJVk5yWXRFSkxLSDVROEpaS3FKRi1FUnBMNUd5SVhkZGNoV0ktR1Y1TEc2eTB6aHk0dkJYUEt6QTk3eHN6Q2RWRGlGS0prWVc0dmx2S1RBNGh5VA?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T21:33:04+00:00",
+   "age_h": 13.1,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 37,
+   "level": "Medium",
+   "why": [
+    "deal or spending of $10B+",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2VCNDBGWDV0akt3M1RIMlJxa25NdmRxSVoyNXJFNldZeUdxem1uODhwQjk5MTZ4Y3A3bVo4YUhFOEc5RlBVSG1wLW9RRlV6dXd2dUF4U0N6bGtUeG5FN3JWeV9lSkRMSnR5RHBNd3JkSW8yaWw5aHFQUFdfQ3NXNFUxMm80QW1UQ2V3d2s2ZDJjQktUYnNhYWRLSGVmUQ?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T21:30:03+00:00",
+   "age_h": 13.2,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    },
+    {
+     "t": "AMD",
+     "tv": "NASDAQ:AMD"
+    },
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    }
+   ],
+   "groups": [
+    "chips",
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Would Warren Buffett Buy Anthropic Right Now?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3VpNkVydWp2dWxZUXdLc2NvZFVNd3hfOWNSY2w3VFBhXzBIcXprMm5NWE9WaUZkM1V5MmtJS0U1Tl9GVFFndmFMVjlxWkdFdlFPWS1RdVc2OUVGVEtmZmRtUU5CTE00T0poMGtrLWpvX21tS1M4d08tb3BWeTlodWRUNnZROXVZUV9JQUg1UXk?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-29T21:30:02+00:00",
+   "age_h": 13.2,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "US AI industry faces lawsuits and growing calls for regulation",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2d2tERUlEV1ZUWG8tYy16R2FEbHcwTUlieUg3aU5CUW1HTVlBdkpIdU56Q1VlSFV2M042WWNrWFpaYS1kZ25LZ1hmUk9JWk1qVEdYeVgtM2tTR05kZDBrVmh2aExwVjDSAVxBVV95cUxQbnJUekkxeEFuTEFlOFlENnhvNDFVa2Y4MzMwcnV0MDBHRm14YUZ3NVJ4N0hha0JOalpPUmF0ejVwN1dWLWZyT3YzeUNpSS1VRDBoWTk3Y0JIY0o0NQ?oc=5",
+   "source": "Modern Ghana",
+   "ts": "2026-12-29T21:30:00+00:00",
+   "age_h": 13.2,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "US House to Summon Top Executives of 5 AI Giants; Hearing on Feb. 9 as Regulation Debate Kicks Into High Gear",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZM1ZBTWF1ZDRHNWI5LTNPcjhZbWlpUVdvZFd6bUdCSk1IUjBBUVFKT3NQTW9nekRTNTNFbGVrTDFLM28zckU4cTRGbFh3ZTd3U2xZMXdjd2duTUVWZXNqWllkZDc0SzBvOUZSUkVuUXM2eFlPTXc?oc=5",
+   "source": "BigGo Finance",
+   "ts": "2026-12-29T21:25:00+00:00",
+   "age_h": 13.3,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Neither Rolls-Royce nor Toyota: Why the future of artificial intelligence may be open source - Pressenza",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMGMwMktsV3RQaVlXa2xNb2lpVUJoaTdPQlNLX0Jya2ZSc0Mwc0JsUERBUkIyMVltWDhSOXZaR1YwenBsOHMwbjZUcFZGOHRNZVFzcTBUaFd4Yl9Cd0xHcGtTUVVnaWFhNTcyWHRWVWJRWlhRVzhOSmlSczJwRDMxcEpMbXZSSktJSHhuMXlCUlpRUTBmZC1GMkRWdVhfNVJEQjJsRWJ1aVZ4NFRmcjJvYldwTjRlcF9iRlhKbm92Y3FfUU5M?oc=5",
+   "source": "International Press Agency",
+   "ts": "2026-12-29T21:24:49+00:00",
+   "age_h": 13.3,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-29T21:19:43+00:00",
+   "age_h": 13.4,
+   "cats": [
+    "models",
+    "policy"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    },
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "mega",
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 40,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action",
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "AI chip equipment leaders: fundamentals and valuations across regions",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYUtUb0RscnVjSXMxcFlyaGY0cFVURWNZN3puU0pZRl9jdFZVT2Y0VGJWR2dqcEdVTU9JcVNaWXhRS2UyeEtzcW9RZXBIOGpKQTJTZkxuclVfZHpZekw4UWpyU2RkV3ZQQ0RuZXVQT3lINVZ6X2hrV195QlNLNkpfMlZ6dFA2N2oxWDFJT2Z1MzRrMjlyZ18zRl90WVNmTnpxNFdhMw?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T21:16:44+00:00",
+   "age_h": 13.4,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "AI Data Centers From the Seas to the Stars",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2VIcmx5MGdtWEVnYzdNcjhfRkhtcnByNm82eWt5MjJOMzM3TUNWMG9SMDFjckZUTTNsRHpoejE3cmd0ZmticGgydWllQ3NaaWVoUXVUcTd4RGVvMXp6WnZIU0R2ZzNMNTIzYm1pVlNtcXpYdkY3NmhyTmk1TWYwT1pvZkxBVzNoamRkc0JNTkZuUEktZmVJ?oc=5",
+   "source": "Brownstone Research",
+   "ts": "2026-12-29T21:06:54+00:00",
+   "age_h": 13.6,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "U.S. Stocks Slip as Yields Rise and AI Shares Face Pressure",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHhvb3FId0JxRVF4elhqQWJzMWk1VzNScEpoLU1xSlhhMEhoMTdpWWpZOGFpay0wQnppWUxVMXZwc0tqVDduX0tRWUd3VU9RVE1jRjktLUtRamxiXzJSNFlPZHIwemhXaE5NSGNGV0p5YldxNExiZUU5Ujh5S3VxUHlfRXhCTnFTamh5N0VtQjFpV1Q4STIxQ0ZmcXQza1dORDg5WmpZaG9LYWxZWWhldk9NOTlmLUplTFh5dHVnQktlb3dQeEpyNEh2WWZyTEN4X0pmZmdYYWdBdw?oc=5",
+   "source": "Eurasia Business News",
+   "ts": "2026-12-29T20:53:43+00:00",
+   "age_h": 13.8,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.583,
+   "n": 1,
+   "impact": 25,
+   "level": "Medium",
+   "why": [
+    "prices already moving"
+   ]
+  },
+  {
+   "title": "Nvidia Is Facing More Competition, but Who Benefits?",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkVoY2J4QlpsbzRiVmpyd3NpSHozcWxMT3c0bWx2VHpxYzFJakxJcTJJLVhSbGtJazFISTRneDBDZEdrS0hMaHdNelcwYkxrY0xUeHpQQXRUZDg3VmNpMXFtaDY0LWVvSTlWbndRVUlzMDJkSTlTNXJpQWRoYm5hZnVXODUxXy1QRi1yMWl6QQ?oc=5",
+   "source": "RealMoney Pro",
+   "ts": "2026-12-29T20:30:00+00:00",
+   "age_h": 14.2,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Tech Titans Called Before Congress to Discuss Fears and Dangers of AI",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQS03STh6b0EwY1NHWGJQSGJRWEJieVlrRXFWbExrSzcwbTZTRFgtX2dLVzZtaEltNVZ5SE0tUGEyZS1wLXlISTNYbS03WDl4N2N0TVNNZUtsTUI4WEYtbGRXdkJaRGlaZHY1V2tiODhaRFFMcjlWazkzeHhOWldCWFBLZjBLSXJFNFBNekd4elREMThBSTJwN1RIVzB4YV9p?oc=5",
+   "source": "SFist",
+   "ts": "2026-12-29T20:26:58+00:00",
+   "age_h": 14.2,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action"
+   ]
+  },
+  {
+   "title": "Europeans and Americans want to see greater regulation of AI, and support slowing down the pace of development",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcDA5NWROMVdBTlBLYXNHZW54dlhXLU9pX2pRbGhyOHk0bEJVRS1kUHR5LWxGVU5mdklFRHZBVHNNSS1keFpRQ2cyOUNSMXdWMWhDandEX2Q3U0RoN1ZLaXdYSU9DcDdaVUd2X0pmNG54bnFNMFZOUWo0MDZRZUl3MWtodGhmSUNUd0R1VHFPQ0Z6YnNCMEhNTjRvX09KXzhXaUNxcHhYdmowVkI3WGRIQTdPVVRodi1XM0dUWDIwWi1TRWlDSGUxS0tYT0tLS054bzdYOTFkVlAyWlgxN3BPWkhFQQ?oc=5",
+   "source": "YouGov",
+   "ts": "2026-12-29T20:19:44+00:00",
+   "age_h": 14.4,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030?",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDBKT3pZWFVKZldTZXkyY3QwcEo1Z2d1RWozRkFRU3lHazd6bXdmT3dSbVZCdkN2emVteEx6OU1MNTNrdFM0bkV0WlJJOEhFak80cERzWmtkVkNobk0yX3J1UFNBYU9rMFF4MVA2dlEzZzB3VHpjV2QwRGhYakNGZTlaU0plNnVMcTB6cDQ2RG1uaEZoUlpDY1U1YkxRV1l0VEVRS0lLcFZ4Z2FfZUJTc3BOZ29KZy1yMkNkQzBuaw?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-29T20:16:01+00:00",
+   "age_h": 14.4,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnhqUVZDZzd6UzNFbmRMdjlsRUg5TnV6dXBpdUdFN1lsUmoxU3ZoUnpwUjkyVjV1R01ma0NKZHpua2lXZGRtcVZsVlhZeUJfQUN6UGctSzdQeVdXbk5UUm8wcDZfQnlwaXhWODRlVXhIWVVuWXc3QjhNSFprbENUeWQ5SHphbnU2c1hUYWxWbXNQc0E?oc=5",
+   "source": "The Information",
+   "ts": "2026-12-29T20:02:00+00:00",
+   "age_h": 14.6,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "'AI Pastor' Justin Lester Explains Why Christians Should Embrace Artificial Intelligence, Not Fear It",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3U0WVhHZmM5S2lRXzFQM1l3b3FmLUxoa0pKTUt2ckJOV1ZBN3RZM0Y5eE9rcnVlXy1hbFU5a0pZWDVCMTZaWndJWW1NajFoTGM4TFdCWFhfUThNRXlnaEdlMlNrYllLWFJLSkxIZzNaQ0JvMjh2MGZuTTUxSWdMdU54dHJRbXVoNzk3WFU4czJEUEo3NERLSmo2aWo2RXpjTDVTdkh1eE9Ob203MWFKWFZQTE9lSDBGT08xV3hKTzZZN2M2NWNWVE4zNkFsREdl?oc=5",
+   "source": "Crosswalk.com",
+   "ts": "2026-12-29T19:46:00+00:00",
+   "age_h": 14.9,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals?",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTVRcF80TkNMVEdSamdUUmNOS1Q0WF9HRlotSFU1UlV3SG1BaDlMc1RHZ01mYmFzVFQxa3BEOURrdmVuVGpqSzdLeE9YcXZGQjhxUVJaZjRIdHZSd0ZvRFhLNTJ5YmJjMEQxTnpCSEtTSTNZX1poWF9VT0N3RllIZXFUaDBsM2ZfSG9USDd0SEZnU3o1SERReW40MzFaLWNYVC1Dc243UkJkdFJNMG5uR3pR?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-29T19:39:02+00:00",
+   "age_h": 15.0,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    },
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "chips",
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "1 AI Stock to Buy in January Before Its Earnings Double",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXdoU3FKV3JEZzNJVlVoXzFHOVFqMW11MTNabUg3MWhVem5zTVU1RnA4VHAtQU1oRElvOXJuZ2pLTDNtaUgtcU0zUE1wUFdnUXVSU094X2dzR0NkbmxxdmstMzZYZkVvdnZNZE1QUFJKMTlTM2t4eDZMMkRiTUh4ZXhyeDlYOXdtRFBWMGtTaHA?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T19:25:02+00:00",
+   "age_h": 15.3,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "results, guidance or spending"
+   ]
+  },
+  {
+   "title": "3 Software Stocks Riding Rising Demand For AI Compliance Tools",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaGJZdWdGRENKc1VwXzZiYzhla1lXeFFaajBrX19pVXRhY01wWUFUdUtLR1JER3RiVE4yUE9VWFpZeTVTNVo0M0NLWXZjR1F6WGJNbTZGZTY4ZHQ0UmttbkliRTMzblNoLTl3cEN0X2lKajNfUEEydFYzTVdfUG1GbE1IQ3lrTEVMV2c5OXlqZmlqWHZMT3NlNFpkUQ?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T19:20:12+00:00",
+   "age_h": 15.3,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVdmajBpRTdFbVk3MkxJZjlDU2kwMWdNeG9RSDZ6QzRmRXp0RDl2ZUtwaFM0Q2NKQ09IX2lsd2NfYXVDNHpQRnpOSFhhX05EM3UzeURpWWk1SlVVSEZ2RjRoNUNZV2d5M3FaZVZsbmViaTBfWS1tS2JUMWt6U21SU3dsSGl5a0VHSFp4Qm03Qy10VDUwUnNjSWV6bXJleWtTeG9rNG1B?oc=5",
+   "source": "BleepingComputer",
+   "ts": "2026-12-29T19:17:32+00:00",
+   "age_h": 15.4,
+   "cats": [
+    "cyber",
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "2026 Cybersecurity: AI Agents and Hard Deadlines Ahead",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSmxQMHVod1ZVWGVNZThWSHA3dXZvMHgzZE9OZXo2OVc1WmFzSVFENjNZR2N0cU92SzgzNDZLcloyVUJ5OW5UT3huQUl0b04tQXJtNEJSUnd5WW9kWWJmWlZNTVkwRk9BLVc0LWlITWdiWFVUSy05UEZFSkVpSnNHTUhScDhNRVlVbXlhVjN3Si04X3JTTW56dGdzQQ?oc=5",
+   "source": "BankInfoSecurity",
+   "ts": "2026-12-29T19:12:54+00:00",
+   "age_h": 15.5,
+   "cats": [
+    "cyber",
+    "models"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "AI cybersecurity risks push businesses to strengthen their defenses",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXIxWjE5OWZpa2hOa0lCZ2NuTzg5eWZSZ2FtblY2LUotTzNZYlg3SmJaZ0k0QWtBUVd6aEFnMnROR2ppTjFfNlFUa2hpR2MzaVRUdlV0QVpkdVNGVzFoTTBTTzdweTNDczR2SUIwLWtXeGY3NUlGallPVUg2VHJndG83R3EzbWRsbHNqb2Z6Vm5lWE10dlYzeWk0cWxucnl6?oc=5",
+   "source": "The Business Journals",
+   "ts": "2026-12-29T19:06:00+00:00",
+   "age_h": 15.6,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzhGbHdMdmU2WFR3LXFrcXJ6aW1pVHA2LVBYX1dyN05BaWdVejBFemhQdjhpcW1jRGdNdXBqaUhJenUtdTMzRlBvajBUR0dKNUgxLWQtM2dmRm9ibENySko0UUFqdnhoVWVibUl2aDVaS2Z0S2U3XzNEV0p5YWZjWVRiWmhRSUdkZ0llU1Nsam5KYTBDUnBjekpubW1SRlo5cUtRYXhEbDJlcmRWYUxoMEh1LVBoY2hNNE1mb0QyaWoxMnc5cjgxS0NpTG5DWEFuREsydzRKeGx2QTZEWHpBVkVGSGZNdEFsc2NiMk1VYmx5YXBsMkFF?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T19:03:48+00:00",
+   "age_h": 15.6,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "The AI trade has swallowed the stock market. Investors are barely noticing \u2014 yet.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkVMX0E3cEVxbnpkc0wtQlFYR1Q5N2pFVldOOElQSXliT3JMNHdsUTRjbmRzSGdvcjFkcE44Q2xraU1HRTg0c1NhZ0o3NTVsdmQ1RlhaX2VVbkM4dTdNSklRS3FQN2VSNnNiOTdoTDRWYkc5ajFDTGdJZWRNU2txcjNfcklnbmJ5MXNKdU81TDZBMVVwRmZvRXZfNkdKSWRwTWtXS21QSGs1dGxQVU1Pek9sQmk2RFJ6bUkyYnVCM0E2eEk1MW8tR2Z3TW9EZ09h?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T19:00:00+00:00",
+   "age_h": 15.7,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Democrats are convening tech company CEOs to discuss AI regulations",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObjdqZUE2eGZVQy03ejJhRDB0VGtuVEREbjNzY0NrN1JtSmZRSUlTZ0tBdW5DU0VYSUp3Y3dzUjllakxvSlZ3NjRIYnhKOG1nc21YaUxTY0tKRDJjXzQzX1V1T1lldnZtb0FNY2J3NnZYZmphVFNDWjZQczlmM0xrdDZvSG5WVmdQT25JVUpwdHRpS0xzU0R0Uw?oc=5",
+   "source": "Informat.ro",
+   "ts": "2026-12-29T18:48:44+00:00",
+   "age_h": 15.9,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0lQQ243WlZYeXAtOGRYYmlOM2tyZXVwQnFRZ1V3TW1neUJodVgtemVqeXhsV2tnSEVXaVFvOGh3YzNSMDJGdTRjeGVYVEJWS3A3aERiQk9YZTlSVFF5S1JpeV92bGFaUXNNOXc2bWxoaF8xQjNvZ0RGLUcxbzNyN1Z4NUlaa21VWkhQQTJIMGpDS2pnVHhCaHZjdnlySXJYd0VRb0xaMTItczBDemZicGlzV1RDbUg4?oc=5",
+   "source": "The Motley Fool",
+   "ts": "2026-12-29T18:36:51+00:00",
+   "age_h": 16.1,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "2026 in cybersecurity: AI puts healthcare's defenses to the test",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOclBoVUk1V3NyaHBGb3Bva2E0QkNvUElKcEhMOHFmOXdrbjF3LTdlZnNwbll6SXV1czhGRGJMRjBlQWkwX1JmWkRTOHFGVkJHU2RnQzZDczRvYzh2YW1Ed2dKQTlzSV9ZbkxWUkgwXzdTMDBQSVV3ZEdMSmYtdXpkdFFxc0tQQkNCSlhBbDduNnNBdUV6?oc=5",
+   "source": "Healthcare IT News",
+   "ts": "2026-12-29T18:32:33+00:00",
+   "age_h": 16.1,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Best Value Stocks to Buy in 2027 Amid AI Growth Fears",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjNsekVrZzZtS0VhOHVoV1V2WnhmSTNZRkZnMW5kMnRyeXphYlRzd0ptS3FuVmYxX1Z3RDVab1JyeTF4Ql9hd1Y2WTIxSzNSclc5UXBtRHNTMFpyMFpzd2d0UnpabGstV2dsaU9YcEt0NVktTGxoQS1aeXNPZnFSNk1FX3Z0MVhPVk5VUWxDbWF4WEpCR0E?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T18:31:00+00:00",
+   "age_h": 16.2,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "5 leaders in AI to testify before congressional committee Feb. 9",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGVmMmlRY19naUpNVzRTMmQ1TUZxdW9PUzB1VW1qd2F2Rm9FejVISlpZelJUSXd2TTJvSE4zRUhnM0pQRk84YzQ3eTVTbllpQmpqWk5DOGFZUkN5OFhFamVOY1ZoWHp5X3pFMVJnbzNnQUVkZGNFREhaTWNBVmhqcGZiQjIxZ2drd2x4bzBWRlLSAZYBQVVfeXFMTUtNWGRlR3QwUmFrVjhlOHBhekg1TndCU21uTktjVlFyeE9kX2dreDVEYk9PN054X1BQQUJQVzZPSXBiekl3bXdPVkhKVENmNEQ5ckZNOFYwRy1oNFhIYlN5TE8yM2swendTRVBwT2U2cnc5cy10UXJDcWtpZDJMMGloX0hMcFZ6TTJlcVUxS1lSaXpRLTBR?oc=5",
+   "source": "upi",
+   "ts": "2026-12-29T18:28:20+00:00",
+   "age_h": 16.2,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "We\u2019re Finally Seeing a Desire for National AI Regulation",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5",
+   "source": "WSJ",
+   "ts": "2026-12-29T18:25:45+00:00",
+   "age_h": 16.3,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "How layered cybersecurity and AI could help protect next-generation power grids",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TSUFQdW5ZN190NlZmakVIcVF0TjNGVS1aM3BxbDhJdnpfU2VlVTFlakpOVXQxTnMyNzFBTXVYeFB4alU0WEI5eHZLZG0yMVBjeHhBck9kLWhvT2tN?oc=5",
+   "source": "EurekAlert!",
+   "ts": "2026-12-29T18:24:32+00:00",
+   "age_h": 16.3,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUZxR0tIUnZTUzJSSDhqdnN2WDhPaGN2cEYtUkdGQzhrc0s4Tnpoc2hzSkpOLWdSd0NCU3Uxckw0cVBDbll1c3ppM0dtakN2ZGxWQTdIaG9ZU1R0c0RxRExxbl9ZQzBibkdtcG9CY2FPNHdKZ3pWSDFNWXdpMmthSmxQT2o4MFNmMkZqMUNDbFdraEEyaF94bVRjV0pwbzBuVXlFZmFpeUtpWlpEOW1qNEZMTGQ?oc=5",
+   "source": "Nasdaq",
+   "ts": "2026-12-29T18:23:00+00:00",
+   "age_h": 16.3,
+   "cats": [
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Broadcom Stock Scored an Upgrade From Erste Group as AI Sales Explode",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFh2aHVQSFMtUHExYjNMU0VWTHFfTmxNaFlmQW5adTh4R0NSMGNJbVFjb0tFWEdYVjJId09ELVBOYW85N1hBTlpaWDZKUG9Wd2NKTmxtc01UZGlZYUVtMlRQaHhyVDlqRkljNnFMc2NBZzNZVXZhUVVvWGI4cFJZMERqUnJDcWY5aVZkMnI5YXlmeVdJbTJqdXFpVzNPQjlG?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T18:22:55+00:00",
+   "age_h": 16.3,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "AVGO",
+     "tv": "NASDAQ:AVGO"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.488,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcGtzVlJSZXhXQ05ORVVuNE5HemE0bWFOUmdESlRqVTZ5QTRHTWI5bTNOcENvNUhpUDNPdGRQZFJDeXl3MkFfM1VteUptZ04zbF9Na05qbXdLM0pfMXZxTHhlUk8tb3hoMVRUbGRVRVpwUlFwWDE4TjF2eHJtSEdYemFKZFF5WTBnQnNVZXA2YjFNM3hwOHdyQUtiNHRUV19RR0NZMXdMOW5SV1AwLUE?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T18:17:02+00:00",
+   "age_h": 16.4,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "MU",
+     "tv": "NASDAQ:MU"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "AWS discounts no longer cover new bookings of Nvidia\u2019s latest AI chips",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLVFmRURSWlNkcGEyck1RTTNBVFI4eXRDOUZoM3M4anFITXp1cHh0emQ0QTA2TWtUWXFsMGNYM0ZSd1k2aUJudXd5a3lUS3AyeTdDcjFHTlRTX2NhQzJJS3YyWEdaSVAwNi10UlYyb1pXanMxYVJqcGxjbkxpM0tYd29HQXU?oc=5",
+   "source": "The Next Web",
+   "ts": "2026-12-29T18:11:45+00:00",
+   "age_h": 16.5,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    },
+    {
+     "t": "AMZN",
+     "tv": "NASDAQ:AMZN"
+    }
+   ],
+   "groups": [
+    "chips",
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "ServiceNow (NOW) Stock May Be Overvalued On AI Lawsuit Claims",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXVCZ3RMQ2FJMmplMHpjZnA0OTVPbEtoZGtrRWdEdUd3RFNobEFqWWhfa3JWdEVyT3BxYnJIcF9WcDQ0YU5yOVU0ZTdTX1BhZlh0VjRqZGM3Q1BNeklRbVZjZXh5MTZjbi1lSFVoMG9jdnhZNnRQdTdHRHJ6bzMydWtrbUdXTjI5UjBkVEJSQWtIY3dJTUVfb3I2SjFidU01UlE?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-29T18:06:43+00:00",
+   "age_h": 16.6,
+   "cats": [
+    "money",
+    "policy"
+   ],
+   "tickers": [
+    {
+     "t": "NOW",
+     "tv": "NYSE:NOW"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Comcast, Dish billing vendor suffers AI-powered cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81SXRIOGVHSlVMV2VUZ3lyRHd5ajZodHM1endqQWg0SU41UjA3ZGNjODlabzczRnR0S3V0cU9aQzQ5N1g5OXFGa29jeUdUU2hlVS1YRWZhUEVHV2JsZkFFWmZsN0s5Q2xUdVhVVnFNT1lPdjhNQmk4?oc=5",
+   "source": "TheDesk.net",
+   "ts": "2026-12-29T18:01:59+00:00",
+   "age_h": 16.6,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "AI-assisted cyberattack sparks regional conversations around cybersecurity",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWDI4OWxZMWZ5U0NIaU81WFI1UVg1eXBKaFlIN0VBTk8xZmJFQS1MY094dG5aVkc0aU9VckxsZmdDTFh5SllCQ1E5UmNTeWVhWlNlZmFqbnRFdENycHFGUHRfNnVMNVhIbEZxUUt3eXVYR1Vjcno4S1hiWG1IVTdEejVWU05LTE5qa21FZTk5WDdVMWRNUTkzbm80cm5jallVazlFS1NJRm9OaU5sa1NOeWV4MmU?oc=5",
+   "source": "The Bradford Era",
+   "ts": "2026-12-29T17:49:25+00:00",
+   "age_h": 16.9,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "How AI and Washington Are Shaping the 2027 Security Landscape",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdHFERlZjbzVSbWtxNXJkVnUyLXZXb2RNdENPaHlVbzF3eU5PMkN1Z2g4Xzh5c2hOSGk2T2cwdXFwQTRHd2FkS09LelN3T1c5alNoa21hemxaZ29jNjNmNGFLVnVaaVZTcG5kY0RUeU5xOFVjTjBoejM3NUZaY1FVTUxjTlg5NVJURzhqbmc5TE9kbDgzZ2ZOOEthZElBdUlMVThEU2lSenpYTnI0ejdRM0dMZXRpM1k3ZlVTd1luQ050eGFfaDhxdDBOMTc?oc=5",
+   "source": "Security Info Watch",
+   "ts": "2026-12-29T17:37:39+00:00",
+   "age_h": 17.1,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Elon Musk, Mark Zuckerberg among AI moguls set to appear before Congress",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVzFVSlhjSW5CaWtWaER3OVZiUnlIN1JQRVVBMUpBeEtXa0twa0gzTFRKMkhUQTh1bFpjbjhkTEdYdnpLVXFnMkdaanhISV81MS1tRGNLSTJETzYteXNPakJvSWxpcjBScVJpZDd1a3JoM2NHSHdQMHNXc1NvYkhGMHU3RElUR3lYQWF0QTg5RWNmYXo0OWlMX3h6ZVdkd1BhaXZrVDltTE9FTnlBVFhr?oc=5",
+   "source": "New York Post",
+   "ts": "2026-12-29T17:35:18+00:00",
+   "age_h": 17.1,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action"
+   ]
+  },
+  {
+   "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EWGpBN1lMWmZMOE5iOEJreGpDQW9YaUpNREUtTHNRQzhZOU9VbzUtemROSGtNWklnWl9SMF82el9hbEF0eEp5ZEJIZHA3aDdkY2xEYmxzMlRKeWpIYVhIeVh1UFJlUHJhcUhzbzA5dUZTaVNVWmgwQVo4Q054Zw?oc=5",
+   "source": "Decrypt",
+   "ts": "2026-12-29T17:30:20+00:00",
+   "age_h": 17.2,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMldMMFdZR09vRnNZc3RjNTNHdzQ0WHRsWE1wWkRYOWZiaHFzLWxQblo4b3o2cEdSSV9lRHZ5b1p0Z1hwVEJXVzF6REZ4OUNzaVg4RzRJU1h4OFp6Q0ZtWnRDSVczWXB0cjlkVHV3TXNrVk5ySjFTRVJxTGdLMmtvLUxudEsxcWRLWlZrQmNCak84V053bGFFZU93?oc=5",
+   "source": "TheStreet",
+   "ts": "2026-12-29T17:13:00+00:00",
+   "age_h": 17.5,
+   "cats": [
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": -0.322,
+   "n": 1,
+   "impact": 2,
+   "level": "Low",
+   "why": [
+    "prices already moving",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Reuse Layer: What compounds when AI engineers leave the room",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbG5WaHQ2VG5iOGp4NHFVVlVSeUVYRkJqbGVVTlpqVFVnazNibE11VEdSS3BCQ05UZE5RSUJ1Q0Zia2xpY3VZRFduYjFRcFNEcmlKS1pfQnE1T1NTSXZ3UlFtaTJUbHg4Mmt0U2wwSVE0NlhXQm5PeWZDanduWjVDODJVbm9YdUswbFJSVXhmZUZnZzM1d2xmZnQ0czdMczZ3Wm1CRzI5bEpjUQ?oc=5",
+   "source": "Amazon Web Services",
+   "ts": "2026-12-29T16:52:04+00:00",
+   "age_h": 17.8,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Bloom Energy, GE Vernova Could Be Big AI Winners In 2027 As Data Centers Race To Secure Their Own Power, Says Baird\u2019s Ross Mayfield",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNa0xzbDZaN2xkdTg2aTEydU9MVHJtbTNNMVd2QnNRdkdmN2NXZTdaUnctRDZVNjcwMDBwN0w2VnZVQ3o3MkhaZWtKazVkRzNZY1RTVEY3cUF2YW5EeTdpdTJKMWdkMDdrQVY0aFNDQjZ2dHlQM1h1R29XbnVLMWo0WEZSQ1lXSUtJN3ZoT3h5dllTRVRnbzVBMUQ1LUN1TGg5UFBOanR0OHpMeEEtV1BZdTc3Yi1mejM4ZFVFMDlLb3VMa01FMFJ2MURIdmlCcE1WVjU3VVhuSjUwYk5TNGpWaUN0blJWdGdZTXlmVnZ0bGVDa1B2Zi1HSjBGQzVHeWdueEs2c3BQdTR4b1I5M0F1VktQdWM0ZzZw?oc=5",
+   "source": "TradingView",
+   "ts": "2026-12-29T16:50:00+00:00",
+   "age_h": 17.8,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "GEV",
+     "tv": "NYSE:GEV"
+    },
+    {
+     "t": "BE",
+     "tv": "NYSE:BE"
+    }
+   ],
+   "groups": [
+    "power"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "AI Data-Center Firm Will Join S&P 500; Quantum Stock Finally Gets Into Another Index",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUzdNa1B3cGt1R3ZJd0pjREZla2k4aXRTNE5ySjZ2a2MyTFFvMHVfZk5VTklaS2RoZ0dqenBwN1JMeEZsTkZmVzU0LVg1dkZtOVFlejJmMVlJM3E3WGpWUGdPelpUSkFaQ0VIbUxiOW9ZNzQtUTRFZWFCZFFvS1VsTXl3?oc=5",
+   "source": "Investor's Business Daily",
+   "ts": "2026-12-29T16:46:00+00:00",
+   "age_h": 17.9,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Anthropic Removes Device Fingerprinting Code From Claude Apps Following Public Backlash",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGVQbVY4dnJ3STRFNlgxSVVrN1JKV3U4VXJmV29kenN3Q1h2THNyUkYtNHZPRUlwckRrZXMxQ2ZUN0VycG52NzJnOVE5NzJJYTZuajRZRTNqdl9MbTdpREhUMVBIcHR4QTd1SnotOXd4Y3ZIdW1kOFpsb2FQTnhWZkFEeU1VdVRLeDZHSGhRNUluUzNXVnQ2SHFMYw?oc=5",
+   "source": "Engadget",
+   "ts": "2026-12-29T16:40:41+00:00",
+   "age_h": 18.0,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2wwWlc0T2dhemYzUXctdUlURS0tcVRvMG16c0o5TkhHTzM2ckJjaDFJeVdIZ19ieHpTX1ZXTC1VYTdtZWxQc25BTTdoUlI4Nlp2alJRZlJzM2pob0ZRYjFqb1JQaUllcW1sSW5lSnUzRnc2TXBvQkxMZ3poNG81am45MnV4dUV3Nm01UkRsVXVxLUUtd1YwSnNoVWRaYU40UVZHWkctSTFxMG9sUHVCeloyZ0gxSE5MLTNNeUdPc28yZ3BDbjV3ampTWi1HRUR5M2NzRkhtZTF1OWNpRXhjLVgwcnhzc2FJY2RSaGt0bVQ1NTh6MFUyMTM0WVA3RXlGWjRIYnliVQ?oc=5",
+   "source": "Smithsonian Magazine",
+   "ts": "2026-12-29T16:38:44+00:00",
+   "age_h": 18.0,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "This new project locks AI hackers in an endless labyrinth",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVl9QMVhLbGdWSWpJQXIxeUFkQ0Jmc0MzWkMwd2JTTTU4YkpkdnJibGZtVHkxSXpyV0stVHRtZk5yWlY5dGhGa1lJM3VRMGFUZXVCaFc3Rmp1ckZCSTE2MVRJdlFaNDRKWmZmRF9JZE9iUENsSFNCa0txQl8tSEs4cjZaUWdYS3JhYWhSWQ?oc=5",
+   "source": "How-To Geek",
+   "ts": "2026-12-29T16:28:08+00:00",
+   "age_h": 18.2,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "Cyber stocks are up on Alphabet's AI breach \u2014 plus, our next moves on Anthropic, SpaceX",
+   "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "source": "CNBC Technology",
+   "ts": "2026-12-29T16:16:00+00:00",
+   "age_h": 18.4,
+   "cats": [
+    "cyber",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    },
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "mega",
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 32,
+   "level": "Medium",
+   "why": [
+    "security incident",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Why data center pushback may actually 'benefit' hyperscalers",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTjBadWJpRF9hVklLNkYyRVpyR3Y3V0hCb2tTdFk3eTVlVzAzQ0c0NEN0YXBQWkZQVkJ5U2VTVmpEdFZTTXRLVGh4MmtTUmlyTHUyNFpfcjVVUjd1UXpaZVBWMFJzOTlCdm94RjhjUG44UFJzNFRqd1huSlhNU2NkVGkyTW5ib1lWQTBfdjRDa3QwaDZRWURiMzE0b0NBeFZaTW1UdGJzQkJwVjAweHZPOHAwM0lUdw?oc=5",
+   "source": "TradingView",
+   "ts": "2026-12-29T16:08:37+00:00",
+   "age_h": 18.5,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "power",
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkF0ME5YVzJ5Q3o1d0x5TE83aFZsZEZ6Q1FIcERDdW1wU05XbzVyUVVDUUF0ZnFHeTBISkJvRjZLM3lkVi1OTVpBNm9XQV9TaEg0TnY3bUtZYXRjbEJFM25WbThWM2VmLUpJTUU1TzhlUHlaemJVZkt1eG5GT05RdEU4czFSRktLYzRvWnRGZnExRXBr?oc=5",
+   "source": "TechCrunch",
+   "ts": "2026-12-29T16:05:00+00:00",
+   "age_h": 18.6,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "New First Trust Cybersecurity ETF Price Target as AI Pain Point Grows Darker",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2JmOUxhMVk3NUw1RWtINkxKLUFDWXZzd2p4TGZ6NjcyVGk0bGVIcUluczFyR3VmcVR2ZTlrVTI1Wkh1SDYzbnJLaTAtUjRNTHNkMUl6dnROVU9pOGh0MnYzeEVqbUxrU2tGNldQVFFJOEM5Y25lTzF1VnZUQ2ZUUDVjS05rOWxITzA4ODNUYnVRSU5aMENXVzVWZ3h1NkRHRzZISEZEcFhldGd3YkE4akl3?oc=5",
+   "source": "RealMoney Pro",
+   "ts": "2026-12-29T16:03:00+00:00",
+   "age_h": 18.6,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "A 150-km high-speed quantum chip network to counter cybersecurity threats posed by AI and quantum computing",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCWDlkVTBMdDRQdVlRNXA4dVlfaDZ3cGpYUk5tZ3VGUlM4Y0xsT3lzR01XVWJ2Y2F4Q2dyN1FIdm92bWIzVV9OelhsbXowRlp3SWExMi1fY1RmUE5rRGVzWGhnbXlfR3k2dlExYVVDeVp3Q1JUVFhKUw?oc=5",
+   "source": "Tech Xplore",
+   "ts": "2026-12-29T16:00:03+00:00",
+   "age_h": 18.7,
+   "cats": [
+    "cyber",
+    "chips"
+   ],
+   "tickers": [],
+   "groups": [
+    "chips",
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Artificial intelligence boom still needs people who work with their hands",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYWFxNGFhNGRrX3VDa3JqYjhDVzk1UDM5QmFpcFNZN2l5M1J6NURjdkNqalkyY3dfWURGMHJqS1FOeTNXblpmQW9RUFg1Tk9tWVJLUnFGczA3bS1KdXVQVDJXckY4Rm5xVE8tX3hoQ2EzejRUWFpVNDNhYk84SnBnSmMzbUVjbzduODRQTjhXNEdUdWgtZzdNNXdaMHA1OGM?oc=5",
+   "source": "Your Valley",
+   "ts": "2026-12-29T16:00:00+00:00",
+   "age_h": 18.7,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Six Taiwanese arrested in Philippines over AI deepfake scam",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rQmRXbm0xU0NjQ3ZseHdMaGlkeVlHMlVCUktmYndmTnFveGhSbHJoU3R2bFpvaWM4cmlLZXFRdGhkR0xwRDBnNHFUR2dValRQbk1VQUxNSU9aTXZnNkdMeVV3cFM4NW1QOVRBbkNiMFdZWHc4bHQtemxn?oc=5",
+   "source": "Taipei Times",
+   "ts": "2026-12-29T16:00:00+00:00",
+   "age_h": 18.7,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Nvidia Stock\u2019s Hopes for a Santa Rally Just Got a Reality Check",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmw1eWNWdUZqUHZFdHhTdVEwUzRIRDI2ekZ2T2VmVDZ3cWVmZzdUT01PRzNNNjNkRTRTRmxGTnVDTFR3WlhlLTE4SndrVmdtcVpLeFlJblN3djZxd0l5NUJuTlRfbjd5ZXQxcE5KU2o5bmp0Z1ZFNWNVNG1XTFkxOA?oc=5",
+   "source": "Barron's",
+   "ts": "2026-12-29T15:06:00+00:00",
+   "age_h": 19.6,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.322,
+   "n": 1,
+   "impact": 37,
+   "level": "Medium",
+   "why": [
+    "prices already moving",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "AI-led Cyberattack on Ivanti Raises Concerns over Digital Rights",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlRZWklxNHJSWjA1Y2xvOXg3Znl1UUUwUG9fcW5VLVdnNUJ1UE10TzBaalZ0RGZsWjQ3M2ZLdzhJN0EzTlB2Ul83dUhHNHUzWjdUNWhvVlNEcGFWYU5Cc2JGMnlRdzhDT2tTSHQ0T1VjZmZBOUJFX1ZVa05wS1ZBb0lPRUZSREVTcWVrU0lLNU1KRWtWSWNKSU9xMGZDT3Fra2dUMTdVTmY?oc=5",
+   "source": "Human Rights Research Center | HRRC",
+   "ts": "2026-12-29T15:00:37+00:00",
+   "age_h": 19.7,
+   "cats": [
+    "cyber",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "After A 31% Crash On AI Fears, Why Geojit Thinks IT Stocks Could Be 2027's Surprise",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcFR2RFdjX3RscGZqZ1l3ZzBnYXlWbmpHSndnbmkyMU90YlF5dW5SYXRRTEszamJUVndwT3FNWWdGU3JVdGVTRG5NMTBvOUtoUTVQbFVuaEJ4NWRWNEp2Uy1kZUxZOEJuRlhTV3dSREJvUEpsbkVIUFBlVkR6MWQ3R3NBMmVib3ZxdnZ5R0JyME1BcFc5ejliM3FtWWdtdmFWZTlxVHZkQUR6QzRndHZxR1ExSzVDWktvNXp0ZGwxUVF1Z9IBygFBVV95cUxPamxUeEFGaTUzUlVCR0RPUjVUVXhYZ2pXOUNNbDZKTFJGVjZOVzJqb25VNFpxZFdvNEhoODFIOVVNd0JkcDNXYWFhTDJWb2ZTcU1wS24xZUJUYm00Q0t2TFlMMVU0THhDdk9SWHlwNUJMSHRzQ25hbkVqMWhJVzRlVnJxc2FweUxvanRSSzBGZC04UERmMUxkZ01IeWdFVUIwRzVtOHRjZ19ETEM3TU03MWN4djJZczltOXF1UXhaR2VGWnRDcllMb3FB?oc=5",
+   "source": "NDTV Profit",
+   "ts": "2026-12-29T14:05:19+00:00",
+   "age_h": 20.6,
+   "cats": [
+    "money",
+    "work"
+   ],
+   "tickers": [],
+   "groups": [
+    "in_it"
+   ],
+   "risk": -0.7,
+   "n": 1,
+   "impact": 25,
+   "level": "Medium",
+   "why": [
+    "prices already moving"
+   ]
+  },
+  {
+   "title": "A guide to Congress\u2019 big plans for Big Tech",
+   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge AI",
+   "ts": "2026-12-29T13:00:00+00:00",
+   "age_h": 21.7,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action"
+   ]
+  },
+  {
+   "title": "US: Trump rejects export controls bill on AI chips but allows passage",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSkg4ell5TEFybGpJcDE1VUdoTTJBcEhkNUFLNkVRaDdkeFlNcl96QW5YenZreFZwcFJXR1ZadThTZEpUbVhuZFNLd1FmajE2TkpWQ01tT3Z4S1JEbW5OSmdrU05XSlpaZUYtb29ZMHFzSXRHSzJTdi1JTDFjRThKeHZvYXM2bFJnOEFzdG5iTGtkU215aWhocGpaTTdOT29McFpB0gGjAUFVX3lxTE02cFk2VUxiN1NsUm1iTE1KaWtSS1BwdktUdGhNWENLc08zNE53OXB6OGhldUxnVlV2YktpUW8xZDNXOHRkWXVYZVNvQWF1eUw4SzZEVG8yd1hiOW9JSjJ5SDB2NEVBRUt2UENLdUJkVmR5NGZ5dUkwaW8wVkM0cGh3aWZGeTBkQm42OFBNR0pLcFdFal9hMHdjRWFLSWtIYkozbkE?oc=5",
+   "source": "DW.com",
+   "ts": "2026-12-28T23:38:39+00:00",
+   "age_h": 35.0,
+   "cats": [
+    "chips",
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 4,
+   "impact": 36,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action",
+    "4 outlets"
+   ]
+  },
+  {
+   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+   "source": "Reuters",
+   "ts": "2026-12-28T17:07:00+00:00",
+   "age_h": 41.6,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": -0.322,
+   "n": 1,
+   "impact": 24,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "BleepingComputer",
+   "ts": "2026-12-28T15:45:22+00:00",
+   "age_h": 42.9,
+   "cats": [
+    "cyber",
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 22,
+   "level": "Medium",
+   "why": [
+    "security incident",
+    "leading AI lab"
+   ]
+  },
+  {
+   "title": "India's $315 Billion IT Sector Enters 2027 With AI as Both Threat and Growth Bet, US Visa Curbs Loom",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jSWx0QVBURDU1RXgzZ1FzbU5wVkMxbjg0Mlg2N01ta2ZYbHU1QmNGWGRHcTdSR0VaSEsza0YzNFE5SGp6cUlvUWwwNW1LM0hEdnQ1eVR2eTE4bUlzSFhxWDhZaE1McHIwVnJ5LW15LWRlUHdQU1E?oc=5",
+   "source": "BigGo Finance",
+   "ts": "2026-12-28T15:19:50+00:00",
+   "age_h": 43.4,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 25,
+   "level": "Medium",
+   "why": [
+    "deal or spending of $10B+",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "AI cyberattacks raise fears of \u2018cybersecurity apocalypse\u2019 in 2027",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWU82OUdob3pYNmp5dmNmcUhmNlBkaDZ0N1Y1ejNsY1VEdjdBeC1jaF9PRHhmbjdySGdXVVBYTDZhS1Q4V3hVNjNjMHMteHVoczN2Q1k4LUFIMy1La0cydVR0WTlQZ0V4RHNMWElCSUt5YlZ1cUtPNDVLbVdvRFpJd2EzQm13c0xmQnVJbNIBkgFBVV95cUxNVGhSOUpCMEJtcUVrNmpNYUlUT2N6Nk9JNEtmOTI5YUZrTEZTbERETFBDTlFuUGxLbjd4cHBPYk9NV2dlcHdGZklVcVI3NVV6Ujl0c2hzYjZrVTJwNENSR2RGRG96RmRuTEtNNWFYOTBZTmlFUmRFRXNVdVpGUGNhaEgyQ2FtN19DVW1QV25mQ1NGdw?oc=5",
+   "source": "NewsNation",
+   "ts": "2026-12-28T11:57:52+00:00",
+   "age_h": 46.7,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [
+    "security"
+   ],
+   "risk": -0.488,
+   "n": 2,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident",
+    "2 outlets"
+   ]
+  }
+ ],
+ "top": [
+  {
+   "title": "US stocks slide as AI regulation fears, Google Gemini code breach and Fed rate hike bets weigh on tech...",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPM1lidWxxcXFlTzJZcjVqR1NVZkdrQXhyUlk1dWhrT1N3elB4SDBhbWtfdFptTnBheXNYaWVlNHVuNHpGd2t3dWtUNk9HVWl0Wl9TLWozaHB2UXhOb1dVWTJ1VUIyTHlWYnNVNkdHbFZmMXhPWkNuNUZkQnBJUXhqZFNpY1JsemxSMUxnclB1RTBWLWJXc0ZyTS1WaG9odkhBQ1B0S05EOVQ3RVliR3RtRXJYbTFXUTJQYWJ6ek5lRVM3bFFQTEJ2NG5Ma2NwcTBaLXFyY0pDSmo0ZXQ5UHlpSmU3cnJjVFk5eVBIb25RdmVMdU11QXpHMdIB_gFBVV95cUxPZ1JpT0wxWU5zaHB1S1BKOWxpLTZ4S3UydXU0bWVzdHVNMFR0ajJORlBJaVNCWjRyV1N2NVdWWDZqaFZ2WnpTd1hTbjFOaE92WkluSXMtYW5VbkppMUVaTVZNTWxSLWZYRThxeXNBTDZaZlJZM3pEZkZhTUtjSC11Sy0xUU1sd1FNYjExVl9hRTZ6SDV5RFpEeFczVHVoOG1jdDVxVjBqQUE0VjVFREVIUGktaDA2bVYwNFFjSEl0aWUydEtyc3hGUGdIN1ZCRVZhdk5JYU5xV2JtS0k2a0o2bWxVOXNiZUJISzZOVFFJR1pkZXdHZ2FVRkxxdkxidw?oc=5",
+   "source": "Moneycontrol.com",
+   "ts": "2026-12-30T10:10:40+00:00",
+   "age_h": 0.5,
+   "cats": [
+    "cyber",
+    "models",
+    "money",
+    "policy"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": -0.979,
+   "n": 27,
+   "impact": 81,
+   "level": "High",
+   "why": [
+    "prices already moving",
+    "security incident",
+    "listed company named",
+    "27 outlets"
+   ]
+  },
+  {
+   "title": "Oracle's $15.7bn Broadcom Loan Raises Questions Over OpenAI's AI Infrastructure Expansion",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXkxVUUxSzhKaGFtWVZBWmp5bTYtV2RXUGdyb3ZFZFBtVGZZanBDWllzZXdPWjRLbU1XbjhvaEthUkFPVElLemRCYW1CRldyNTZPNWNwQTUybFdhZG94SEM3aDNldFM0a0FmSjhkbDk4M1pacEdHYkM4TW9HdVBSZmpkZkN0aEVxdjZRSnc3VFV5T1kzdVhrT3VsOUlXTHQ0b2ZaVnltZ3V6QWZONTBlTi10WDZmNGYzV0ZYUFdn?oc=5",
+   "source": "Distilled Post",
+   "ts": "2026-12-30T10:31:31+00:00",
+   "age_h": 0.2,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "AVGO",
+     "tv": "NASDAQ:AVGO"
+    },
+    {
+     "t": "ORCL",
+     "tv": "NYSE:ORCL"
+    }
+   ],
+   "groups": [
+    "chips",
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 10,
+   "impact": 61,
+   "level": "High",
+   "why": [
+    "deal or spending of $10B+",
+    "listed company named",
+    "10 outlets"
+   ]
+  },
+  {
+   "title": "Singapore hits Megaspeed\u2014the company at the center of Nvidia\u2019s China scandal\u2014with criminal charges",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SV2c0SF91UUZUQjV5UXI0MEMwVFUzMjM3YmZJdTQ4OFVZaXV6RnhDSzFEVFFScUJvM3ZIWDR0alBmSXRuVWc5djhYc2xFNTNqR1RsTmpZWEdKYUpZaGtkNEphT0N0ZTZIRU1yeGoxLURweWRMcGxz?oc=5",
+   "source": "Fortune",
+   "ts": "2026-12-30T08:13:00+00:00",
+   "age_h": 2.5,
+   "cats": [
+    "chips",
+    "policy"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 3,
+   "impact": 48,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action",
+    "listed company named",
+    "3 outlets"
+   ]
+  },
+  {
+   "title": "Global markets volatile ahead of Fed minutes amid AI code breach dragging tech stocks",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUEE5X0cwRlNDVklIVnFhb0dwWkhXRUtaNTBsY1pTelozN0hTZzlqdk9FN2Q3SlVvdE1WQ0kxRUgwV0J3Y2V3VjhnMWc2SDdybmUwZXhsVk4xbHVkaXprSmNGUDFpVjZ1a3I5MjZLRGRRYk15cjlqLVJFUkhWeHZIUmFaaXJadGFqanBjVjlTZG9LN2h5NEFta0wzQlNOWDYzdTNoZnlobzg0S2oySHQ5RVNRSFpvcms1cGxsQm5CV3owTV8x?oc=5",
+   "source": "Anadolu Ajans\u0131",
+   "ts": "2026-12-30T09:02:01+00:00",
+   "age_h": 1.6,
+   "cats": [
+    "cyber",
+    "money"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 45,
+   "level": "Medium",
+   "why": [
+    "prices already moving",
+    "security incident"
+   ]
+  },
+  {
+   "title": "AI Capex to Exceed Cash Flow for First Time, Putting $1 Trillion Pressure on Bond Market",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NYkRkeVJwazVSdTUzbnlHMmM0M1lRZmNzOW9xZk1wazh6dXJqbGh4ZGpGaVFzeVpuMTBJQ096QXluV1VUaVR1endjYlc3TzlNckwzaV9BRFJoX1otQm9wanJwVEUtcHpkdU9xWTEzUmRQZmpUWXc?oc=5",
+   "source": "BigGo Finance",
+   "ts": "2026-12-30T02:36:00+00:00",
+   "age_h": 8.1,
+   "cats": [
+    "money"
+   ],
+   "tickers": [],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 45,
+   "level": "Medium",
+   "why": [
+    "results, guidance or spending",
+    "deal or spending of $10B+"
+   ]
+  },
+  {
+   "title": "Musk, Altman, Zuckerberg to face US Congress as AI regulation takes centre stage",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDhRTDA0RlA1aVVZRTJvWWptOXBDZmxFcmxIUlZvVThFYy1vQVdUcDRmYkRoc0VEMmRkVWJOd0d4aTAyYWNWNDRnZ2tMWWVEbGFadkxxN1lVYlF6Zm1UZkRPQ1dfbllKNVJudERQUXF4dzlWMllFQS0ya3Z3QWtiVGVNcHZTalpURWxuMVo0Z1VqWVh5LTdVVjgxSklJNzhIYS14bjhaXzBMTnplUzdPYlQ2eEnSAcIBQVVfeXFMTU43TUVWN0oyR2gwdVIwdF9raS1SbHM1aU1LNVppaVkzUjhvc3R4WW1nU2RkdVFueTRkRDFwQmdyU3AyVjVWQ1UzQjhIYlFYXzhJYXJiWGVzZHQtTk1DQTV3djZGT3U3QzAzaDczWWVFVTJKMmFJTzcwRXFsZVhsLUVKVV81YWozSkpUN1VwWnF6XzdhQlN5ejlaWENJZVNXRGpvTnQwS2hxUkoxV0R5TWV2eWVzMGdwbzkybW5VR1NKN2c?oc=5",
+   "source": "The Pioneer",
+   "ts": "2026-12-30T08:36:28+00:00",
+   "age_h": 2.1,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 9,
+   "impact": 44,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action",
+    "9 outlets"
+   ]
+  },
+  {
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-29T21:19:43+00:00",
+   "age_h": 13.4,
+   "cats": [
+    "models",
+    "policy"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    },
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "mega",
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 40,
+   "level": "Medium",
+   "why": [
+    "rule, ban or court action",
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "CIFR Stock\u2019s Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNalNmcmdiMFc1WjkzWlp5VWFoQUN0TExHYzMzTnQ1aEtUSXF6VW8xX2JPbm5rcUx6RkRMdlNXSThpeW9uWDJhbk9ON295MXczQmh4cnIxWjJWejdma3d0d2QxbWoxNjJsdzZlVWJnV05sS1F4ZFVVRWEybjRLWDBqS3pfRWVoZFlTOEhtRTlsaVpiaEoyTkM3NFlIdXRkdw?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-30T09:27:40+00:00",
+   "age_h": 1.2,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software",
+    "power"
+   ],
+   "risk": 0.322,
+   "n": 1,
+   "impact": 37,
+   "level": "Medium",
+   "why": [
+    "prices already moving",
+    "listed company named"
+   ]
+  }
+ ],
+ "headlines": 427,
+ "stories": 336,
+ "feeds": 17,
+ "feeds_ok": 17,
+ "cat_names": {
+  "cyber": "AI + cybersecurity",
+  "models": "New models and products",
+  "chips": "Chips, data centres, power",
+  "money": "Deals, earnings, spending",
+  "policy": "Rules and courts",
+  "work": "Jobs and IT services"
+ },
+ "group_names": {
+  "chips": "Chip stocks",
+  "mega": "Big tech / cloud",
+  "security": "Cybersecurity stocks",
+  "power": "Power and data centres",
+  "software": "Software stocks",
+  "in_it": "Indian IT"
+ }
+}
