@@ -42,7 +42,7 @@ WORDS = {
     "cyber": ["cybersecurity", "cyber security", "cyber", "cyberattack", "cyberattacks", "hack", "hacker", "hackers",
               "hacked", "hacking", "breach", "breaches", "ransomware", "malware", "phishing", "zero-day", "deepfake",
               "deepfakes", "vulnerability", "vulnerabilities", "exploit", "exploits", "data leak", "infostealer",
-              "prompt injection", "botnet", "crowdstrike", "palo alto networks", "fortinet", "zscaler", "okta", "sentinelone"],
+              "prompt injection", "botnet", "stole", "steal", "theft", "cyber attack", "cyber attacks", "crowdstrike", "palo alto networks", "fortinet", "zscaler", "okta", "sentinelone"],
     "models": ["launches", "launch", "unveils", "unveil", "releases", "release", "rolls out", "introduces", "debuts",
                "new model", "ai model", "ai models", "open-source", "open source", "benchmark", "chatbot", "ai agent",
                "ai agents", "agentic", "gpt", "chatgpt", "claude", "gemini", "llama", "grok", "deepseek", "qwen",
@@ -58,7 +58,7 @@ WORDS = {
     "policy": ["regulation", "regulations", "regulator", "regulators", "regulate", "ban", "bans", "banned", "lawsuit",
                "sues", "sued", "court", "judge", "antitrust", "export control", "export controls", "export curbs",
                "executive order", "ai act", "legislation", "bill", "congress", "senate", "white house", "copyright",
-               "probe", "ftc", "tariff", "tariffs", "sanctions", "meity", "pentagon"],
+               "probe", "investigation", "investigations", "criminal charges", "ftc", "tariff", "tariffs", "sanctions", "meity", "pentagon"],
     "work": ["layoffs", "layoff", "job cuts", "jobs", "hiring", "workforce", "workers", "employees", "unemployment",
              "outsourcing", "it services", "indian it", "it stocks", "infosys", "tcs", "wipro", "hcltech",
              "tech mahindra", "automation", "productivity"],
@@ -103,19 +103,26 @@ GROUP_WORDS = {
 
 IMPACT = {"market_move": 25, "results": 20, "money_1bn": 15, "money_10bn": 25, "policy": 20, "cyber_event": 20,
           "listed": 12, "lab": 10, "extra_source": 8, "extra_source_max": 24, "old_24h": -8, "old_48h": -16,
-          "opinion": -35, "high": 50, "medium": 28}
+          "opinion": -35, "high": 50, "medium": 20}
 MOVE = ["plunge", "plunges", "plunged", "tumble", "tumbles", "tumbled", "slump", "slumps", "selloff", "sell-off", "rout",
         "crash", "crashes", "sinks", "surge", "surges", "surged", "soar", "soars", "soared", "rally", "rallies", "jump",
-        "jumps", "jumped", "falls", "drops", "slides", "wipes", "bubble"]
+        "jumps", "jumped", "fall", "falls", "fell", "drop", "drops", "slip", "slips", "slide", "slides", "drag", "dragging",
+        "wipes", "volatile", "bubble"]
 MARKET = ["stock", "stocks", "shares", "nasdaq", "s&p", "wall street", "nifty", "market", "markets", "investors", "futures"]
 RESULTS = ["earnings", "guidance", "forecast", "outlook", "capex", "revenue", "profit warning"]
 POLICY_HARD = ["export control", "export controls", "export curbs", "ban", "bans", "banned", "antitrust", "executive order",
-               "tariff", "tariffs", "sanctions", "court", "ai act"]
-CYBER_HARD = ["breach", "breaches", "ransomware", "zero-day", "cyberattack", "cyberattacks", "hacked", "outage"]
+               "tariff", "tariffs", "sanctions", "court", "ai act", "criminal charges", "probe", "investigation",
+               "investigations", "congress"]
+CYBER_HARD = ["breach", "breaches", "ransomware", "zero-day", "cyberattack", "cyberattacks", "cyber attack",
+              "hacked", "hackers", "stole", "theft", "outage", "state of emergency"]
 LABS = ["openai", "anthropic", "deepmind", "xai", "deepseek", "mistral"]
 OPINION = ["stocks to buy", "stock to buy", "best ai stocks", "best stocks", "better buy", "should you buy", "is it a buy",
            "time to buy", "prediction", "millionaire", "motley fool", "no-brainer", "top picks", "reasons to", "horoscope",
-           "how to", "opinion", "podcast", "webinar", "market size", "cagr", "market report"]
+           "how to", "opinion", "podcast", "webinar", "market size", "cagr", "market report", "stock to own",
+           "should i invest", "generational", "massive upside", "here's what", "worth this much", "gaining attention", "intern", "cramer",
+           "buy signal", "price target", "isn't the time to"]
+# outlets that mostly publish stock tips
+TIPS = ["motley fool", "stocktwits", "moomoo", "simply wall st", "24/7 wall st", "zacks", "insider monkey", "tipranks", "benzinga"]
 
 AI_CASE = re.compile(r"(?<![A-Za-z])(?:A\.?I\.?|AGI|GenAI|LLMs?|GPT(?:-?\d[\w.]*)?)(?![A-Za-z])")
 AI_WORDS = ["artificial intelligence", "openai", "anthropic", "chatgpt", "deepmind", "deepseek", "xai", "nvidia", "generative",
@@ -136,12 +143,13 @@ def is_ai(title: str, desc: str = "") -> bool:
 def usd_bn(text: str) -> float:
     """Largest dollar amount in the headline, in billions."""
     best = 0.0
-    for n, u in re.findall(r"\$\s?(\d[\d,]*(?:\.\d+)?)\s?-?(billion|bn|b|trillion|tn|t)(?![a-z])", text.lower()):
+    # "$2.6 billion AI stock" is a company's size, not a deal
+    for n, u in re.findall(r"\$\s?(\d[\d,]*(?:\.\d+)?)\s?-?(billion|bn|b|trillion|tn|t)(?![a-z])(?! (?:ai )?(?:stock|company|startup))", text.lower()):
         best = max(best, float(n.replace(",", "")) * (1000 if u[0] == "t" else 1))
     return best
 
 
-def classify(title: str, desc: str = "") -> dict:
+def classify(title: str, desc: str = "", source: str = "") -> dict:
     low = title.lower()
     cats = [k for k, ws in WORDS.items() if _has(low, ws)]
     names = _has(low, COMPANIES)
@@ -178,35 +186,45 @@ def classify(title: str, desc: str = "") -> dict:
         add("listed", "listed company named")
     elif _has(low, LABS):
         add("lab", "leading AI lab")
-    if _has(low, OPINION) or title.rstrip().endswith("?"):
+    if _has(low.replace("’", "'"), OPINION) or title.rstrip().endswith("?") or any(t in source.lower() for t in TIPS):
         add("opinion", None)
     return {"cats": cats or ["models" if _has(low, LABS) else "other"], "tickers": ticks[:5],
             "groups": list(dict.fromkeys(groups))[:4], "pts": pts, "why": why, "risk": score_headline(title, desc)["risk"]}
 
 
+SAME = {"stolen": "theft", "stole": "theft", "steal": "theft", "hack": "hacker", "hacked": "hacker", "hacking": "hacker",
+        "attacker": "hacker", "arrange": "loan", "financing": "loan"}
+COMMON = {"nvidia", "google", "microsoft", "chip", "china", "stock", "share", "model", "market", "investor", "tech",
+          "jensen", "huang", "alice", "invest", "investment", "worth", "10", "000"}
+
+
 def _words(title: str) -> set[str]:
-    return {w.rstrip("s") for w in re.findall(r"[a-z0-9][a-z0-9.\-]*", title.lower()) if w not in STOP and len(w) > 1}
+    return {SAME.get(w.rstrip("s"), w.rstrip("s")) for w in re.findall(r"\d+\.\d+|[a-z0-9]+", title.lower()) if w not in STOP and len(w) > 1}
+
+
+def same_story(a: set[str], b: set[str]) -> bool:
+    both = a & b
+    share = len(both) / max(1, min(len(a), len(b)))
+    amount = any(re.match(r"\d+\.\d", w) for w in both)          # an exact figure such as 15.7 in both headlines
+    return (len(both) >= 4 and share >= 0.6) or (len(both) >= 5 and share >= 0.5) or (amount and len(both) >= 3) \
+        or (len(both - COMMON) >= 2 and len(both) >= 3 and bool(_has(" ".join(both), COMPANIES)) and share >= 0.42)
 
 
 def group(items: list[dict]) -> list[dict]:
-    """Same story from several outlets -> one row (newest headline first in, others counted)."""
+    """Same story from several outlets -> one row (highest-impact headline shown, outlets counted)."""
     out: list[dict] = []
     for it in items:
         ws = _words(it["title"])
-        hit = None
-        for g in out:
-            both = len(ws & g["_w"])
-            if both >= 4 and both / max(1, min(len(ws), len(g["_w"]))) >= 0.6:
-                hit = g
-                break
+        hit = next((g for g in out if any(same_story(ws, w) for w in g["_w"])), None)
         if hit:
+            if len(hit["_w"]) < 6:                     # compare with the first few headlines only, so rows do not chain
+                hit["_w"].append(ws)
             if it["source"] not in hit["sources"]:
                 hit["sources"].append(it["source"])
             if it["pts"] > hit["pts"]:
                 hit.update({k: it[k] for k in ("title", "link", "source", "cats", "tickers", "groups", "pts", "why", "risk")})
-            hit["cats"] = list(dict.fromkeys(hit["cats"] + it["cats"]))
         else:
-            out.append({**it, "sources": [it["source"]], "_w": ws})
+            out.append({**it, "sources": [it["source"]], "_w": [ws]})
     return out
 
 
@@ -239,7 +257,7 @@ def collect() -> dict:
             continue
         seen.add(key)
         it["age_h"] = round(max(0, age), 1)
-        it.update(classify(it["title"], it.get("desc", "")))
+        it.update(classify(it["title"], it.get("desc", ""), it["source"]))
         items.append(it)
     items.sort(key=lambda x: x["ts"], reverse=True)
     stories = [finish(g) for g in group(items)]

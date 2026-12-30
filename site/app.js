@@ -9,7 +9,7 @@ const sb = LIVE ? window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnon
   auth: { flowType: "pkce", detectSessionInUrl: true, persistSession: true, autoRefreshToken: true },
 }) : null;
 
-const state = { view: "swing", newsTag: "all", anCat: "all", anLvl: "all", recTab: "all", recView: "all", sort: {}, histRange: "1y", histHidden: new Set() };
+const state = { view: "swing", newsTag: "all", anCat: "all", anLvl: "med", recTab: "all", recView: "all", sort: {}, histRange: "1y", histHidden: new Set() };
 try { const hh = localStorage.getItem("gm-hist-hidden"); if (hh) state.histHidden = new Set(hh.split(",").filter(Boolean)); } catch (e) { /* off */ }
 let refreshTimer = null;
 try { const v = localStorage.getItem("gm-view"); if (v === "swing" || v === "positional") state.view = v; } catch (e) { /* off */ }
@@ -746,7 +746,7 @@ function aiStory(it, d, big) {
     h("div", { class: "an-line" }, h("span", { class: `an-lvl ${LV[it.level] || "low"}` }, `${it.level} impact`),
       h("span", { class: "muted" }, (it.cats || []).map((c) => cn[c]).filter(Boolean).join(", ") || "General AI")),
     h("a", { class: "an-title", href: httpLink(it.link), target: "_blank", rel: "noopener" }, it.title),
-    h("div", { class: "meta" }, `${it.source}${it.n > 1 ? ` + ${it.n - 1} more` : ""} · ${ago(it.ts)} · `, h("span", { class: `tone ${tone[0]}` }, tone[1])),
+    h("div", { class: "meta" }, `${it.source}${it.n > 1 ? ` + ${it.n - 1} more` : ""} · ${ago(it.ts)}`, tone[0] === "muted" ? null : [" · ", h("span", { class: `tone ${tone[0]}` }, tone[1])]),
     (it.groups || []).length || (it.tickers || []).length ? h("div", { class: "an-line" },
       (it.groups || []).length ? h("span", { class: "muted" }, `Could affect: ${it.groups.map((g) => gn[g] || g).join(", ")}`) : null,
       (it.tickers || []).map((t) => tvLink(t.tv, "D", t.t))) : null,
@@ -863,7 +863,7 @@ function viewReadme(app) {
       li("Free-tier inputs may be used by Google to improve its products: only public market data is sent, never your trades.")),
     blk("AI news tab",
       li("Every hour: free feeds (Google News searches, CNBC, TechCrunch, The Verge, Ars Technica, OpenAI, The Hacker News, BleepingComputer, Economic Times). Only headlines about AI are kept, for 4 days; the same story from several outlets is one row."),
-      li("Impact points: prices already moving 25, results / guidance / spending 20, deal of $1B+ 15 or $10B+ 25, rule, ban or court action 20, security incident 20, listed company 12 (or leading AI lab 10), each extra outlet 8 (max 24); older than 24 h −8, 48 h −16; opinion, stock tips and question headlines −35. High = 50+, Medium = 28+."),
+      li("Impact points: prices already moving 25, results / guidance / spending 20, deal of $1B+ 15 or $10B+ 25, rule, ban or court action 20, security incident 20, listed company 12 (or leading AI lab 10), each extra outlet 8 (max 24); older than 24 h −8, 48 h −16; opinion, stock tips and question headlines −35. High = 50+, Medium = 20+. The list opens on Medium and high."),
       li("Impact is how much a story could matter, not its direction. 'Could affect' and the tickers come from words in the headline. Keyword rules, untested: read the story."),
       li("These headlines never change any score or idea on the desk. The summary on top is written by Gemini twice a day from the headlines only.")),
     blk("Global and India risk appetite (−100 risk-off … +100 risk-on)",
