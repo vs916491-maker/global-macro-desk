@@ -127,6 +127,20 @@ US_FALLBACK = ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "AVGO", "TSLA", 
                "DIS", "INTU", "QCOM", "IBM", "GE", "CAT", "TXN", "AMGN", "NOW", "PM", "GS", "ISRG", "UBER",
                "SPGI", "BKNG", "RTX", "HON", "PLTR", "AMAT", "MU", "LRCX", "PANW", "ANET", "KLAC", "CEG"]
 
+# US Top 5 (his choices, 31 Dec 2026): momentum + early trend in one list, best 5 by score, trailing stop.
+T5_N = 5
+T5_VIEW = "trend"
+T5_W = {"momentum": 35, "trend": 20, "setup": 15, "volume": 15, "macro": 15}   # macro = sector strength here
+T5_MO_RS = 0.80              # momentum: relative strength in the top 20%
+T5_NEAR_HIGH = 0.10          # momentum: within 10% of the 1-year high
+T5_ET_RS1 = 0.70             # early trend: 1-month strength in the top 30%
+T5_ET_WEAK = 0.25            # early trend: at least 25% of the last 126 sessions in a weak phase
+T5_ET_QUIET = 40             # early trend: first 50-day high in this many sessions
+T5_FRESH = 5                 # a signal stays on the list for 5 sessions...
+T5_CHASE_ATR = 1.5           # ...while the price is within 1.5 ATR of the signal close
+T5_TRAIL_ATR = 4.0           # trailing stop distance in ATR
+T5_MAX_DAYS = 365            # safety limit only; the trailing stop is the exit
+
 # Long-term ideas (large and mega caps). Untested starting values.
 LT_MIN_MCAP = 50e9           # US $
 LT_W = {"quality": 35, "growth": 30, "value": 20, "trend": 15}
