@@ -141,6 +141,7 @@ T5_ET_QUIET = 40             # early trend: first 50-day high in this many sessi
 T5_FRESH = 5                 # a signal stays on the list for 5 sessions...
 T5_CHASE_ATR = 1.5           # ...while the price is within 1.5 ATR of the signal close
 T5_TRAIL_ATR = 6.0           # trailing stop distance in ATR
+T5_MIN_ATR_PCT = 0.7         # average daily range under 0.7% = price pinned (usually an agreed takeover): left out
 T5_MAX_DAYS = 365            # safety limit only; the trailing stop is the exit
 
 # Long-term ideas (large and mega caps). Untested starting values.

@@ -66,7 +66,8 @@ def panel(feats: dict[str, pd.DataFrame], sector: dict[str, str], min_dvol: floa
     long_rs = C.T5_LONG_RS if long_rs is None else long_rs
     g = {k: _wide(feats, k) for k in ("close", "atr", "adx", "r21", "r63", "r126", "r12", "dvol", "vr", "clv", "cmf", "ext",
                                       "mo", "et", "hh20", "hh50", "trend_pts")}
-    ok = (g["dvol"] >= (C.US_MIN_DOLLAR_VOL if min_dvol is None else min_dvol)) & g["r126"].notna()
+    ok = (g["dvol"] >= (C.US_MIN_DOLLAR_VOL if min_dvol is None else min_dvol)) & g["r126"].notna() \
+        & (g["atr"] >= C.T5_MIN_ATR_PCT / 100 * g["close"])
     rs = (0.2 * g["r21"] + 0.4 * g["r63"] + 0.4 * g["r126"]).where(ok).rank(axis=1, pct=True)
     if long_rs:      # half 3/6-month, half 12-month strength (stocks with a shorter history: 3/6-month only)
         r12 = g["r12"].where(ok).rank(axis=1, pct=True)

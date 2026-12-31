@@ -695,6 +695,9 @@ async function viewUS(app) {
   const t = d.trend || {}, se = d.sentiment || {}, b = d.breadth || {};
   const v = (d.views || {}).trend;
   const N5 = Math.min(5, (v && v.ideas || []).length) || 5;
+  const bySec = {};
+  (v && v.ideas || []).forEach((x) => { bySec[x.sector] = (bySec[x.sector] || 0) + 1; });
+  const sameSec = Object.entries(bySec).find(([k, n]) => k && n >= 3);
   const running = (await loadIdeas().catch(() => [])).filter((r) => r.tab === "us" && r.view === "trend" && r.status === "open");
   const QC = { Leading: "q-leading", Weakening: "q-weakening", Lagging: "q-lagging", Improving: "q-improving" };
   const secCols = [
@@ -726,6 +729,7 @@ async function viewUS(app) {
           stat("New 52w highs / lows", `${b.new_highs} / ${b.new_lows}`),
           stat("Up / down today", `${b.adv} / ${b.dec}`)))),
     section(`Top ${N5} ideas`, `Momentum stocks and early trend starts in one list, best score first (${v ? v.count : 0} stocks qualified). Long only, daily candles. No fixed target: the stop follows the price up.`,
+      sameSec ? h("p", { class: "banner" }, `${sameSec[1]} of the ${N5} are in ${sameSec[0]}: they will tend to rise and fall together, so treat them as one bet when you size.`) : null,
       ideasBlock(v, "D", "No stock qualifies on the latest candle. That is normal in a weak market: the rules wait for leaders and fresh trend starts.", "us")),
     section("Stops now", "Earlier Top 5 ideas that are still running, with today's trailing stop. It moves up after each US close and never down.",
       running.length ? panel(table("usrun", [
@@ -896,6 +900,7 @@ function viewReadme(app) {
       li("Early trend: at least a quarter of the last 6 months in a weak phase (price or 50 EMA below the 200 EMA); now a close above both, 20 EMA over a rising 50 EMA, the first 50-day high in 40 sessions, and 1-month strength in the top 30%."),
       li("A signal can stay on the list for 5 sessions while the price is within 1.5 ATR of the signal close and has not fallen back below the breakout level."),
       li("Score 0–100 = price strength only. Momentum: rank of the 3 and 6-month move (40% each) plus the 1-month move (20%). Early trend: half the 1-month rank, half how fast the rank improved in a month. The best 5 are shown and logged; both kinds compete."),
+      li("Left out: stocks whose average daily range is under 0.7% (usually an agreed takeover, so the price no longer trends)."),
       li("Exit: no target. The stop starts 6 ATR below the close and follows the highest close up at that distance, once a day after the US close; it never moves down. Safety limit 1 year."),
       li("Backtest __BT__"),
       li("My trades does not move your stop by itself: copy \"Stops now\" into your trade when it moves.")),
