@@ -1,0 +1,1009 @@
+{
+ "updated": "2026-12-31T15:40:10+00:00",
+ "items": [
+  {
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-31T08:51:31+00:00",
+   "age_h": 6.8,
+   "cats": [
+    "cyber",
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    },
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "mega",
+    "software",
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 4,
+   "impact": 56,
+   "level": "High",
+   "why": [
+    "security incident",
+    "listed company named",
+    "4 outlets"
+   ]
+  },
+  {
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-31T02:17:50+00:00",
+   "age_h": 13.4,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
+   "source": "Economic Times Tech",
+   "ts": "2026-12-31T02:09:00+00:00",
+   "age_h": 13.5,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    },
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "mega",
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 32,
+   "level": "Medium",
+   "why": [
+    "security incident",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
+   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/articleshow/137185785.cms",
+   "source": "Economic Times Tech",
+   "ts": "2026-12-31T01:53:22+00:00",
+   "age_h": 13.8,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-31T01:14:13+00:00",
+   "age_h": 14.4,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch AI",
+   "ts": "2026-12-30T15:27:00+00:00",
+   "age_h": 24.2,
+   "cats": [
+    "other"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "The Evolution of Enterprise AI and AI Agents | Pradeep Gulipalli| Tiger Analytics | ET",
+   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/the-evolution-of-enterprise-ai-and-ai-agents-pradeep-gulipalli-tiger-analytics-et/videoshow/137173447.cms",
+   "source": "Economic Times Tech",
+   "ts": "2026-12-30T14:00:58+00:00",
+   "age_h": 25.7,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC Technology",
+   "ts": "2026-12-30T13:33:31+00:00",
+   "age_h": 26.1,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "AVGO",
+     "tv": "NASDAQ:AVGO"
+    },
+    {
+     "t": "ORCL",
+     "tv": "NYSE:ORCL"
+    }
+   ],
+   "groups": [
+    "chips",
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 37,
+   "level": "Medium",
+   "why": [
+    "deal or spending of $10B+",
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge AI",
+   "ts": "2026-12-30T13:00:00+00:00",
+   "age_h": 26.7,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 4,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "The year AI hacked it all",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "source": "The Verge AI",
+   "ts": "2026-12-30T12:00:00+00:00",
+   "age_h": 27.7,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge AI",
+   "ts": "2026-12-30T11:00:48+00:00",
+   "age_h": 28.7,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 4,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
+   "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "source": "CNBC Technology",
+   "ts": "2026-12-30T10:31:09+00:00",
+   "age_h": 29.2,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 4,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Meta AI chief Alexandr Wang apologises for slur, says NYT excerpts taken out of context",
+   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-ai-chief-apologizes-for-using-dehumanising-slur/articleshow/137156517.cms",
+   "source": "Economic Times Tech",
+   "ts": "2026-12-30T02:43:51+00:00",
+   "age_h": 36.9,
+   "cats": [
+    "other"
+   ],
+   "tickers": [
+    {
+     "t": "META",
+     "tv": "NASDAQ:META"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 4,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch AI",
+   "ts": "2026-12-30T00:02:26+00:00",
+   "age_h": 39.6,
+   "cats": [
+    "other"
+   ],
+   "tickers": [
+    {
+     "t": "META",
+     "tv": "NASDAQ:META"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 4,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Meta\u2019s AI chief called humans \u2018stupid\u2019 and predicted a post-AI society where humans don\u2019t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge AI",
+   "ts": "2026-12-29T22:44:41+00:00",
+   "age_h": 40.9,
+   "cats": [
+    "other"
+   ],
+   "tickers": [
+    {
+     "t": "META",
+     "tv": "NASDAQ:META"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 4,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "ts": "2026-12-29T19:17:32+00:00",
+   "age_h": 44.4,
+   "cats": [
+    "cyber",
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 12,
+   "level": "Low",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "Cyber stocks are up on Alphabet's AI breach \u2014 plus, our next moves on Anthropic, SpaceX",
+   "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "source": "CNBC Technology",
+   "ts": "2026-12-29T16:16:00+00:00",
+   "age_h": 47.4,
+   "cats": [
+    "cyber",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    },
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "mega",
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 24,
+   "level": "Medium",
+   "why": [
+    "security incident",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-29T16:11:45+00:00",
+   "age_h": 47.5,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 4,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch AI",
+   "ts": "2026-12-29T16:05:00+00:00",
+   "age_h": 47.6,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 4,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch AI",
+   "ts": "2026-12-29T15:45:00+00:00",
+   "age_h": 47.9,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "PlayStation has been training AI on your personal data for months",
+   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "source": "The Verge AI",
+   "ts": "2026-12-29T13:57:14+00:00",
+   "age_h": 49.7,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "A guide to Congress\u2019 big plans for Big Tech",
+   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge AI",
+   "ts": "2026-12-29T13:00:00+00:00",
+   "age_h": 50.7,
+   "cats": [
+    "policy"
+   ],
+   "tickers": [],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 4,
+   "level": "Low",
+   "why": [
+    "rule, ban or court action"
+   ]
+  },
+  {
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-29T12:15:11+00:00",
+   "age_h": 51.4,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge AI",
+   "ts": "2026-12-29T11:11:29+00:00",
+   "age_h": 52.5,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-29T03:18:00+00:00",
+   "age_h": 60.4,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch AI",
+   "ts": "2026-12-28T22:30:28+00:00",
+   "age_h": 65.2,
+   "cats": [
+    "work"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch AI",
+   "ts": "2026-12-28T21:27:00+00:00",
+   "age_h": 66.2,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "source": "TechCrunch AI",
+   "ts": "2026-12-28T20:33:01+00:00",
+   "age_h": 67.1,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "leading AI lab"
+   ]
+  },
+  {
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "source": "CNBC Technology",
+   "ts": "2026-12-28T17:16:45+00:00",
+   "age_h": 70.4,
+   "cats": [
+    "chips"
+   ],
+   "tickers": [
+    {
+     "t": "NVDA",
+     "tv": "NASDAQ:NVDA"
+    }
+   ],
+   "groups": [
+    "chips"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  },
+  {
+   "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-28T17:00:39+00:00",
+   "age_h": 70.7,
+   "cats": [
+    "cyber",
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": -0.488,
+   "n": 1,
+   "impact": 4,
+   "level": "Low",
+   "why": [
+    "security incident"
+   ]
+  },
+  {
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-28T15:47:05+00:00",
+   "age_h": 71.9,
+   "cats": [
+    "models",
+    "policy"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    },
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "mega",
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 16,
+   "level": "Low",
+   "why": [
+    "rule, ban or court action",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "2026 was the year that AI changed security forever",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "source": "Ars Technica AI",
+   "ts": "2026-12-28T13:00:38+00:00",
+   "age_h": 74.7,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "2026 Tech Wrapped | iPhone Duo, AI Agents and the Rise of Screenless Wearables",
+   "link": "https://economictimes.indiatimes.com/tech/tech-and-gadgets/2026-tech-wrapped-iphone-duo-ai-agents-and-the-rise-of-screenless-wearables/videoshow/137104428.cms",
+   "source": "Economic Times Tech",
+   "ts": "2026-12-28T09:13:00+00:00",
+   "age_h": 78.5,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.322,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-28T04:34:56+00:00",
+   "age_h": 83.1,
+   "cats": [
+    "models"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "leading AI lab"
+   ]
+  },
+  {
+   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "source": "CNBC Technology",
+   "ts": "2026-12-28T03:51:54+00:00",
+   "age_h": 83.8,
+   "cats": [
+    "other"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": []
+  },
+  {
+   "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+   "link": "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
+   "source": "Economic Times Tech",
+   "ts": "2026-12-28T02:14:40+00:00",
+   "age_h": 85.4,
+   "cats": [
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    }
+   ],
+   "groups": [
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 0,
+   "level": "Low",
+   "why": [
+    "listed company named"
+   ]
+  }
+ ],
+ "top": [
+  {
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-31T08:51:31+00:00",
+   "age_h": 6.8,
+   "cats": [
+    "cyber",
+    "models"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    },
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "mega",
+    "software",
+    "security"
+   ],
+   "risk": 0.0,
+   "n": 4,
+   "impact": 56,
+   "level": "High",
+   "why": [
+    "security incident",
+    "listed company named",
+    "4 outlets"
+   ]
+  },
+  {
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC Technology",
+   "ts": "2026-12-30T13:33:31+00:00",
+   "age_h": 26.1,
+   "cats": [
+    "chips",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "AVGO",
+     "tv": "NASDAQ:AVGO"
+    },
+    {
+     "t": "ORCL",
+     "tv": "NYSE:ORCL"
+    }
+   ],
+   "groups": [
+    "chips",
+    "mega"
+   ],
+   "risk": 0.0,
+   "n": 2,
+   "impact": 37,
+   "level": "Medium",
+   "why": [
+    "deal or spending of $10B+",
+    "listed company named",
+    "2 outlets"
+   ]
+  },
+  {
+   "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
+   "source": "Economic Times Tech",
+   "ts": "2026-12-31T02:09:00+00:00",
+   "age_h": 13.5,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    },
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "mega",
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 32,
+   "level": "Medium",
+   "why": [
+    "security incident",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "Cyber stocks are up on Alphabet's AI breach \u2014 plus, our next moves on Anthropic, SpaceX",
+   "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "source": "CNBC Technology",
+   "ts": "2026-12-29T16:16:00+00:00",
+   "age_h": 47.4,
+   "cats": [
+    "cyber",
+    "money"
+   ],
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "tv": "NASDAQ:GOOGL"
+    },
+    {
+     "t": "ANT",
+     "tv": "NASDAQ:ANT"
+    }
+   ],
+   "groups": [
+    "mega",
+    "software"
+   ],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 24,
+   "level": "Medium",
+   "why": [
+    "security incident",
+    "listed company named"
+   ]
+  },
+  {
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "source": "The Hacker News",
+   "ts": "2026-12-31T01:14:13+00:00",
+   "age_h": 14.4,
+   "cats": [
+    "cyber"
+   ],
+   "tickers": [],
+   "groups": [],
+   "risk": 0.0,
+   "n": 1,
+   "impact": 20,
+   "level": "Medium",
+   "why": [
+    "security incident"
+   ]
+  }
+ ],
+ "headlines": 43,
+ "stories": 36,
+ "feeds": 17,
+ "feeds_ok": 8,
+ "cat_names": {
+  "cyber": "AI + cybersecurity",
+  "models": "New models and products",
+  "chips": "Chips, data centres, power",
+  "money": "Deals, earnings, spending",
+  "policy": "Rules and courts",
+  "work": "Jobs and IT services"
+ },
+ "group_names": {
+  "chips": "Chip stocks",
+  "mega": "Big tech / cloud",
+  "security": "Cybersecurity stocks",
+  "power": "Power and data centres",
+  "software": "Software stocks",
+  "in_it": "Indian IT"
+ }
+}

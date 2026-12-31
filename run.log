@@ -1,0 +1,60 @@
+PROBLEM: News feed CoinDesk: HTTP 429 (rate limit)
+PROBLEM: News feed Google News: copper: HTTP 503
+PROBLEM: News feed Google News: Fed: HTTP 503
+PROBLEM: News feed Google News: Brent: HTTP 503
+PROBLEM: News feed Google News: aluminium: HTTP 503
+PROBLEM: News feed Google News: gold: HTTP 503
+PROBLEM: News feed Google News: silver: HTTP 503
+PROBLEM: News feed Google News: steel: HTTP 503
+PROBLEM: News feed Google News: Wall Street: HTTP 503
+PROBLEM: News feed Google News: India markets: HTTP 503
+PROBLEM: News feed Google News: AI cybersecurity: HTTP 503
+PROBLEM: News feed Google News: AI cyberattack: HTTP 503
+PROBLEM: News feed Google News: AI: HTTP 503
+PROBLEM: News feed Google News: AI labs: HTTP 503
+PROBLEM: News feed Google News: AI data centres: HTTP 503
+PROBLEM: News feed Google News: AI stocks: HTTP 503
+PROBLEM: News feed Google News: AI rules: HTTP 503
+PROBLEM: News feed Google News: AI chips: HTTP 503
+PROBLEM: News feed Google News: AI India: HTTP 503
+PROBLEM: Yahoo: no 1d candles for 6 of 50 symbols (CC-USD, VVV-USD, PUMP-USD, RAIN-USD, MORPHO-USD, ASTER-USD)
+PROBLEM: Yahoo: no 1h candles for 6 of 50 symbols (CC-USD, VVV-USD, PUMP-USD, RAIN-USD, MORPHO-USD, ASTER-USD)
+## Hourly job
+
+Started 2026-12-31T15:38:58+00:00, finished 2026-12-31T15:40:30+00:00
+
+- **record_crypto**: `{"open": 0, "closed_now": 0, "filled_now": 0, "logged_now": 7, "at": "2026-12-31T15:40:30+00:00"}`
+- **record_commod**: `{"open": 0, "closed_now": 0, "filled_now": 0, "logged_now": 3, "at": "2026-12-31T15:40:30+00:00"}`
+- **my_trades**: `{"open": 0, "closed_now": 0}`
+- **counts**: `{"quotes": 25, "news": 152, "ai_news": 36, "coins": 43, "ideas_crypto": {"swing": 3, "positional": 5}, "ideas_commod": {"swing": 1, "positional": 2}}`
+
+### Problems
+- News feed CoinDesk: HTTP 429 (rate limit)
+- News feed Google News: copper: HTTP 503
+- News feed Google News: Fed: HTTP 503
+- News feed Google News: Brent: HTTP 503
+- News feed Google News: aluminium: HTTP 503
+- News feed Google News: gold: HTTP 503
+- News feed Google News: silver: HTTP 503
+- News feed Google News: steel: HTTP 503
+- News feed Google News: Wall Street: HTTP 503
+- News feed Google News: India markets: HTTP 503
+- News feed Google News: AI cybersecurity: HTTP 503
+- News feed Google News: AI cyberattack: HTTP 503
+- News feed Google News: AI: HTTP 503
+- News feed Google News: AI labs: HTTP 503
+- News feed Google News: AI data centres: HTTP 503
+- News feed Google News: AI stocks: HTTP 503
+- News feed Google News: AI rules: HTTP 503
+- News feed Google News: AI chips: HTTP 503
+- News feed Google News: AI India: HTTP 503
+- Yahoo: no 1d candles for 6 of 50 symbols (CC-USD, VVV-USD, PUMP-USD, RAIN-USD, MORPHO-USD, ASTER-USD)
+- Yahoo: no 1h candles for 6 of 50 symbols (CC-USD, VVV-USD, PUMP-USD, RAIN-USD, MORPHO-USD, ASTER-USD)
+## US equity scan
+
+Started 2026-12-31T15:40:30+00:00, finished 2026-12-31T15:40:44+00:00
+
+- **record_us**: `{"open": 0, "closed_now": 0, "filled_now": 0, "logged_now": 5, "at": "2026-12-31T15:40:44+00:00"}`
+- **counts**: `{"universe": 503, "scanned": 497, "ideas": {"trend": 22}}`
+
+No problems.

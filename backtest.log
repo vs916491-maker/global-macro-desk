@@ -1,0 +1,118 @@
+stocks 499 from 2017-01-03 to 2026-12-30
+
+## LIVE RULES Top 5
+   all {'n': 1617, 'win%': 44.0, 'avg%': 6.85, 'median%': -2.24, 'avgR': 0.31, 'PF': 2.29, 'days': 109, 'avg_win': 27.6, 'avg_loss': -9.5, 'best': 966, 'vs_spy_avg%': 3.34}
+   to 2021 {'n': 704, 'win%': 46.2, 'avg%': 5.32, 'median%': -1.27, 'avgR': 0.24, 'PF': 2.12, 'days': 118, 'avg_win': 21.8, 'avg_loss': -8.8, 'best': 136, 'vs_spy_avg%': 0.93}
+   2022 on {'n': 913, 'win%': 42.4, 'avg%': 8.03, 'median%': -3.48, 'avgR': 0.37, 'PF': 2.39, 'days': 103, 'avg_win': 32.5, 'avg_loss': -10.0, 'best': 966, 'vs_spy_avg%': 5.19}
+   5 slots {'CAGR%': 13.4, 'maxDD%': -35.3, 'sharpe': 0.63, 'to21': {'CAGR%': 11.4, 'maxDD%': -31.6, 'sharpe': 0.58}, 'from22': {'CAGR%': 15.1, 'maxDD%': -35.3, 'sharpe': 0.67}, 'filled%': 98}
+   10 slots {'CAGR%': 19.1, 'maxDD%': -27.3, 'sharpe': 0.89, 'to21': {'CAGR%': 21.5, 'maxDD%': -23.8, 'sharpe': 1.03}, 'from22': {'CAGR%': 17.3, 'maxDD%': -27.3, 'sharpe': 0.8}, 'filled%': 97}
+basket of all open Top 5 trades {'CAGR%': 18.5, 'maxDD%': -24.7, 'sharpe': 0.95} {'CAGR%': 20.7, 'maxDD%': -24.7, 'sharpe': 1.04} {'CAGR%': 16.7, 'maxDD%': -21.5, 'sharpe': 0.88} open 54
+basket by year {2018: -3.3, 2019: 23.5, 2020: 44.9, 2021: 22.0, 2022: -13.1, 2023: 15.6, 2024: 37.6, 2025: 19.4, 2026: 30.3}
+SPY by year {2018: -10.1, 2019: 28.8, 2020: 16.2, 2021: 27.0, 2022: -19.5, 2023: 24.3, 2024: 23.3, 2025: 16.4, 2026: 7.0}
+first stop distance % {'count': 1617.0, 'mean': 18.0, 'std': 6.7, 'min': 5.9, '25%': 13.2, '50%': 16.5, '75%': 21.3, 'max': 67.4}
+worst            date   sym        net
+15   2018-01-31   KDP -82.987573
+1268 2025-02-18  SMCI -40.401636
+1029 2023-09-14  CVNA -37.505404
+349  2019-12-04   GEN -34.451965
+1264 2025-02-07  RDDT -32.096110
+68   2018-04-25   GEN -30.199999
+
+## TOP5 only when SPY > 200-day
+   all {'n': 1369, 'win%': 43.8, 'avg%': 7.51, 'median%': -2.25, 'avgR': 0.36, 'PF': 2.42, 'days': 111, 'avg_win': 29.3, 'avg_loss': -9.4, 'best': 966, 'vs_spy_avg%': 4.14}
+   to 2021 {'n': 653, 'win%': 45.6, 'avg%': 4.77, 'median%': -1.43, 'avgR': 0.24, 'PF': 1.99, 'days': 117, 'avg_win': 21.0, 'avg_loss': -8.8, 'best': 136, 'vs_spy_avg%': 0.9}
+   2022 on {'n': 716, 'win%': 42.0, 'avg%': 10.0, 'median%': -3.26, 'avgR': 0.47, 'PF': 2.74, 'days': 105, 'avg_win': 37.5, 'avg_loss': -9.9, 'best': 966, 'vs_spy_avg%': 7.09}
+   5 slots {'CAGR%': 22.5, 'maxDD%': -24.6, 'sharpe': 0.95, 'to21': {'CAGR%': 13.0, 'maxDD%': -22.1, 'sharpe': 0.65}, 'from22': {'CAGR%': 30.6, 'maxDD%': -24.6, 'sharpe': 1.17}, 'filled%': 90}
+   10 slots {'CAGR%': 21.2, 'maxDD%': -23.1, 'sharpe': 1.02, 'to21': {'CAGR%': 13.6, 'maxDD%': -20.7, 'sharpe': 0.74}, 'from22': {'CAGR%': 27.6, 'maxDD%': -23.1, 'sharpe': 1.22}, 'filled%': 89}
+
+## Momentum only (top 5)
+   all {'n': 1380, 'win%': 42.1, 'avg%': 6.41, 'median%': -3.42, 'avgR': 0.3, 'PF': 2.15, 'days': 106, 'avg_win': 28.4, 'avg_loss': -9.6, 'best': 926, 'vs_spy_avg%': 3.12}
+   to 2021 {'n': 617, 'win%': 43.9, 'avg%': 4.35, 'median%': -2.35, 'avgR': 0.2, 'PF': 1.86, 'days': 112, 'avg_win': 21.5, 'avg_loss': -9.1, 'best': 142, 'vs_spy_avg%': 0.24}
+   2022 on {'n': 763, 'win%': 40.6, 'avg%': 8.07, 'median%': -4.23, 'avgR': 0.39, 'PF': 2.36, 'days': 100, 'avg_win': 34.4, 'avg_loss': -10.0, 'best': 926, 'vs_spy_avg%': 5.45}
+   5 slots {'CAGR%': 19.8, 'maxDD%': -38.6, 'sharpe': 0.77, 'to21': {'CAGR%': 17.9, 'maxDD%': -31.0, 'sharpe': 0.8}, 'from22': {'CAGR%': 21.3, 'maxDD%': -38.6, 'sharpe': 0.76}, 'filled%': 98}
+   10 slots {'CAGR%': 18.3, 'maxDD%': -27.0, 'sharpe': 0.84, 'to21': {'CAGR%': 15.2, 'maxDD%': -21.1, 'sharpe': 0.81}, 'from22': {'CAGR%': 20.8, 'maxDD%': -27.0, 'sharpe': 0.87}, 'filled%': 97}
+
+## Early trend only (top 5)
+   all {'n': 1809, 'win%': 43.0, 'avg%': 4.39, 'median%': -2.09, 'avgR': 0.22, 'PF': 1.89, 'days': 109, 'avg_win': 21.7, 'avg_loss': -8.7, 'best': 829, 'vs_spy_avg%': 1.3}
+   to 2021 {'n': 702, 'win%': 47.4, 'avg%': 5.76, 'median%': -0.8, 'avgR': 0.28, 'PF': 2.4, 'days': 122, 'avg_win': 20.8, 'avg_loss': -7.8, 'best': 164, 'vs_spy_avg%': 0.88}
+   2022 on {'n': 1107, 'win%': 40.1, 'avg%': 3.52, 'median%': -3.28, 'avgR': 0.17, 'PF': 1.64, 'days': 101, 'avg_win': 22.4, 'avg_loss': -9.1, 'best': 829, 'vs_spy_avg%': 1.57}
+   5 slots {'CAGR%': 2.8, 'maxDD%': -37.1, 'sharpe': 0.25, 'to21': {'CAGR%': 8.9, 'maxDD%': -16.3, 'sharpe': 0.63}, 'from22': {'CAGR%': -1.8, 'maxDD%': -36.0, 'sharpe': 0.0}, 'filled%': 94}
+   10 slots {'CAGR%': 11.4, 'maxDD%': -34.0, 'sharpe': 0.77, 'to21': {'CAGR%': 14.0, 'maxDD%': -13.0, 'sharpe': 1.02}, 'from22': {'CAGR%': 9.4, 'maxDD%': -29.8, 'sharpe': 0.62}, 'filled%': 93}
+
+## All signals
+   all {'n': 4660, 'win%': 41.5, 'avg%': 3.89, 'median%': -2.84, 'avgR': 0.2, 'PF': 1.78, 'days': 108, 'avg_win': 21.4, 'avg_loss': -8.5, 'best': 829, 'vs_spy_avg%': 1.04}
+   to 2021 {'n': 1982, 'win%': 44.9, 'avg%': 4.17, 'median%': -1.71, 'avgR': 0.2, 'PF': 1.96, 'days': 116, 'avg_win': 19.0, 'avg_loss': -7.9, 'best': 164, 'vs_spy_avg%': 0.38}
+   2022 on {'n': 2678, 'win%': 39.1, 'avg%': 3.69, 'median%': -3.64, 'avgR': 0.19, 'PF': 1.68, 'days': 102, 'avg_win': 23.4, 'avg_loss': -8.9, 'best': 829, 'vs_spy_avg%': 1.52}
+   5 slots {'CAGR%': 5.8, 'maxDD%': -48.0, 'sharpe': 0.37, 'to21': {'CAGR%': 21.9, 'maxDD%': -36.4, 'sharpe': 1.01}, 'from22': {'CAGR%': -5.6, 'maxDD%': -48.0, 'sharpe': -0.19}, 'filled%': 98}
+   10 slots {'CAGR%': 13.2, 'maxDD%': -24.8, 'sharpe': 0.78, 'to21': {'CAGR%': 24.2, 'maxDD%': -23.8, 'sharpe': 1.29}, 'from22': {'CAGR%': 5.2, 'maxDD%': -24.8, 'sharpe': 0.37}, 'filled%': 97}
+
+## TOP5 score >= 70
+   all {'n': 1611, 'win%': 43.9, 'avg%': 6.84, 'median%': -2.34, 'avgR': 0.31, 'PF': 2.28, 'days': 109, 'avg_win': 27.7, 'avg_loss': -9.5, 'best': 966, 'vs_spy_avg%': 3.36}
+   to 2021 {'n': 699, 'win%': 45.8, 'avg%': 5.28, 'median%': -1.35, 'avgR': 0.24, 'PF': 2.11, 'days': 118, 'avg_win': 22.0, 'avg_loss': -8.8, 'best': 136, 'vs_spy_avg%': 0.97}
+   2022 on {'n': 912, 'win%': 42.4, 'avg%': 8.03, 'median%': -3.48, 'avgR': 0.37, 'PF': 2.39, 'days': 103, 'avg_win': 32.5, 'avg_loss': -10.0, 'best': 966, 'vs_spy_avg%': 5.2}
+   5 slots {'CAGR%': 14.6, 'maxDD%': -31.6, 'sharpe': 0.66, 'to21': {'CAGR%': 11.4, 'maxDD%': -31.6, 'sharpe': 0.58}, 'from22': {'CAGR%': 17.1, 'maxDD%': -28.7, 'sharpe': 0.72}, 'filled%': 98}
+   10 slots {'CAGR%': 20.6, 'maxDD%': -32.5, 'sharpe': 0.93, 'to21': {'CAGR%': 21.5, 'maxDD%': -23.8, 'sharpe': 1.03}, 'from22': {'CAGR%': 19.8, 'maxDD%': -32.5, 'sharpe': 0.86}, 'filled%': 97}
+
+## RANDOM stocks, same exits #1
+   all {'n': 6118, 'win%': 42.3, 'avg%': 3.17, 'median%': -2.56, 'avgR': 0.15, 'PF': 1.62, 'days': 107, 'avg_win': 19.5, 'avg_loss': -8.8, 'best': 554, 'vs_spy_avg%': 0.05}
+   to 2021 {'n': 2617, 'win%': 45.8, 'avg%': 4.55, 'median%': -1.43, 'avgR': 0.19, 'PF': 2.04, 'days': 115, 'avg_win': 19.5, 'avg_loss': -8.0, 'best': 270, 'vs_spy_avg%': 0.52}
+   2022 on {'n': 3501, 'win%': 39.6, 'avg%': 2.14, 'median%': -3.28, 'avgR': 0.11, 'PF': 1.38, 'days': 101, 'avg_win': 19.6, 'avg_loss': -9.3, 'best': 554, 'vs_spy_avg%': -0.29}
+   5 slots {'CAGR%': 5.5, 'maxDD%': -41.3, 'sharpe': 0.36, 'to21': {'CAGR%': 15.2, 'maxDD%': -41.3, 'sharpe': 0.73}, 'from22': {'CAGR%': -1.7, 'maxDD%': -30.6, 'sharpe': 0.02}, 'filled%': 99}
+   10 slots {'CAGR%': 7.1, 'maxDD%': -34.8, 'sharpe': 0.44, 'to21': {'CAGR%': 15.9, 'maxDD%': -34.8, 'sharpe': 0.79}, 'from22': {'CAGR%': 0.5, 'maxDD%': -22.1, 'sharpe': 0.12}, 'filled%': 99}
+
+## RANDOM stocks, same exits #2
+   all {'n': 6083, 'win%': 43.9, 'avg%': 4.34, 'median%': -2.12, 'avgR': 0.2, 'PF': 1.91, 'days': 108, 'avg_win': 20.8, 'avg_loss': -8.6, 'best': 1044, 'vs_spy_avg%': 1.25}
+   to 2021 {'n': 2613, 'win%': 47.1, 'avg%': 5.05, 'median%': -0.92, 'avgR': 0.23, 'PF': 2.19, 'days': 116, 'avg_win': 19.7, 'avg_loss': -8.0, 'best': 260, 'vs_spy_avg%': 1.31}
+   2022 on {'n': 3470, 'win%': 41.5, 'avg%': 3.81, 'median%': -2.83, 'avgR': 0.18, 'PF': 1.73, 'days': 102, 'avg_win': 21.8, 'avg_loss': -8.9, 'best': 1044, 'vs_spy_avg%': 1.21}
+   5 slots {'CAGR%': 14.6, 'maxDD%': -35.6, 'sharpe': 0.71, 'to21': {'CAGR%': 19.7, 'maxDD%': -35.6, 'sharpe': 0.88}, 'from22': {'CAGR%': 10.7, 'maxDD%': -34.7, 'sharpe': 0.56}, 'filled%': 99}
+   10 slots {'CAGR%': 14.8, 'maxDD%': -39.1, 'sharpe': 0.79, 'to21': {'CAGR%': 16.9, 'maxDD%': -39.1, 'sharpe': 0.83}, 'from22': {'CAGR%': 13.2, 'maxDD%': -20.8, 'sharpe': 0.75}, 'filled%': 99}/home/runner/work/global-macro-desk/global-macro-desk/tests/us_top5_backtest.py:315: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+  base.drop(columns=["i", "j"]).round(3).to_csv("out/top5_trades.csv", index=False)
+
+
+## RANDOM stocks, same exits #3
+   all {'n': 6094, 'win%': 43.5, 'avg%': 3.91, 'median%': -2.19, 'avgR': 0.2, 'PF': 1.79, 'days': 109, 'avg_win': 20.4, 'avg_loss': -8.7, 'best': 914, 'vs_spy_avg%': 0.76}
+   to 2021 {'n': 2610, 'win%': 48.1, 'avg%': 5.12, 'median%': -0.55, 'avgR': 0.23, 'PF': 2.22, 'days': 118, 'avg_win': 19.4, 'avg_loss': -8.1, 'best': 246, 'vs_spy_avg%': 1.13}
+   2022 on {'n': 3484, 'win%': 40.0, 'avg%': 3.0, 'median%': -3.51, 'avgR': 0.17, 'PF': 1.55, 'days': 102, 'avg_win': 21.2, 'avg_loss': -9.2, 'best': 914, 'vs_spy_avg%': 0.48}
+   5 slots {'CAGR%': 8.0, 'maxDD%': -41.5, 'sharpe': 0.45, 'to21': {'CAGR%': 25.0, 'maxDD%': -29.2, 'sharpe': 1.01}, 'from22': {'CAGR%': -3.9, 'maxDD%': -39.0, 'sharpe': -0.09}, 'filled%': 99}
+   10 slots {'CAGR%': 9.1, 'maxDD%': -33.7, 'sharpe': 0.51, 'to21': {'CAGR%': 21.3, 'maxDD%': -33.7, 'sharpe': 0.91}, 'from22': {'CAGR%': 0.3, 'maxDD%': -30.0, 'sharpe': 0.11}, 'filled%': 99}
+
+## by kind and score, base
+       count  mean    std    min   25%   50%    75%     max
+kind                                                       
+ET     480.0  9.96  61.63 -40.40 -9.02 -0.90  12.59  965.73
+MO    1137.0  5.53  35.26 -82.99 -9.90 -3.23   8.49  480.95
+           count   mean  median
+score                          
+(0, 55]        1  -0.58   -0.58
+(55, 60]       1   3.94    3.94
+(60, 65]       4  27.33   16.25
+(70, 75]       4   2.08   -3.51
+(75, 80]       8   8.65    4.99
+(80, 100]   1599   6.80   -2.34
+      count   mean
+rank              
+0       155  12.43
+1       231   7.48
+2       291   5.94
+3       415   6.77
+4       525   5.49
+by year
+      count   mean  <lambda_0>
+date                          
+2018    179   0.81          37
+2019    179   2.95          50
+2020    174  17.33          63
+2021    172   0.32          34
+2022    183  -2.78          33
+2023    203  10.74          46
+2024    160   5.69          46
+2025    188  23.29          43
+2026    179   2.05          45
+market up/down at entry
+       count  mean  median
+False    348  4.60   -0.99
+True    1269  7.46   -2.62
+SPY {'CAGR%': 11.4, 'maxDD%': -34.1, 'sharpe': 0.66, 'to21': {'CAGR%': 14.5, 'maxDD%': -34.1, 'sharpe': 0.75}, 'from22': {'CAGR%': 9.0, 'maxDD%': -25.4, 'sharpe': 0.58}}
+RSP equal weight {'CAGR%': 8.4, 'maxDD%': -39.6, 'sharpe': 0.51, 'to21': {'CAGR%': 11.7, 'maxDD%': -39.6, 'sharpe': 0.6}, 'from22': {'CAGR%': 5.8, 'maxDD%': -22.5, 'sharpe': 0.43}}
+Same stock list, all held equally {'CAGR%': 13.6, 'maxDD%': -38.5, 'sharpe': 0.75, 'to21': {'CAGR%': 17.1, 'maxDD%': -38.5, 'sharpe': 0.81}, 'from22': {'CAGR%': 10.9, 'maxDD%': -21.6, 'sharpe': 0.7}}
+signals {'days': 2252, 'median ideas a day': 29.0, 'days with 5+': 92, 'days with 0': 2}

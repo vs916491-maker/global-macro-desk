@@ -1,0 +1,3655 @@
+{
+ "updated": "2026-12-31T15:40:44+00:00",
+ "asof": "2026-12-30",
+ "trend": {
+  "spx": {
+   "score": 35,
+   "state": "sideways",
+   "m3": -4.33,
+   "from_high": -6.65,
+   "rsi": 50.8,
+   "adx": 20.6
+  },
+  "ndx": {
+   "score": 18,
+   "state": "sideways",
+   "m3": -9.48,
+   "from_high": -12.22,
+   "rsi": 51.9,
+   "adx": 16.8
+  },
+  "rut": {
+   "score": 3,
+   "state": "down",
+   "m3": -5.56,
+   "from_high": -14.0,
+   "rsi": 41.7,
+   "adx": 22.2
+  }
+ },
+ "sentiment": {
+  "score": 51,
+  "label": "Neutral",
+  "parts": [
+   {
+    "key": "spx",
+    "label": "S&P 500 trend",
+    "value": "35/100 (sideways)",
+    "score": 35,
+    "weight": 20
+   },
+   {
+    "key": "ndx",
+    "label": "Nasdaq 100 trend",
+    "value": "18/100",
+    "score": 18,
+    "weight": 10
+   },
+   {
+    "key": "b50",
+    "label": "Stocks above 50-day avg",
+    "value": "42.2%",
+    "score": 42,
+    "weight": 15
+   },
+   {
+    "key": "b200",
+    "label": "Stocks above 200-day avg",
+    "value": "53.8%",
+    "score": 54,
+    "weight": 10
+   },
+   {
+    "key": "nhnl",
+    "label": "New highs vs new lows",
+    "value": "13 highs / 3 lows",
+    "score": 74,
+    "weight": 10
+   },
+   {
+    "key": "vix",
+    "label": "US VIX",
+    "value": "17.9",
+    "score": 75,
+    "weight": 15
+   },
+   {
+    "key": "credit",
+    "label": "Credit spreads",
+    "value": "from the Macro tab",
+    "score": 62,
+    "weight": 10
+   },
+   {
+    "key": "news",
+    "label": "US equity news tone",
+    "value": "3.9",
+    "score": 53,
+    "weight": 10
+   }
+  ]
+ },
+ "breadth": {
+  "n": 500,
+  "above50": 42.2,
+  "above200": 53.8,
+  "new_highs": 13,
+  "new_lows": 3,
+  "adv": 68,
+  "dec": 432,
+  "sectors": {
+   "Industrials": 54,
+   "Health Care": 53,
+   "Technology": 45,
+   "Financials": 25,
+   "Materials": 17,
+   "Consumer Discretionary": 40,
+   "Utilities": 27,
+   "Communication Services": 77,
+   "Consumer Staples": 25,
+   "Real Estate": 62,
+   "Energy": 36
+  }
+ },
+ "v": 3,
+ "sectors": [
+  {
+   "etf": "XLC",
+   "name": "Communication Services",
+   "w1": -1.82,
+   "m1": 4.8,
+   "m3": 3.18,
+   "rs1m": 5.25,
+   "rs3m": 7.51,
+   "cmf": -0.016,
+   "obv": 0.13,
+   "rrg": {
+    "ratio": 106.8,
+    "mom": 98.18,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 64,
+   "flow": "Price only",
+   "chg5": -33,
+   "style": false,
+   "breadth50": 77
+  },
+  {
+   "etf": "XLE",
+   "name": "Energy",
+   "w1": 1.84,
+   "m1": 0.72,
+   "m3": 1.9,
+   "rs1m": 1.17,
+   "rs3m": 6.23,
+   "cmf": -0.07,
+   "obv": 0.17,
+   "rrg": {
+    "ratio": 100.28,
+    "mom": 104.26,
+    "quadrant": "Leading"
+   },
+   "flow_score": 61,
+   "flow": "Price only",
+   "chg5": 50,
+   "style": false,
+   "breadth50": 36
+  },
+  {
+   "etf": "XLRE",
+   "name": "Real Estate",
+   "w1": -0.78,
+   "m1": 1.37,
+   "m3": 8.26,
+   "rs1m": 1.82,
+   "rs3m": 12.59,
+   "cmf": -0.08,
+   "obv": 0.18,
+   "rrg": {
+    "ratio": 102.1,
+    "mom": 93.68,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 55,
+   "flow": "Price only",
+   "chg5": -1,
+   "style": false,
+   "breadth50": 62
+  },
+  {
+   "etf": "XLU",
+   "name": "Utilities",
+   "w1": -0.81,
+   "m1": -1.29,
+   "m3": 9.03,
+   "rs1m": -0.83,
+   "rs3m": 13.36,
+   "cmf": -0.074,
+   "obv": -0.02,
+   "rrg": {
+    "ratio": 100.27,
+    "mom": 95.07,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 52,
+   "flow": "Neutral",
+   "chg5": 1,
+   "style": false,
+   "breadth50": 27
+  },
+  {
+   "etf": "XLK",
+   "name": "Technology",
+   "w1": -0.94,
+   "m1": 2.1,
+   "m3": -15.58,
+   "rs1m": 2.55,
+   "rs3m": -11.25,
+   "cmf": 0.145,
+   "obv": -0.01,
+   "rrg": {
+    "ratio": 99.48,
+    "mom": 104.71,
+    "quadrant": "Improving"
+   },
+   "flow_score": 51,
+   "flow": "Early buying",
+   "chg5": -17,
+   "style": false,
+   "breadth50": 45
+  },
+  {
+   "etf": "XLY",
+   "name": "Consumer Discretionary",
+   "w1": -0.6,
+   "m1": -2.17,
+   "m3": 8.12,
+   "rs1m": -1.72,
+   "rs3m": 12.45,
+   "cmf": -0.043,
+   "obv": -0.3,
+   "rrg": {
+    "ratio": 101.05,
+    "mom": 95.77,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 47,
+   "flow": "Neutral",
+   "chg5": -26,
+   "style": false,
+   "breadth50": 40
+  },
+  {
+   "etf": "XLV",
+   "name": "Health Care",
+   "w1": 0.52,
+   "m1": -1.42,
+   "m3": 7.29,
+   "rs1m": -0.97,
+   "rs3m": 11.62,
+   "cmf": -0.096,
+   "obv": -0.03,
+   "rrg": {
+    "ratio": 100.01,
+    "mom": 95.08,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 46,
+   "flow": "Neutral",
+   "chg5": 17,
+   "style": false,
+   "breadth50": 53
+  },
+  {
+   "etf": "XLI",
+   "name": "Industrials",
+   "w1": -0.4,
+   "m1": 0.56,
+   "m3": 0.54,
+   "rs1m": 1.01,
+   "rs3m": 4.87,
+   "cmf": 0.028,
+   "obv": 0.06,
+   "rrg": {
+    "ratio": 101.78,
+    "mom": 98.54,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 43,
+   "flow": "Neutral",
+   "chg5": -27,
+   "style": false,
+   "breadth50": 54
+  },
+  {
+   "etf": "XLP",
+   "name": "Consumer Staples",
+   "w1": -0.31,
+   "m1": -3.41,
+   "m3": 9.31,
+   "rs1m": -2.96,
+   "rs3m": 13.63,
+   "cmf": -0.142,
+   "obv": -0.14,
+   "rrg": {
+    "ratio": 98.76,
+    "mom": 92.73,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 20,
+   "flow": "Money out",
+   "chg5": 10,
+   "style": false,
+   "breadth50": 25
+  },
+  {
+   "etf": "XLF",
+   "name": "Financials",
+   "w1": -0.16,
+   "m1": -2.53,
+   "m3": 3.8,
+   "rs1m": -2.08,
+   "rs3m": 8.13,
+   "cmf": -0.097,
+   "obv": -0.15,
+   "rrg": {
+    "ratio": 99.43,
+    "mom": 97.75,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 17,
+   "flow": "Money out",
+   "chg5": -4,
+   "style": false,
+   "breadth50": 25
+  },
+  {
+   "etf": "XLB",
+   "name": "Materials",
+   "w1": -0.37,
+   "m1": -5.23,
+   "m3": 0.88,
+   "rs1m": -4.78,
+   "rs3m": 5.21,
+   "cmf": -0.141,
+   "obv": -0.02,
+   "rrg": {
+    "ratio": 97.24,
+    "mom": 95.76,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 10,
+   "flow": "Money out",
+   "chg5": -2,
+   "style": false,
+   "breadth50": 17
+  },
+  {
+   "etf": "QQQ",
+   "name": "Nasdaq 100 (growth)",
+   "w1": -1.13,
+   "m1": 1.74,
+   "m3": -9.48,
+   "rs1m": 2.2,
+   "rs3m": -5.15,
+   "cmf": 0.145,
+   "obv": 0.06,
+   "rrg": {
+    "ratio": 100.91,
+    "mom": 101.61,
+    "quadrant": "Leading"
+   },
+   "flow_score": 78,
+   "flow": "Money in",
+   "chg5": -22,
+   "style": true
+  },
+  {
+   "etf": "RSP",
+   "name": "Equal-weight S&P",
+   "w1": -0.31,
+   "m1": -1.07,
+   "m3": 3.54,
+   "rs1m": -0.61,
+   "rs3m": 7.87,
+   "cmf": -0.034,
+   "obv": -0.21,
+   "rrg": {
+    "ratio": 100.34,
+    "mom": 96.65,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 62,
+   "flow": "Price only",
+   "chg5": 4,
+   "style": true
+  },
+  {
+   "etf": "DIA",
+   "name": "Dow 30",
+   "w1": -0.27,
+   "m1": -1.7,
+   "m3": -1.92,
+   "rs1m": -1.25,
+   "rs3m": 2.41,
+   "cmf": -0.067,
+   "obv": -0.11,
+   "rrg": {
+    "ratio": 99.1,
+    "mom": 98.14,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 39,
+   "flow": "Money out",
+   "chg5": -1,
+   "style": true
+  },
+  {
+   "etf": "IWM",
+   "name": "Small caps",
+   "w1": -1.62,
+   "m1": -4.08,
+   "m3": -5.56,
+   "rs1m": -3.62,
+   "rs3m": -1.23,
+   "cmf": -0.06,
+   "obv": -0.16,
+   "rrg": {
+    "ratio": 97.42,
+    "mom": 96.12,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 20,
+   "flow": "Money out",
+   "chg5": -12,
+   "style": true
+  }
+ ],
+ "themes": [
+  {
+   "etf": "CIBR",
+   "name": "Cybersecurity",
+   "w1": 5.15,
+   "m1": 22.83,
+   "m3": 20.57,
+   "rs1m": 23.28,
+   "rs3m": 24.9,
+   "cmf": 0.185,
+   "obv": 0.44,
+   "rrg": {
+    "ratio": 120.57,
+    "mom": 105.98,
+    "quadrant": "Leading"
+   },
+   "flow_score": 100,
+   "flow": "Money in",
+   "chg5": 0,
+   "family": "Technology",
+   "stocks": [
+    {
+     "s": "FTNT",
+     "m1": 48.7
+    },
+    {
+     "s": "PANW",
+     "m1": 29.4
+    },
+    {
+     "s": "OKTA",
+     "m1": 17.5
+    }
+   ],
+   "weak": [
+    {
+     "s": "CRWD",
+     "m1": 15.7
+    },
+    {
+     "s": "GEN",
+     "m1": 16.2
+    },
+    {
+     "s": "OKTA",
+     "m1": 17.5
+    }
+   ],
+   "up": 5,
+   "n": 5
+  },
+  {
+   "etf": "SKYY",
+   "name": "Cloud computing",
+   "w1": 1.67,
+   "m1": 10.84,
+   "m3": 0.1,
+   "rs1m": 11.3,
+   "rs3m": 4.43,
+   "cmf": 0.025,
+   "obv": -0.05,
+   "rrg": {
+    "ratio": 107.24,
+    "mom": 105.4,
+    "quadrant": "Leading"
+   },
+   "flow_score": 86,
+   "flow": "Price only",
+   "chg5": -1,
+   "family": "Technology",
+   "stocks": [
+    {
+     "s": "AKAM",
+     "m1": 33.2
+    },
+    {
+     "s": "ANET",
+     "m1": 28.1
+    },
+    {
+     "s": "NTAP",
+     "m1": 21.8
+    }
+   ],
+   "weak": [
+    {
+     "s": "MSFT",
+     "m1": -5.1
+    },
+    {
+     "s": "GOOGL",
+     "m1": -4.4
+    },
+    {
+     "s": "ORCL",
+     "m1": 2.7
+    }
+   ],
+   "up": 7,
+   "n": 9
+  },
+  {
+   "etf": "GRID",
+   "name": "Power grid equipment",
+   "w1": -0.55,
+   "m1": 2.07,
+   "m3": -9.89,
+   "rs1m": 2.52,
+   "rs3m": -5.56,
+   "cmf": 0.208,
+   "obv": 0.43,
+   "rrg": {
+    "ratio": 101.35,
+    "mom": 101.48,
+    "quadrant": "Leading"
+   },
+   "flow_score": 86,
+   "flow": "Money in",
+   "chg5": 3,
+   "family": "Energy and power",
+   "stocks": [
+    {
+     "s": "PWR",
+     "m1": 12.2
+    },
+    {
+     "s": "GEV",
+     "m1": 4.0
+    },
+    {
+     "s": "HUBB",
+     "m1": 0.5
+    }
+   ],
+   "weak": [
+    {
+     "s": "EMR",
+     "m1": 0.1
+    },
+    {
+     "s": "ETN",
+     "m1": 0.2
+    },
+    {
+     "s": "HUBB",
+     "m1": 0.5
+    }
+   ],
+   "up": 5,
+   "n": 5
+  },
+  {
+   "etf": "BOTZ",
+   "name": "Robotics and AI",
+   "w1": -1.37,
+   "m1": -0.99,
+   "m3": -12.32,
+   "rs1m": -0.54,
+   "rs3m": -7.99,
+   "cmf": 0.228,
+   "obv": 0.17,
+   "rrg": {
+    "ratio": 100.27,
+    "mom": 100.28,
+    "quadrant": "Leading"
+   },
+   "flow_score": 77,
+   "flow": "Early buying",
+   "chg5": -14,
+   "family": "Technology",
+   "stocks": [
+    {
+     "s": "ROK",
+     "m1": 0.6
+    },
+    {
+     "s": "ISRG",
+     "m1": 0.2
+    },
+    {
+     "s": "EMR",
+     "m1": 0.1
+    }
+   ],
+   "weak": [
+    {
+     "s": "NVDA",
+     "m1": -10.4
+    },
+    {
+     "s": "TER",
+     "m1": -8.2
+    },
+    {
+     "s": "EMR",
+     "m1": 0.1
+    }
+   ],
+   "up": 3,
+   "n": 5
+  },
+  {
+   "etf": "IGV",
+   "name": "Software",
+   "w1": 1.94,
+   "m1": 6.93,
+   "m3": -0.84,
+   "rs1m": 7.38,
+   "rs3m": 3.49,
+   "cmf": -0.05,
+   "obv": 0.11,
+   "rrg": {
+    "ratio": 104.86,
+    "mom": 103.04,
+    "quadrant": "Leading"
+   },
+   "flow_score": 75,
+   "flow": "Price only",
+   "chg5": -8,
+   "family": "Technology",
+   "stocks": [
+    {
+     "s": "PLTR",
+     "m1": 26.4
+    },
+    {
+     "s": "DDOG",
+     "m1": 18.5
+    },
+    {
+     "s": "ORCL",
+     "m1": 2.7
+    }
+   ],
+   "weak": [
+    {
+     "s": "CRM",
+     "m1": -21.0
+    },
+    {
+     "s": "CDNS",
+     "m1": -11.3
+    },
+    {
+     "s": "ADBE",
+     "m1": -10.9
+    }
+   ],
+   "up": 4,
+   "n": 12
+  },
+  {
+   "etf": "PAVE",
+   "name": "US infrastructure",
+   "w1": -1.69,
+   "m1": -0.38,
+   "m3": -0.34,
+   "rs1m": 0.07,
+   "rs3m": 3.99,
+   "cmf": 0.219,
+   "obv": 0.29,
+   "rrg": {
+    "ratio": 100.53,
+    "mom": 97.81,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 70,
+   "flow": "Money in",
+   "chg5": 2,
+   "family": "Industry",
+   "stocks": [
+    {
+     "s": "PWR",
+     "m1": 12.2
+    },
+    {
+     "s": "URI",
+     "m1": 3.7
+    },
+    {
+     "s": "MLM",
+     "m1": 2.6
+    }
+   ],
+   "weak": [
+    {
+     "s": "TT",
+     "m1": -5.6
+    },
+    {
+     "s": "DE",
+     "m1": -4.7
+    },
+    {
+     "s": "VMC",
+     "m1": -2.5
+    }
+   ],
+   "up": 5,
+   "n": 8
+  },
+  {
+   "etf": "ITA",
+   "name": "Defence and aerospace",
+   "w1": -0.64,
+   "m1": 5.11,
+   "m3": 8.36,
+   "rs1m": 5.56,
+   "rs3m": 12.68,
+   "cmf": 0.053,
+   "obv": -0.05,
+   "rrg": {
+    "ratio": 105.9,
+    "mom": 96.54,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 68,
+   "flow": "Money in",
+   "chg5": -9,
+   "family": "Industry",
+   "stocks": [
+    {
+     "s": "AXON",
+     "m1": 18.2
+    },
+    {
+     "s": "HWM",
+     "m1": 11.0
+    },
+    {
+     "s": "TDG",
+     "m1": 9.2
+    }
+   ],
+   "weak": [
+    {
+     "s": "BA",
+     "m1": -6.1
+    },
+    {
+     "s": "LHX",
+     "m1": 3.2
+    },
+    {
+     "s": "LMT",
+     "m1": 3.9
+    }
+   ],
+   "up": 9,
+   "n": 10
+  },
+  {
+   "etf": "PEJ",
+   "name": "Travel and leisure",
+   "w1": 0.36,
+   "m1": 1.17,
+   "m3": 11.42,
+   "rs1m": 1.62,
+   "rs3m": 15.75,
+   "cmf": -0.008,
+   "obv": -0.11,
+   "rrg": {
+    "ratio": 102.93,
+    "mom": 94.16,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 61,
+   "flow": "Price only",
+   "chg5": -3,
+   "family": "Consumer",
+   "stocks": [
+    {
+     "s": "CCL",
+     "m1": 5.6
+    },
+    {
+     "s": "ABNB",
+     "m1": 2.0
+    },
+    {
+     "s": "BKNG",
+     "m1": -2.1
+    }
+   ],
+   "weak": [
+    {
+     "s": "EXPE",
+     "m1": -7.5
+    },
+    {
+     "s": "RCL",
+     "m1": -4.4
+    },
+    {
+     "s": "HLT",
+     "m1": -3.1
+    }
+   ],
+   "up": 2,
+   "n": 7
+  },
+  {
+   "etf": "XLC",
+   "name": "Media and internet",
+   "w1": -1.82,
+   "m1": 4.8,
+   "m3": 3.18,
+   "rs1m": 5.25,
+   "rs3m": 7.51,
+   "cmf": -0.016,
+   "obv": 0.13,
+   "rrg": {
+    "ratio": 106.8,
+    "mom": 98.18,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 58,
+   "flow": "Price only",
+   "chg5": -37,
+   "family": "Technology",
+   "stocks": [
+    {
+     "s": "META",
+     "m1": 11.3
+    },
+    {
+     "s": "LYV",
+     "m1": 5.1
+    },
+    {
+     "s": "DIS",
+     "m1": 4.9
+    }
+   ],
+   "weak": [
+    {
+     "s": "TTWO",
+     "m1": -13.4
+    },
+    {
+     "s": "GOOGL",
+     "m1": -4.4
+    },
+    {
+     "s": "NFLX",
+     "m1": 1.1
+    }
+   ],
+   "up": 4,
+   "n": 6
+  },
+  {
+   "etf": "SMH",
+   "name": "Semiconductors",
+   "w1": -3.22,
+   "m1": -2.69,
+   "m3": -28.22,
+   "rs1m": -2.24,
+   "rs3m": -23.89,
+   "cmf": 0.169,
+   "obv": -0.12,
+   "rrg": {
+    "ratio": 93.92,
+    "mom": 105.06,
+    "quadrant": "Improving"
+   },
+   "flow_score": 56,
+   "flow": "Early buying",
+   "chg5": -8,
+   "family": "Technology",
+   "stocks": [
+    {
+     "s": "AVGO",
+     "m1": 21.4
+    },
+    {
+     "s": "AMD",
+     "m1": 10.6
+    },
+    {
+     "s": "MRVL",
+     "m1": 9.0
+    }
+   ],
+   "weak": [
+    {
+     "s": "AMAT",
+     "m1": -12.2
+    },
+    {
+     "s": "LRCX",
+     "m1": -11.2
+    },
+    {
+     "s": "NVDA",
+     "m1": -10.4
+    }
+   ],
+   "up": 7,
+   "n": 15
+  },
+  {
+   "etf": "IHI",
+   "name": "Medical devices",
+   "w1": -0.02,
+   "m1": -0.26,
+   "m3": 11.59,
+   "rs1m": 0.19,
+   "rs3m": 15.92,
+   "cmf": -0.053,
+   "obv": 0.21,
+   "rrg": {
+    "ratio": 101.87,
+    "mom": 94.85,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 53,
+   "flow": "Neutral",
+   "chg5": 7,
+   "family": "Healthcare",
+   "stocks": [
+    {
+     "s": "ABT",
+     "m1": 4.9
+    },
+    {
+     "s": "BSX",
+     "m1": 1.2
+    },
+    {
+     "s": "ISRG",
+     "m1": 0.2
+    }
+   ],
+   "weak": [
+    {
+     "s": "SYK",
+     "m1": -10.5
+    },
+    {
+     "s": "MDT",
+     "m1": -1.8
+    },
+    {
+     "s": "DXCM",
+     "m1": -0.6
+    }
+   ],
+   "up": 3,
+   "n": 7
+  },
+  {
+   "etf": "JETS",
+   "name": "Airlines",
+   "w1": -0.11,
+   "m1": -1.68,
+   "m3": -0.43,
+   "rs1m": -1.23,
+   "rs3m": 3.9,
+   "cmf": -0.035,
+   "obv": -0.01,
+   "rrg": {
+    "ratio": 100.92,
+    "mom": 93.05,
+    "quadrant": "Weakening"
+   },
+   "flow_score": 51,
+   "flow": "Neutral",
+   "chg5": 1,
+   "family": "Industry",
+   "stocks": [
+    {
+     "s": "UAL",
+     "m1": 2.9
+    },
+    {
+     "s": "DAL",
+     "m1": 0.8
+    },
+    {
+     "s": "LUV",
+     "m1": -5.9
+    }
+   ],
+   "weak": [
+    {
+     "s": "LUV",
+     "m1": -5.9
+    },
+    {
+     "s": "DAL",
+     "m1": 0.8
+    },
+    {
+     "s": "UAL",
+     "m1": 2.9
+    }
+   ],
+   "up": 2,
+   "n": 3
+  },
+  {
+   "etf": "REMX",
+   "name": "Rare earths and lithium",
+   "w1": -0.67,
+   "m1": 2.9,
+   "m3": -26.49,
+   "rs1m": 3.35,
+   "rs3m": -22.16,
+   "cmf": -0.015,
+   "obv": 0.04,
+   "rrg": {
+    "ratio": 99.15,
+    "mom": 104.68,
+    "quadrant": "Improving"
+   },
+   "flow_score": 46,
+   "flow": "Neutral",
+   "chg5": -13,
+   "family": "Metals",
+   "stocks": [
+    {
+     "s": "ALB",
+     "m1": -3.5
+    }
+   ],
+   "weak": [
+    {
+     "s": "ALB",
+     "m1": -3.5
+    }
+   ],
+   "up": 0,
+   "n": 1
+  },
+  {
+   "etf": "SLX",
+   "name": "Steel",
+   "w1": -0.41,
+   "m1": -2.46,
+   "m3": -10.23,
+   "rs1m": -2.01,
+   "rs3m": -5.9,
+   "cmf": 0.133,
+   "obv": 0.09,
+   "rrg": {
+    "ratio": 97.49,
+    "mom": 98.83,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 42,
+   "flow": "Neutral",
+   "chg5": -1,
+   "family": "Metals",
+   "stocks": [
+    {
+     "s": "NUE",
+     "m1": 7.4
+    },
+    {
+     "s": "STLD",
+     "m1": 1.8
+    }
+   ],
+   "weak": [
+    {
+     "s": "STLD",
+     "m1": 1.8
+    },
+    {
+     "s": "NUE",
+     "m1": 7.4
+    }
+   ],
+   "up": 2,
+   "n": 2
+  },
+  {
+   "etf": "QTUM",
+   "name": "Quantum computing",
+   "w1": -1.5,
+   "m1": 1.8,
+   "m3": -16.9,
+   "rs1m": 2.25,
+   "rs3m": -12.57,
+   "cmf": 0.048,
+   "obv": 0.01,
+   "rrg": {
+    "ratio": 99.2,
+    "mom": 99.42,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 39,
+   "flow": "Neutral",
+   "chg5": -47,
+   "family": "Technology",
+   "stocks": [
+    {
+     "s": "IBM",
+     "m1": 16.5
+    },
+    {
+     "s": "AMD",
+     "m1": 10.6
+    },
+    {
+     "s": "HON",
+     "m1": 2.2
+    }
+   ],
+   "weak": [
+    {
+     "s": "NVDA",
+     "m1": -10.4
+    },
+    {
+     "s": "GOOGL",
+     "m1": -4.4
+    },
+    {
+     "s": "HON",
+     "m1": 2.2
+    }
+   ],
+   "up": 3,
+   "n": 5
+  },
+  {
+   "etf": "OIH",
+   "name": "Oil services",
+   "w1": 0.0,
+   "m1": -2.87,
+   "m3": -7.8,
+   "rs1m": -2.42,
+   "rs3m": -3.47,
+   "cmf": -0.153,
+   "obv": -0.02,
+   "rrg": {
+    "ratio": 97.54,
+    "mom": 103.84,
+    "quadrant": "Improving"
+   },
+   "flow_score": 39,
+   "flow": "Money out",
+   "chg5": 20,
+   "family": "Energy and power",
+   "stocks": [
+    {
+     "s": "BKR",
+     "m1": 1.4
+    },
+    {
+     "s": "HAL",
+     "m1": -3.5
+    },
+    {
+     "s": "SLB",
+     "m1": -4.8
+    }
+   ],
+   "weak": [
+    {
+     "s": "SLB",
+     "m1": -4.8
+    },
+    {
+     "s": "HAL",
+     "m1": -3.5
+    },
+    {
+     "s": "BKR",
+     "m1": 1.4
+    }
+   ],
+   "up": 1,
+   "n": 3
+  },
+  {
+   "etf": "URA",
+   "name": "Uranium and nuclear",
+   "w1": -3.28,
+   "m1": -1.04,
+   "m3": -25.9,
+   "rs1m": -0.59,
+   "rs3m": -21.57,
+   "cmf": -0.055,
+   "obv": 0.1,
+   "rrg": {
+    "ratio": 95.83,
+    "mom": 100.82,
+    "quadrant": "Improving"
+   },
+   "flow_score": 39,
+   "flow": "Money out",
+   "chg5": -20,
+   "family": "Energy and power",
+   "stocks": [
+    {
+     "s": "CEG",
+     "m1": 13.1
+    },
+    {
+     "s": "VST",
+     "m1": 12.3
+    }
+   ],
+   "weak": [
+    {
+     "s": "VST",
+     "m1": 12.3
+    },
+    {
+     "s": "CEG",
+     "m1": 13.1
+    }
+   ],
+   "up": 2,
+   "n": 2
+  },
+  {
+   "etf": "BLOK",
+   "name": "Blockchain and crypto stocks",
+   "w1": -3.72,
+   "m1": -5.3,
+   "m3": -29.36,
+   "rs1m": -4.85,
+   "rs3m": -25.03,
+   "cmf": -0.015,
+   "obv": -0.23,
+   "rrg": {
+    "ratio": 92.1,
+    "mom": 103.21,
+    "quadrant": "Improving"
+   },
+   "flow_score": 37,
+   "flow": "Neutral",
+   "chg5": -4,
+   "family": "Financials",
+   "stocks": [
+    {
+     "s": "CME",
+     "m1": 2.2
+    },
+    {
+     "s": "HOOD",
+     "m1": 1.4
+    },
+    {
+     "s": "IBKR",
+     "m1": 1.4
+    }
+   ],
+   "weak": [
+    {
+     "s": "COIN",
+     "m1": -10.2
+    },
+    {
+     "s": "XYZ",
+     "m1": -5.9
+    },
+    {
+     "s": "IBKR",
+     "m1": 1.4
+    }
+   ],
+   "up": 3,
+   "n": 5
+  },
+  {
+   "etf": "TAN",
+   "name": "Solar",
+   "w1": -0.55,
+   "m1": 2.12,
+   "m3": -13.55,
+   "rs1m": 2.57,
+   "rs3m": -9.22,
+   "cmf": -0.036,
+   "obv": -0.25,
+   "rrg": {
+    "ratio": 97.36,
+    "mom": 99.17,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 35,
+   "flow": "Neutral",
+   "chg5": -40,
+   "family": "Energy and power",
+   "stocks": [
+    {
+     "s": "FSLR",
+     "m1": -1.0
+    }
+   ],
+   "weak": [
+    {
+     "s": "FSLR",
+     "m1": -1.0
+    }
+   ],
+   "up": 0,
+   "n": 1
+  },
+  {
+   "etf": "XOP",
+   "name": "Oil and gas producers",
+   "w1": 0.78,
+   "m1": -4.15,
+   "m3": -8.07,
+   "rs1m": -3.69,
+   "rs3m": -3.74,
+   "cmf": -0.231,
+   "obv": -0.21,
+   "rrg": {
+    "ratio": 94.91,
+    "mom": 104.86,
+    "quadrant": "Improving"
+   },
+   "flow_score": 34,
+   "flow": "Money out",
+   "chg5": 26,
+   "family": "Energy and power",
+   "stocks": [
+    {
+     "s": "CVX",
+     "m1": 0.5
+    },
+    {
+     "s": "XOM",
+     "m1": 0.2
+    },
+    {
+     "s": "DVN",
+     "m1": 0.2
+    }
+   ],
+   "weak": [
+    {
+     "s": "EQT",
+     "m1": -9.5
+    },
+    {
+     "s": "APA",
+     "m1": -8.2
+    },
+    {
+     "s": "FANG",
+     "m1": -4.5
+    }
+   ],
+   "up": 3,
+   "n": 9
+  },
+  {
+   "etf": "IYT",
+   "name": "Transport",
+   "w1": -0.31,
+   "m1": -3.18,
+   "m3": 1.72,
+   "rs1m": -2.72,
+   "rs3m": 6.05,
+   "cmf": -0.102,
+   "obv": -0.07,
+   "rrg": {
+    "ratio": 99.16,
+    "mom": 97.29,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 33,
+   "flow": "Money out",
+   "chg5": 3,
+   "family": "Industry",
+   "stocks": [
+    {
+     "s": "NSC",
+     "m1": 1.4
+    },
+    {
+     "s": "UPS",
+     "m1": 0.8
+    },
+    {
+     "s": "FDX",
+     "m1": -1.7
+    }
+   ],
+   "weak": [
+    {
+     "s": "UBER",
+     "m1": -11.5
+    },
+    {
+     "s": "CSX",
+     "m1": -3.2
+    },
+    {
+     "s": "ODFL",
+     "m1": -2.8
+    }
+   ],
+   "up": 2,
+   "n": 7
+  },
+  {
+   "etf": "SIL",
+   "name": "Silver miners",
+   "w1": -5.33,
+   "m1": -4.68,
+   "m3": -22.59,
+   "rs1m": -4.23,
+   "rs3m": -18.26,
+   "cmf": 0.105,
+   "obv": 0.2,
+   "rrg": {
+    "ratio": 93.46,
+    "mom": 93.97,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 32,
+   "flow": "Neutral",
+   "chg5": -19,
+   "family": "Metals",
+   "stocks": [],
+   "weak": [],
+   "up": 0,
+   "n": 0
+  },
+  {
+   "etf": "PPH",
+   "name": "Large drug makers",
+   "w1": -0.56,
+   "m1": -3.16,
+   "m3": 6.12,
+   "rs1m": -2.71,
+   "rs3m": 10.45,
+   "cmf": -0.162,
+   "obv": -0.21,
+   "rrg": {
+    "ratio": 99.12,
+    "mom": 92.77,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 31,
+   "flow": "Money out",
+   "chg5": 5,
+   "family": "Healthcare",
+   "stocks": [
+    {
+     "s": "COR",
+     "m1": 4.8
+    },
+    {
+     "s": "MCK",
+     "m1": 2.7
+    },
+    {
+     "s": "ABBV",
+     "m1": 0.3
+    }
+   ],
+   "weak": [
+    {
+     "s": "BMY",
+     "m1": -9.8
+    },
+    {
+     "s": "PFE",
+     "m1": -7.1
+    },
+    {
+     "s": "JNJ",
+     "m1": -4.8
+    }
+   ],
+   "up": 3,
+   "n": 8
+  },
+  {
+   "etf": "XRT",
+   "name": "Retail",
+   "w1": -1.77,
+   "m1": -6.63,
+   "m3": 1.42,
+   "rs1m": -6.18,
+   "rs3m": 5.75,
+   "cmf": -0.119,
+   "obv": -0.08,
+   "rrg": {
+    "ratio": 95.77,
+    "mom": 93.54,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 26,
+   "flow": "Money out",
+   "chg5": 1,
+   "family": "Consumer",
+   "stocks": [
+    {
+     "s": "AMZN",
+     "m1": 5.1
+    },
+    {
+     "s": "TJX",
+     "m1": 0.8
+    },
+    {
+     "s": "COST",
+     "m1": -2.4
+    }
+   ],
+   "weak": [
+    {
+     "s": "ROST",
+     "m1": -9.4
+    },
+    {
+     "s": "ULTA",
+     "m1": -9.1
+    },
+    {
+     "s": "BBY",
+     "m1": -8.4
+    }
+   ],
+   "up": 2,
+   "n": 8
+  },
+  {
+   "etf": "KIE",
+   "name": "Insurance",
+   "w1": 0.39,
+   "m1": -5.84,
+   "m3": 5.35,
+   "rs1m": -5.38,
+   "rs3m": 9.68,
+   "cmf": -0.187,
+   "obv": 0.11,
+   "rrg": {
+    "ratio": 97.87,
+    "mom": 96.52,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 25,
+   "flow": "Money out",
+   "chg5": 15,
+   "family": "Financials",
+   "stocks": [
+    {
+     "s": "PGR",
+     "m1": 0.0
+    },
+    {
+     "s": "ALL",
+     "m1": -1.0
+    },
+    {
+     "s": "CB",
+     "m1": -3.4
+    }
+   ],
+   "weak": [
+    {
+     "s": "MET",
+     "m1": -8.6
+    },
+    {
+     "s": "PRU",
+     "m1": -8.5
+    },
+    {
+     "s": "HIG",
+     "m1": -6.3
+    }
+   ],
+   "up": 0,
+   "n": 8
+  },
+  {
+   "etf": "COPX",
+   "name": "Copper miners",
+   "w1": -4.23,
+   "m1": -6.13,
+   "m3": -30.81,
+   "rs1m": -5.68,
+   "rs3m": -26.48,
+   "cmf": 0.093,
+   "obv": -0.12,
+   "rrg": {
+    "ratio": 89.88,
+    "mom": 99.69,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 25,
+   "flow": "Neutral",
+   "chg5": -11,
+   "family": "Metals",
+   "stocks": [
+    {
+     "s": "FCX",
+     "m1": -1.3
+    }
+   ],
+   "weak": [
+    {
+     "s": "FCX",
+     "m1": -1.3
+    }
+   ],
+   "up": 0,
+   "n": 1
+  },
+  {
+   "etf": "XBI",
+   "name": "Biotech",
+   "w1": -2.87,
+   "m1": -4.76,
+   "m3": -3.2,
+   "rs1m": -4.31,
+   "rs3m": 1.13,
+   "cmf": -0.3,
+   "obv": -0.4,
+   "rrg": {
+    "ratio": 99.42,
+    "mom": 90.95,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 21,
+   "flow": "Money out",
+   "chg5": -36,
+   "family": "Healthcare",
+   "stocks": [
+    {
+     "s": "BIIB",
+     "m1": 16.7
+    },
+    {
+     "s": "REGN",
+     "m1": 7.1
+    },
+    {
+     "s": "MRNA",
+     "m1": 6.6
+    }
+   ],
+   "weak": [
+    {
+     "s": "INCY",
+     "m1": -6.2
+    },
+    {
+     "s": "GILD",
+     "m1": -6.0
+    },
+    {
+     "s": "VRTX",
+     "m1": -0.7
+    }
+   ],
+   "up": 4,
+   "n": 7
+  },
+  {
+   "etf": "GDX",
+   "name": "Gold miners",
+   "w1": -4.02,
+   "m1": -5.01,
+   "m3": -15.63,
+   "rs1m": -4.56,
+   "rs3m": -11.3,
+   "cmf": -0.127,
+   "obv": 0.01,
+   "rrg": {
+    "ratio": 94.11,
+    "mom": 92.71,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 15,
+   "flow": "Money out",
+   "chg5": -25,
+   "family": "Metals",
+   "stocks": [
+    {
+     "s": "NEM",
+     "m1": -0.7
+    }
+   ],
+   "weak": [
+    {
+     "s": "NEM",
+     "m1": -0.7
+    }
+   ],
+   "up": 0,
+   "n": 1
+  },
+  {
+   "etf": "KBWB",
+   "name": "Large banks",
+   "w1": -0.95,
+   "m1": -7.85,
+   "m3": -10.2,
+   "rs1m": -7.4,
+   "rs3m": -5.87,
+   "cmf": -0.143,
+   "obv": -0.38,
+   "rrg": {
+    "ratio": 93.75,
+    "mom": 98.69,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 12,
+   "flow": "Money out",
+   "chg5": 7,
+   "family": "Financials",
+   "stocks": [
+    {
+     "s": "GS",
+     "m1": -3.3
+    },
+    {
+     "s": "WFC",
+     "m1": -3.6
+    },
+    {
+     "s": "BAC",
+     "m1": -4.0
+    }
+   ],
+   "weak": [
+    {
+     "s": "C",
+     "m1": -5.5
+    },
+    {
+     "s": "MS",
+     "m1": -4.5
+    },
+    {
+     "s": "JPM",
+     "m1": -4.4
+    }
+   ],
+   "up": 0,
+   "n": 6
+  },
+  {
+   "etf": "ITB",
+   "name": "Home builders",
+   "w1": -2.53,
+   "m1": -14.74,
+   "m3": -5.69,
+   "rs1m": -14.29,
+   "rs3m": -1.36,
+   "cmf": -0.231,
+   "obv": -0.16,
+   "rrg": {
+    "ratio": 90.52,
+    "mom": 89.58,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 5,
+   "flow": "Money out",
+   "chg5": 1,
+   "family": "Consumer",
+   "stocks": [
+    {
+     "s": "SHW",
+     "m1": -6.2
+    },
+    {
+     "s": "HD",
+     "m1": -8.7
+    },
+    {
+     "s": "LOW",
+     "m1": -8.9
+    }
+   ],
+   "weak": [
+    {
+     "s": "LEN",
+     "m1": -26.3
+    },
+    {
+     "s": "NVR",
+     "m1": -19.7
+    },
+    {
+     "s": "DHI",
+     "m1": -16.2
+    }
+   ],
+   "up": 0,
+   "n": 7
+  },
+  {
+   "etf": "KRE",
+   "name": "Regional banks",
+   "w1": -1.49,
+   "m1": -13.43,
+   "m3": -13.45,
+   "rs1m": -12.97,
+   "rs3m": -9.12,
+   "cmf": -0.186,
+   "obv": -0.61,
+   "rrg": {
+    "ratio": 89.18,
+    "mom": 95.36,
+    "quadrant": "Lagging"
+   },
+   "flow_score": 3,
+   "flow": "Money out",
+   "chg5": 2,
+   "family": "Financials",
+   "stocks": [
+    {
+     "s": "PNC",
+     "m1": -8.9
+    },
+    {
+     "s": "FITB",
+     "m1": -9.7
+    },
+    {
+     "s": "USB",
+     "m1": -10.3
+    }
+   ],
+   "weak": [
+    {
+     "s": "RF",
+     "m1": -13.0
+    },
+    {
+     "s": "KEY",
+     "m1": -12.1
+    },
+    {
+     "s": "TFC",
+     "m1": -12.1
+    }
+   ],
+   "up": 0,
+   "n": 9
+  }
+ ],
+ "fit": 53,
+ "universe": 503,
+ "scanned": 497,
+ "views": {
+  "trend": {
+   "ideas": [
+    {
+     "symbol": "OKTA",
+     "name": "Okta, Inc.",
+     "sector": "Information Technology",
+     "group": "Cybersecurity",
+     "side": "Long",
+     "setup": "MO",
+     "setup_name": "Momentum",
+     "view": "trend",
+     "tf": "1d",
+     "candle": "2026-12-30T14:30:00",
+     "signal": "2026-12-30",
+     "age": 0,
+     "entry": 254.05,
+     "stop": 173.2349,
+     "target": null,
+     "risk_pct": 31.81,
+     "rr": null,
+     "trail_atr": 6.0,
+     "max_days": 365,
+     "score": 100,
+     "parts": {
+      "momentum": 99.8,
+      "vol_ratio": 1.62
+     },
+     "part_max": {
+      "momentum": 100
+     },
+     "reasons": [
+      "new 20-day high, 3.8% below the 1-year high",
+      "3 to 6-month strength: top 1% of the scanned stocks",
+      "price change: 1 month +18%, 3 months +21%, 6 months +81%",
+      "Cybersecurity group: average +26% in 1 month, 5 of 5 stocks up",
+      "sector strength rank 27/100",
+      "signal on the latest candle"
+     ],
+     "warns": [
+      "wide stop (31.8%): use a smaller size"
+     ],
+     "trend": "up",
+     "rsi": 69.9,
+     "tv": "OKTA",
+     "yahoo": "OKTA",
+     "dollar_vol": 788,
+     "level": 244.99,
+     "logged": true
+    },
+    {
+     "symbol": "PLTR",
+     "name": "Palantir Technologies",
+     "sector": "Information Technology",
+     "group": "AI and data software",
+     "side": "Long",
+     "setup": "ET",
+     "setup_name": "Early trend",
+     "view": "trend",
+     "tf": "1d",
+     "candle": "2026-12-30T14:30:00",
+     "signal": "2026-12-30",
+     "age": 0,
+     "entry": 212.92,
+     "stop": 168.233,
+     "target": null,
+     "risk_pct": 20.99,
+     "rr": null,
+     "trail_atr": 6.0,
+     "max_days": 365,
+     "score": 99,
+     "parts": {
+      "momentum": 99.3,
+      "vol_ratio": 1.22
+     },
+     "part_max": {
+      "momentum": 100
+     },
+     "reasons": [
+      "first 50-day high in 40+ sessions, after 33% of the last 6 months in a weak phase",
+      "1-month strength: top 1% of the scanned stocks",
+      "strength rank up 69 places in a month",
+      "price change: 1 month +26%, 3 months +14%, 6 months +69%",
+      "sector strength rank 27/100",
+      "signal on the latest candle"
+     ],
+     "warns": [
+      "wide stop (21.0%): use a smaller size"
+     ],
+     "trend": "up",
+     "rsi": 70.6,
+     "tv": "PLTR",
+     "yahoo": "PLTR",
+     "dollar_vol": 3434,
+     "level": 210.97,
+     "logged": true
+    },
+    {
+     "symbol": "PANW",
+     "name": "Palo Alto Networks",
+     "sector": "Information Technology",
+     "group": "Cybersecurity",
+     "side": "Long",
+     "setup": "MO",
+     "setup_name": "Momentum",
+     "view": "trend",
+     "tf": "1d",
+     "candle": "2026-12-30T14:30:00",
+     "signal": "2026-12-29",
+     "age": 1,
+     "entry": 522.92,
+     "stop": 393.8498,
+     "target": null,
+     "risk_pct": 24.68,
+     "rr": null,
+     "trail_atr": 6.0,
+     "max_days": 365,
+     "score": 98,
+     "parts": {
+      "momentum": 98.0,
+      "vol_ratio": 0.68
+     },
+     "part_max": {
+      "momentum": 100
+     },
+     "reasons": [
+      "new 20-day high, 2.4% below the 1-year high",
+      "3 to 6-month strength: top 2% of the scanned stocks",
+      "price change: 1 month +29%, 3 months +32%, 6 months +49%",
+      "Cybersecurity group: average +26% in 1 month, 5 of 5 stocks up",
+      "sector strength rank 27/100",
+      "signal 1 session ago, price still near it"
+     ],
+     "warns": [
+      "RSI 76: stretched",
+      "signal-day volume below average",
+      "wide stop (24.7%): use a smaller size"
+     ],
+     "trend": "up",
+     "rsi": 76.1,
+     "tv": "PANW",
+     "yahoo": "PANW",
+     "dollar_vol": 3653,
+     "level": 506.91,
+     "logged": true
+    },
+    {
+     "symbol": "FTNT",
+     "name": "Fortinet",
+     "sector": "Information Technology",
+     "group": "Cybersecurity",
+     "side": "Long",
+     "setup": "MO",
+     "setup_name": "Momentum",
+     "view": "trend",
+     "tf": "1d",
+     "candle": "2026-12-30T14:30:00",
+     "signal": "2026-12-29",
+     "age": 1,
+     "entry": 214.82,
+     "stop": 163.3436,
+     "target": null,
+     "risk_pct": 23.96,
+     "rr": null,
+     "trail_atr": 6.0,
+     "max_days": 365,
+     "score": 97,
+     "parts": {
+      "momentum": 97.2,
+      "vol_ratio": 0.67
+     },
+     "part_max": {
+      "momentum": 100
+     },
+     "reasons": [
+      "new 20-day high, 1.9% below the 1-year high",
+      "3 to 6-month strength: top 3% of the scanned stocks",
+      "price change: 1 month +49%, 3 months +20%, 6 months +35%",
+      "Cybersecurity group: average +26% in 1 month, 5 of 5 stocks up",
+      "sector strength rank 27/100",
+      "signal 1 session ago, price still near it"
+     ],
+     "warns": [
+      "RSI 78: stretched",
+      "far above the 50 EMA (extended)",
+      "signal-day volume below average",
+      "wide stop (24.0%): use a smaller size"
+     ],
+     "trend": "up",
+     "rsi": 77.7,
+     "tv": "FTNT",
+     "yahoo": "FTNT",
+     "dollar_vol": 1180,
+     "level": 204.5,
+     "logged": true
+    },
+    {
+     "symbol": "MCK",
+     "name": "McKesson",
+     "sector": "Health Care",
+     "group": "Health Care Distributors",
+     "side": "Long",
+     "setup": "MO",
+     "setup_name": "Momentum",
+     "view": "trend",
+     "tf": "1d",
+     "candle": "2026-12-30T14:30:00",
+     "signal": "2026-12-28",
+     "age": 2,
+     "entry": 1105.25,
+     "stop": 987.6684,
+     "target": null,
+     "risk_pct": 10.64,
+     "rr": null,
+     "trail_atr": 6.0,
+     "max_days": 365,
+     "score": 97,
+     "parts": {
+      "momentum": 96.8,
+      "vol_ratio": 0.43
+     },
+     "part_max": {
+      "momentum": 100
+     },
+     "reasons": [
+      "new 20-day high, 1.4% below the 1-year high",
+      "3 to 6-month strength: top 3% of the scanned stocks",
+      "price change: 1 month +3%, 3 months +29%, 6 months +44%",
+      "Health Care Distributors group: average +2% in 1 month, 3 of 4 stocks up",
+      "sector strength rank 91/100",
+      "signal 2 sessions ago, price still near it"
+     ],
+     "warns": [
+      "signal-day volume below average"
+     ],
+     "trend": "up",
+     "rsi": 63.8,
+     "tv": "MCK",
+     "yahoo": "MCK",
+     "dollar_vol": 672,
+     "level": 1095.08,
+     "logged": true
+    }
+   ],
+   "count": 22,
+   "weak_market": true
+  }
+ },
+ "leaders": [
+  {
+   "symbol": "ACN",
+   "name": "Accenture",
+   "sector": "Information Technology",
+   "rs": 1.0,
+   "m1": -3.0,
+   "m3": 26.1,
+   "m6": 76.4,
+   "from_high": -20.6,
+   "price": 231.25
+  },
+  {
+   "symbol": "MRNA",
+   "name": "Moderna",
+   "sector": "Health Care",
+   "rs": 1.0,
+   "m1": 6.6,
+   "m3": 35.0,
+   "m6": 258.5,
+   "from_high": -8.0,
+   "price": 259.88
+  },
+  {
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "sector": "Information Technology",
+   "rs": 1.0,
+   "m1": 17.5,
+   "m3": 21.5,
+   "m6": 80.9,
+   "from_high": -3.8,
+   "price": 254.05
+  },
+  {
+   "symbol": "CBOE",
+   "name": "Cboe Global Markets",
+   "sector": "Financials",
+   "rs": 0.99,
+   "m1": 6.6,
+   "m3": 38.9,
+   "m6": 54.4,
+   "from_high": -2.3,
+   "price": 382.36
+  },
+  {
+   "symbol": "P",
+   "name": "Everpure",
+   "sector": "Information Technology",
+   "rs": 0.99,
+   "m1": 31.1,
+   "m3": 6.4,
+   "m6": 80.4,
+   "from_high": -11.7,
+   "price": 139.17
+  },
+  {
+   "symbol": "PTC",
+   "name": "PTC Inc.",
+   "sector": "Information Technology",
+   "rs": 0.99,
+   "m1": 0.3,
+   "m3": 40.5,
+   "m6": 64.6,
+   "from_high": -0.1,
+   "price": 197.14
+  },
+  {
+   "symbol": "REGN",
+   "name": "Regeneron Pharmaceuticals",
+   "sector": "Health Care",
+   "rs": 0.99,
+   "m1": 7.1,
+   "m3": 36.9,
+   "m6": 66.2,
+   "from_high": -2.8,
+   "price": 1038.25
+  },
+  {
+   "symbol": "SN",
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary",
+   "rs": 0.99,
+   "m1": 3.7,
+   "m3": 35.6,
+   "m6": 60.9,
+   "from_high": -9.3,
+   "price": 244.33
+  },
+  {
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "sector": "Health Care",
+   "rs": 0.98,
+   "m1": 4.0,
+   "m3": 22.2,
+   "m6": 57.4,
+   "from_high": -5.0,
+   "price": 360.53
+  },
+  {
+   "symbol": "CHTR",
+   "name": "Charter Communications",
+   "sector": "Communication Services",
+   "rs": 0.98,
+   "m1": 19.3,
+   "m3": 61.6,
+   "m6": 28.1,
+   "from_high": -29.5,
+   "price": 179.2
+  },
+  {
+   "symbol": "GEN",
+   "name": "Gen Digital",
+   "sector": "Information Technology",
+   "rs": 0.98,
+   "m1": 16.2,
+   "m3": 58.3,
+   "m6": 33.5,
+   "from_high": -1.0,
+   "price": 34.86
+  },
+  {
+   "symbol": "PLTR",
+   "name": "Palantir Technologies",
+   "sector": "Information Technology",
+   "rs": 0.98,
+   "m1": 26.4,
+   "m3": 13.8,
+   "m6": 69.3,
+   "from_high": -1.5,
+   "price": 212.92
+  },
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "sector": "Information Technology",
+   "rs": 0.98,
+   "m1": 29.4,
+   "m3": 31.6,
+   "m6": 48.5,
+   "from_high": -2.4,
+   "price": 522.92
+  },
+  {
+   "symbol": "BIIB",
+   "name": "Biogen",
+   "sector": "Health Care",
+   "rs": 0.97,
+   "m1": 16.7,
+   "m3": 34.8,
+   "m6": 45.1,
+   "from_high": -2.1,
+   "price": 304.38
+  },
+  {
+   "symbol": "CDW",
+   "name": "CDW Corporation",
+   "sector": "Information Technology",
+   "rs": 0.97,
+   "m1": 11.5,
+   "m3": 47.9,
+   "m6": 37.0,
+   "from_high": -0.9,
+   "price": 189.61
+  },
+  {
+   "symbol": "IDXX",
+   "name": "Idexx Laboratories",
+   "sector": "Health Care",
+   "rs": 0.97,
+   "m1": 2.4,
+   "m3": 39.1,
+   "m6": 35.1,
+   "from_high": -1.2,
+   "price": 726.3
+  },
+  {
+   "symbol": "MCK",
+   "name": "McKesson",
+   "sector": "Health Care",
+   "rs": 0.97,
+   "m1": 2.7,
+   "m3": 29.4,
+   "m6": 43.9,
+   "from_high": -1.4,
+   "price": 1105.25
+  },
+  {
+   "symbol": "DIS",
+   "name": "Walt Disney Company (The)",
+   "sector": "Communication Services",
+   "rs": 0.97,
+   "m1": 4.9,
+   "m3": 28.6,
+   "m6": 40.9,
+   "from_high": -1.3,
+   "price": 134.86
+  },
+  {
+   "symbol": "CME",
+   "name": "CME Group",
+   "sector": "Financials",
+   "rs": 0.96,
+   "m1": 2.2,
+   "m3": 23.8,
+   "m6": 40.4,
+   "from_high": -1.5,
+   "price": 324.22
+  },
+  {
+   "symbol": "ICE",
+   "name": "Intercontinental Exchange",
+   "sector": "Financials",
+   "rs": 0.96,
+   "m1": 1.6,
+   "m3": 19.0,
+   "m6": 42.8,
+   "from_high": -2.2,
+   "price": 180.95
+  },
+  {
+   "symbol": "MSI",
+   "name": "Motorola Solutions",
+   "sector": "Information Technology",
+   "rs": 0.96,
+   "m1": 4.9,
+   "m3": 28.6,
+   "m6": 36.9,
+   "from_high": -0.5,
+   "price": 573.65
+  },
+  {
+   "symbol": "NDAQ",
+   "name": "Nasdaq, Inc.",
+   "sector": "Financials",
+   "rs": 0.96,
+   "m1": 5.7,
+   "m3": 25.7,
+   "m6": 39.8,
+   "from_high": -2.0,
+   "price": 115.62
+  },
+  {
+   "symbol": "TYL",
+   "name": "Tyler Technologies",
+   "sector": "Information Technology",
+   "rs": 0.96,
+   "m1": -0.2,
+   "m3": 30.1,
+   "m6": 37.4,
+   "from_high": -10.7,
+   "price": 414.52
+  },
+  {
+   "symbol": "ADP",
+   "name": "Automatic Data Processing",
+   "sector": "Industrials",
+   "rs": 0.95,
+   "m1": 2.0,
+   "m3": 24.6,
+   "m6": 36.4,
+   "from_high": -1.7,
+   "price": 321.51
+  },
+  {
+   "symbol": "BDX",
+   "name": "Becton Dickinson",
+   "sector": "Health Care",
+   "rs": 0.95,
+   "m1": -1.4,
+   "m3": 19.4,
+   "m6": 39.8,
+   "from_high": -4.1,
+   "price": 213.74
+  }
+ ],
+ "longterm": {
+  "updated": "2026-12-31T15:40:44+00:00",
+  "count": 225,
+  "top": [
+   {
+    "symbol": "MU",
+    "name": "Micron Technology",
+    "sector": "Information Technology",
+    "score": 92,
+    "parts": {
+     "quality": 97,
+     "growth": 100,
+     "value": 98,
+     "trend": 54
+    },
+    "mcap": 789446006663.0,
+    "price": 690.1,
+    "why": [
+     "revenue up 333% in a year",
+     "earnings per share up 953%",
+     "operating margin 80%"
+    ],
+    "warns": [
+     "earnings up 953% in a year: may not last",
+     "below its 200-day average",
+     "45% below its 1-year high"
+    ],
+    "pe": 6.23,
+    "peg": 0.01,
+    "roe": 104.48,
+    "op_margin": 80.0,
+    "rev_g": 332.87,
+    "eps_g": 953.26,
+    "perf_y": 135.4,
+    "perf_5y": 634.15,
+    "from_high": -45.01
+   },
+   {
+    "symbol": "SNDK",
+    "name": "Sandisk",
+    "sector": "Information Technology",
+    "score": 92,
+    "parts": {
+     "quality": 98,
+     "growth": 100,
+     "value": 100,
+     "trend": 50
+    },
+    "mcap": 97382836268.0,
+    "price": 85.51,
+    "why": [
+     "revenue up 272% in a year",
+     "operating margin 73%",
+     "return on equity 141%"
+    ],
+    "warns": [
+     "below its 200-day average",
+     "71% below its 1-year high"
+    ],
+    "pe": 5.48,
+    "peg": null,
+    "roe": 141.17,
+    "op_margin": 72.68,
+    "rev_g": 272.38,
+    "eps_g": null,
+    "perf_y": 183.36,
+    "perf_5y": 1851.17,
+    "from_high": -70.94
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "sector": "Information Technology",
+    "score": 82,
+    "parts": {
+     "quality": 95,
+     "growth": 97,
+     "value": 78,
+     "trend": 27
+    },
+    "mcap": 3280079956055.0,
+    "price": 135.595,
+    "why": [
+     "revenue up 93% in a year",
+     "earnings per share up 131%",
+     "operating margin 66%"
+    ],
+    "warns": [
+     "earnings up 131% in a year: may not last",
+     "below its 200-day average",
+     "44% below its 1-year high"
+    ],
+    "pe": 14.57,
+    "peg": 0.12,
+    "roe": 117.36,
+    "op_margin": 66.08,
+    "rev_g": 93.33,
+    "eps_g": 130.51,
+    "perf_y": -28.47,
+    "perf_5y": 356.95,
+    "from_high": -44.28
+   },
+   {
+    "symbol": "NEM",
+    "name": "Newmont",
+    "sector": "Materials",
+    "score": 76,
+    "parts": {
+     "quality": 82,
+     "growth": 77,
+     "value": 89,
+     "trend": 41
+    },
+    "mcap": 108876271984.0,
+    "price": 107.4301,
+    "why": [
+     "revenue up 23% in a year",
+     "earnings per share up 34%",
+     "operating margin 55%"
+    ],
+    "warns": [
+     "below its 200-day average"
+    ],
+    "pe": 12.48,
+    "peg": 0.37,
+    "roe": 26.82,
+    "op_margin": 54.51,
+    "rev_g": 23.41,
+    "eps_g": 33.82,
+    "perf_y": 6.66,
+    "perf_5y": 73.15,
+    "from_high": -20.59
+   },
+   {
+    "symbol": "APP",
+    "name": "AppLovin",
+    "sector": "Communication Services",
+    "score": 74,
+    "parts": {
+     "quality": 85,
+     "growth": 93,
+     "value": 43,
+     "trend": 51
+    },
+    "mcap": 164050943973.0,
+    "price": 484.12,
+    "why": [
+     "revenue up 38% in a year",
+     "earnings per share up 87%",
+     "operating margin 78%"
+    ],
+    "warns": [
+     "29% below its 1-year high"
+    ],
+    "pe": 32.58,
+    "peg": 0.38,
+    "roe": 210.08,
+    "op_margin": 78.15,
+    "rev_g": 37.83,
+    "eps_g": 87.26,
+    "perf_y": -30.4,
+    "perf_5y": 410.97,
+    "from_high": -29.17
+   },
+   {
+    "symbol": "EOG",
+    "name": "EOG Resources",
+    "sector": "Energy",
+    "score": 72,
+    "parts": {
+     "quality": 74,
+     "growth": 58,
+     "value": 94,
+     "trend": 66
+    },
+    "mcap": 77492650802.0,
+    "price": 149.795,
+    "why": [
+     "revenue up 29% in a year",
+     "earnings per share up 54%",
+     "operating margin 37%"
+    ],
+    "warns": [],
+    "pe": 9.68,
+    "peg": 0.18,
+    "roe": 25.83,
+    "op_margin": 37.18,
+    "rev_g": 28.88,
+    "eps_g": 54.12,
+    "perf_y": 41.74,
+    "perf_5y": 68.52,
+    "from_high": -9.72
+   },
+   {
+    "symbol": "LLY",
+    "name": "Lilly (Eli)",
+    "sector": "Health Care",
+    "score": 70,
+    "parts": {
+     "quality": 75,
+     "growth": 91,
+     "value": 25,
+     "trend": 77
+    },
+    "mcap": 1259892734711.0,
+    "price": 1332.29,
+    "why": [
+     "revenue up 46% in a year",
+     "earnings per share up 51%",
+     "operating margin 51%"
+    ],
+    "warns": [
+     "expensive: P/E 44"
+    ],
+    "pe": 43.77,
+    "peg": 0.88,
+    "roe": 86.09,
+    "op_margin": 51.25,
+    "rev_g": 45.51,
+    "eps_g": 50.54,
+    "perf_y": 23.39,
+    "perf_5y": 380.16,
+    "from_high": -9.69
+   },
+   {
+    "symbol": "VLO",
+    "name": "Valero Energy",
+    "sector": "Energy",
+    "score": 70,
+    "parts": {
+     "quality": 58,
+     "growth": 61,
+     "value": 98,
+     "trend": 80
+    },
+    "mcap": 104620697681.0,
+    "price": 381.845,
+    "why": [
+     "revenue up 25% in a year",
+     "earnings per share up 826%",
+     "return on equity 50%"
+    ],
+    "warns": [
+     "earnings up 826% in a year: may not last"
+    ],
+    "pe": 8.59,
+    "peg": 0.01,
+    "roe": 49.91,
+    "op_margin": 11.97,
+    "rev_g": 25.1,
+    "eps_g": 825.57,
+    "perf_y": 131.62,
+    "perf_5y": 415.38,
+    "from_high": -17.26
+   },
+   {
+    "symbol": "GEV",
+    "name": "GE Vernova",
+    "sector": "Industrials",
+    "score": 69,
+    "parts": {
+     "quality": 76,
+     "growth": 74,
+     "value": 65,
+     "trend": 47
+    },
+    "mcap": 213607620454.0,
+    "price": 794.187,
+    "why": [
+     "revenue up 17% in a year",
+     "earnings per share up 518%",
+     "return on equity 104%"
+    ],
+    "warns": [
+     "earnings up 518% in a year: may not last",
+     "below its 200-day average",
+     "34% below its 1-year high"
+    ],
+    "pe": 20.84,
+    "peg": 0.04,
+    "roe": 103.54,
+    "op_margin": 7.25,
+    "rev_g": 16.82,
+    "eps_g": 517.57,
+    "perf_y": 20.92,
+    "perf_5y": 590.6,
+    "from_high": -33.59
+   },
+   {
+    "symbol": "BKNG",
+    "name": "Booking Holdings",
+    "sector": "Consumer Discretionary",
+    "score": 69,
+    "parts": {
+     "quality": 88,
+     "growth": 63,
+     "value": 84,
+     "trend": 19
+    },
+    "mcap": 109160466059.0,
+    "price": 144.88,
+    "why": [
+     "earnings per share up 51%",
+     "operating margin 34%",
+     "P/E 16"
+    ],
+    "warns": [
+     "below its 200-day average",
+     "34% below its 1-year high"
+    ],
+    "pe": 15.62,
+    "peg": 0.32,
+    "roe": null,
+    "op_margin": 33.52,
+    "rev_g": 8.01,
+    "eps_g": 50.69,
+    "perf_y": -33.11,
+    "perf_5y": 51.48,
+    "from_high": -34.37
+   },
+   {
+    "symbol": "MA",
+    "name": "Mastercard",
+    "sector": "Financials",
+    "score": 68,
+    "parts": {
+     "quality": 98,
+     "growth": 66,
+     "value": 10,
+     "trend": 76
+    },
+    "mcap": 589368078609.0,
+    "price": 669.005,
+    "why": [
+     "revenue up 15% in a year",
+     "earnings per share up 22%",
+     "return on equity 231%"
+    ],
+    "warns": [],
+    "pe": 34.99,
+    "peg": 1.6,
+    "roe": 231.4,
+    "op_margin": 59.19,
+    "rev_g": 15.31,
+    "eps_g": 22.29,
+    "perf_y": 16.03,
+    "perf_5y": 86.9,
+    "from_high": -2.48
+   },
+   {
+    "symbol": "ABBV",
+    "name": "AbbVie",
+    "sector": "Health Care",
+    "score": 68,
+    "parts": {
+     "quality": 74,
+     "growth": 66,
+     "value": 49,
+     "trend": 81
+    },
+    "mcap": 516126240170.0,
+    "price": 291.28,
+    "why": [
+     "revenue up 11% in a year",
+     "earnings per share up 338%",
+     "operating margin 36%"
+    ],
+    "warns": [
+     "expensive: P/E 50",
+     "earnings up 338% in a year: may not last"
+    ],
+    "pe": 50.13,
+    "peg": 0.15,
+    "roe": null,
+    "op_margin": 36.18,
+    "rev_g": 10.68,
+    "eps_g": 338.43,
+    "perf_y": 26.79,
+    "perf_5y": 114.11,
+    "from_high": -3.86
+   },
+   {
+    "symbol": "MPC",
+    "name": "Marathon Petroleum",
+    "sector": "Energy",
+    "score": 68,
+    "parts": {
+     "quality": 50,
+     "growth": 63,
+     "value": 98,
+     "trend": 77
+    },
+    "mcap": 102413538164.0,
+    "price": 383.305,
+    "why": [
+     "revenue up 32% in a year",
+     "earnings per share up 445%",
+     "return on equity 73%"
+    ],
+    "warns": [
+     "earnings up 445% in a year: may not last"
+    ],
+    "pe": 7.5,
+    "peg": 0.02,
+    "roe": 72.54,
+    "op_margin": 12.45,
+    "rev_g": 31.77,
+    "eps_g": 445.13,
+    "perf_y": 133.59,
+    "perf_5y": 505.63,
+    "from_high": -22.4
+   },
+   {
+    "symbol": "V",
+    "name": "Visa Inc.",
+    "sector": "Financials",
+    "score": 67,
+    "parts": {
+     "quality": 96,
+     "growth": 63,
+     "value": 10,
+     "trend": 82
+    },
+    "mcap": 821032483851.0,
+    "price": 437.92,
+    "why": [
+     "revenue up 15% in a year",
+     "earnings per share up 21%",
+     "return on equity 63%"
+    ],
+    "warns": [],
+    "pe": 35.82,
+    "peg": 1.74,
+    "roe": 62.99,
+    "op_margin": 66.47,
+    "rev_g": 14.76,
+    "eps_g": 21.02,
+    "perf_y": 23.83,
+    "perf_5y": 101.98,
+    "from_high": -2.39
+   },
+   {
+    "symbol": "VRT",
+    "name": "Vertiv",
+    "sector": "Industrials",
+    "score": 67,
+    "parts": {
+     "quality": 68,
+     "growth": 90,
+     "value": 52,
+     "trend": 37
+    },
+    "mcap": 69534206705.0,
+    "price": 177.78,
+    "why": [
+     "revenue up 35% in a year",
+     "earnings per share up 102%",
+     "return on equity 47%"
+    ],
+    "warns": [
+     "earnings up 102% in a year: may not last",
+     "below its 200-day average",
+     "53% below its 1-year high"
+    ],
+    "pe": 33.25,
+    "peg": 0.34,
+    "roe": 46.57,
+    "op_margin": 20.91,
+    "rev_g": 35.27,
+    "eps_g": 101.54,
+    "perf_y": 7.95,
+    "perf_5y": 608.57,
+    "from_high": -53.21
+   }
+  ],
+  "themes": [
+   {
+    "name": "AI and chips",
+    "stocks": [
+     {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "sector": "Information Technology",
+      "score": 92,
+      "parts": {
+       "quality": 97,
+       "growth": 100,
+       "value": 98,
+       "trend": 54
+      },
+      "mcap": 789446006663.0,
+      "price": 690.1,
+      "why": [
+       "revenue up 333% in a year",
+       "earnings per share up 953%",
+       "operating margin 80%"
+      ],
+      "warns": [
+       "earnings up 953% in a year: may not last",
+       "below its 200-day average",
+       "45% below its 1-year high"
+      ],
+      "pe": 6.23,
+      "peg": 0.01,
+      "roe": 104.48,
+      "op_margin": 80.0,
+      "rev_g": 332.87,
+      "eps_g": 953.26,
+      "perf_y": 135.4,
+      "perf_5y": 634.15,
+      "from_high": -45.01
+     },
+     {
+      "symbol": "NVDA",
+      "name": "Nvidia",
+      "sector": "Information Technology",
+      "score": 82,
+      "parts": {
+       "quality": 95,
+       "growth": 97,
+       "value": 78,
+       "trend": 27
+      },
+      "mcap": 3280079956055.0,
+      "price": 135.595,
+      "why": [
+       "revenue up 93% in a year",
+       "earnings per share up 131%",
+       "operating margin 66%"
+      ],
+      "warns": [
+       "earnings up 131% in a year: may not last",
+       "below its 200-day average",
+       "44% below its 1-year high"
+      ],
+      "pe": 14.57,
+      "peg": 0.12,
+      "roe": 117.36,
+      "op_margin": 66.08,
+      "rev_g": 93.33,
+      "eps_g": 130.51,
+      "perf_y": -28.47,
+      "perf_5y": 356.95,
+      "from_high": -44.28
+     },
+     {
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "sector": "Information Technology",
+      "score": 74,
+      "parts": {
+       "quality": 87,
+       "growth": 86,
+       "value": 16,
+       "trend": 94
+      },
+      "mcap": 294675969596.0,
+      "price": 230.135,
+      "why": [
+       "revenue up 41% in a year",
+       "earnings per share up 42%",
+       "operating margin 44%"
+      ],
+      "warns": [
+       "expensive: P/E 62"
+      ],
+      "pe": 61.79,
+      "peg": 1.5,
+      "roe": 33.52,
+      "op_margin": 43.83,
+      "rev_g": 40.74,
+      "eps_g": 41.74,
+      "perf_y": 73.69,
+      "perf_5y": 539.26,
+      "from_high": -3.42
+     },
+     {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "sector": "Information Technology",
+      "score": 73,
+      "parts": {
+       "quality": 84,
+       "growth": 95,
+       "value": 32,
+       "trend": 58
+      },
+      "mcap": 1883403744570.0,
+      "price": 387.84,
+      "why": [
+       "revenue up 67% in a year",
+       "earnings per share up 96%",
+       "operating margin 52%"
+      ],
+      "warns": [
+       "expensive: P/E 42"
+      ],
+      "pe": 41.65,
+      "peg": 0.45,
+      "roe": 46.93,
+      "op_margin": 51.74,
+      "rev_g": 66.75,
+      "eps_g": 95.57,
+      "perf_y": 10.9,
+      "perf_5y": 481.5,
+      "from_high": -21.65
+     }
+    ]
+   },
+   {
+    "name": "Cloud and software",
+    "stocks": [
+     {
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "sector": "Information Technology",
+      "score": 78,
+      "parts": {
+       "quality": 90,
+       "growth": 97,
+       "value": 19,
+       "trend": 89
+      },
+      "mcap": 513030165445.0,
+      "price": 211.37,
+      "why": [
+       "revenue up 87% in a year",
+       "earnings per share up 234%",
+       "operating margin 46%"
+      ],
+      "warns": [
+       "expensive: P/E 148",
+       "earnings up 234% in a year: may not last"
+      ],
+      "pe": 148.14,
+      "peg": 0.63,
+      "roe": 41.18,
+      "op_margin": 45.64,
+      "rev_g": 87.06,
+      "eps_g": 233.68,
+      "perf_y": 16.7,
+      "perf_5y": 1035.79,
+      "from_high": -2.23
+     },
+     {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "sector": "Information Technology",
+      "score": 64,
+      "parts": {
+       "quality": 77,
+       "growth": 74,
+       "value": 46,
+       "trend": 37
+      },
+      "mcap": 3432164335957.0,
+      "price": 457.6,
+      "why": [
+       "revenue up 18% in a year",
+       "earnings per share up 36%",
+       "operating margin 47%"
+      ],
+      "warns": [],
+      "pe": 23.9,
+      "peg": 0.67,
+      "roe": 34.22,
+      "op_margin": 47.1,
+      "rev_g": 17.91,
+      "eps_g": 36.23,
+      "perf_y": -6.2,
+      "perf_5y": 35.18,
+      "from_high": -18.16
+     },
+     {
+      "symbol": "ADBE",
+      "name": "Adobe Inc.",
+      "sector": "Information Technology",
+      "score": 61,
+      "parts": {
+       "quality": 81,
+       "growth": 53,
+       "value": 77,
+       "trend": 6
+      },
+      "mcap": 78536667850.0,
+      "price": 200.695,
+      "why": [
+       "revenue up 12% in a year",
+       "operating margin 36%",
+       "return on equity 61%"
+      ],
+      "warns": [
+       "below its 200-day average",
+       "43% below its 1-year high"
+      ],
+      "pe": 10.98,
+      "peg": 1.19,
+      "roe": 61.33,
+      "op_margin": 36.09,
+      "rev_g": 12.09,
+      "eps_g": 9.39,
+      "perf_y": -42.82,
+      "perf_5y": -64.79,
+      "from_high": -42.84
+     },
+     {
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "score": 60,
+      "parts": {
+       "quality": 44,
+       "growth": 74,
+       "value": 67,
+       "trend": 63
+      },
+      "mcap": 2939443311495.0,
+      "price": 269.2,
+      "why": [
+       "revenue up 15% in a year",
+       "earnings per share up 75%",
+       "return on equity 27%"
+      ],
+      "warns": [],
+      "pe": 21.76,
+      "peg": 0.3,
+      "roe": 27.42,
+      "op_margin": 13.33,
+      "rev_g": 15.35,
+      "eps_g": 74.78,
+      "perf_y": 15.58,
+      "perf_5y": 59.33,
+      "from_high": -6.27
+     }
+    ]
+   },
+   {
+    "name": "Healthcare",
+    "stocks": [
+     {
+      "symbol": "LLY",
+      "name": "Lilly (Eli)",
+      "sector": "Health Care",
+      "score": 70,
+      "parts": {
+       "quality": 75,
+       "growth": 91,
+       "value": 25,
+       "trend": 77
+      },
+      "mcap": 1259892734711.0,
+      "price": 1332.29,
+      "why": [
+       "revenue up 46% in a year",
+       "earnings per share up 51%",
+       "operating margin 51%"
+      ],
+      "warns": [
+       "expensive: P/E 44"
+      ],
+      "pe": 43.77,
+      "peg": 0.88,
+      "roe": 86.09,
+      "op_margin": 51.25,
+      "rev_g": 45.51,
+      "eps_g": 50.54,
+      "perf_y": 23.39,
+      "perf_5y": 380.16,
+      "from_high": -9.69
+     },
+     {
+      "symbol": "ABBV",
+      "name": "AbbVie",
+      "sector": "Health Care",
+      "score": 68,
+      "parts": {
+       "quality": 74,
+       "growth": 66,
+       "value": 49,
+       "trend": 81
+      },
+      "mcap": 516126240170.0,
+      "price": 291.28,
+      "why": [
+       "revenue up 11% in a year",
+       "earnings per share up 338%",
+       "operating margin 36%"
+      ],
+      "warns": [
+       "expensive: P/E 50",
+       "earnings up 338% in a year: may not last"
+      ],
+      "pe": 50.13,
+      "peg": 0.15,
+      "roe": null,
+      "op_margin": 36.18,
+      "rev_g": 10.68,
+      "eps_g": 338.43,
+      "perf_y": 26.79,
+      "perf_5y": 114.11,
+      "from_high": -3.86
+     },
+     {
+      "symbol": "AMGN",
+      "name": "Amgen",
+      "sector": "Health Care",
+      "score": 61,
+      "parts": {
+       "quality": 61,
+       "growth": 56,
+       "value": 53,
+       "trend": 84
+      },
+      "mcap": 255791646697.0,
+      "price": 471.26,
+      "why": [
+       "earnings per share up 33%",
+       "operating margin 36%",
+       "return on equity 78%"
+      ],
+      "warns": [
+       "high debt"
+      ],
+      "pe": 27.33,
+      "peg": 0.83,
+      "roe": 78.35,
+      "op_margin": 35.6,
+      "rev_g": 8.6,
+      "eps_g": 33.29,
+      "perf_y": 43.38,
+      "perf_5y": 108.28,
+      "from_high": -3.54
+     },
+     {
+      "symbol": "ISRG",
+      "name": "Intuitive Surgical",
+      "sector": "Health Care",
+      "score": 52,
+      "parts": {
+       "quality": 73,
+       "growth": 64,
+       "value": 13,
+       "trend": 28
+      },
+      "mcap": 148973603024.0,
+      "price": 428.71,
+      "why": [
+       "revenue up 20% in a year",
+       "operating margin 32%"
+      ],
+      "warns": [
+       "expensive: P/E 52",
+       "29% below its 1-year high"
+      ],
+      "pe": 51.87,
+      "peg": 5.57,
+      "roe": 17.97,
+      "op_margin": 32.25,
+      "rev_g": 20.45,
+      "eps_g": 9.4,
+      "perf_y": -25.12,
+      "perf_5y": 18.1,
+      "from_high": -29.01
+     }
+    ]
+   },
+   {
+    "name": "Consumer",
+    "stocks": [
+     {
+      "symbol": "BKNG",
+      "name": "Booking Holdings",
+      "sector": "Consumer Discretionary",
+      "score": 69,
+      "parts": {
+       "quality": 88,
+       "growth": 63,
+       "value": 84,
+       "trend": 19
+      },
+      "mcap": 109160466059.0,
+      "price": 144.88,
+      "why": [
+       "earnings per share up 51%",
+       "operating margin 34%",
+       "P/E 16"
+      ],
+      "warns": [
+       "below its 200-day average",
+       "34% below its 1-year high"
+      ],
+      "pe": 15.62,
+      "peg": 0.32,
+      "roe": null,
+      "op_margin": 33.52,
+      "rev_g": 8.01,
+      "eps_g": 50.69,
+      "perf_y": -33.11,
+      "perf_5y": 51.48,
+      "from_high": -34.37
+     },
+     {
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "sector": "Communication Services",
+      "score": 65,
+      "parts": {
+       "quality": 76,
+       "growth": 74,
+       "value": 75,
+       "trend": 10
+      },
+      "mcap": 255741988972.0,
+      "price": 61.505,
+      "why": [
+       "revenue up 15% in a year",
+       "earnings per share up 45%",
+       "operating margin 32%"
+      ],
+      "warns": [
+       "below its 200-day average",
+       "44% below its 1-year high"
+      ],
+      "pe": 17.77,
+      "peg": 0.41,
+      "roe": 53.46,
+      "op_margin": 31.67,
+      "rev_g": 15.41,
+      "eps_g": 44.58,
+      "perf_y": -34.29,
+      "perf_5y": 0.83,
+      "from_high": -43.54
+     },
+     {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Information Technology",
+      "score": 63,
+      "parts": {
+       "quality": 80,
+       "growth": 63,
+       "value": 26,
+       "trend": 72
+      },
+      "mcap": 4940651273835.0,
+      "price": 338.3391,
+      "why": [
+       "revenue up 15% in a year",
+       "earnings per share up 20%",
+       "operating margin 33%"
+      ],
+      "warns": [],
+      "pe": 37.7,
+      "peg": 1.88,
+      "roe": 142.26,
+      "op_margin": 33.01,
+      "rev_g": 15.06,
+      "eps_g": 20.31,
+      "perf_y": 23.91,
+      "perf_5y": 89.99,
+      "from_high": -6.23
+     },
+     {
+      "symbol": "KO",
+      "name": "Coca-Cola Company (The)",
+      "sector": "Consumer Staples",
+      "score": 50,
+      "parts": {
+       "quality": 65,
+       "growth": 32,
+       "value": 36,
+       "trend": 70
+      },
+      "mcap": 404852032196.0,
+      "price": 93.58,
+      "why": [
+       "operating margin 32%",
+       "return on equity 43%"
+      ],
+      "warns": [],
+      "pe": 27.59,
+      "peg": 2.27,
+      "roe": 42.64,
+      "op_margin": 32.07,
+      "rev_g": 7.74,
+      "eps_g": 12.28,
+      "perf_y": 33.55,
+      "perf_5y": 59.29,
+      "from_high": -6.94
+     }
+    ]
+   },
+   {
+    "name": "Banks and payments",
+    "stocks": [
+     {
+      "symbol": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "score": 68,
+      "parts": {
+       "quality": 98,
+       "growth": 66,
+       "value": 10,
+       "trend": 76
+      },
+      "mcap": 589368078609.0,
+      "price": 669.005,
+      "why": [
+       "revenue up 15% in a year",
+       "earnings per share up 22%",
+       "return on equity 231%"
+      ],
+      "warns": [],
+      "pe": 34.99,
+      "peg": 1.6,
+      "roe": 231.4,
+      "op_margin": 59.19,
+      "rev_g": 15.31,
+      "eps_g": 22.29,
+      "perf_y": 16.03,
+      "perf_5y": 86.9,
+      "from_high": -2.48
+     },
+     {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "score": 67,
+      "parts": {
+       "quality": 96,
+       "growth": 63,
+       "value": 10,
+       "trend": 82
+      },
+      "mcap": 821032483851.0,
+      "price": 437.92,
+      "why": [
+       "revenue up 15% in a year",
+       "earnings per share up 21%",
+       "return on equity 63%"
+      ],
+      "warns": [],
+      "pe": 35.82,
+      "peg": 1.74,
+      "roe": 62.99,
+      "op_margin": 66.47,
+      "rev_g": 14.76,
+      "eps_g": 21.02,
+      "perf_y": 23.83,
+      "perf_5y": 101.98,
+      "from_high": -2.39
+     },
+     {
+      "symbol": "MS",
+      "name": "Morgan Stanley",
+      "sector": "Financials",
+      "score": 53,
+      "parts": {
+       "quality": 48,
+       "growth": 65,
+       "value": 65,
+       "trend": 25
+      },
+      "mcap": 256917505594.0,
+      "price": 163.96,
+      "why": [
+       "revenue up 16% in a year",
+       "earnings per share up 29%",
+       "P/E 13"
+      ],
+      "warns": [
+       "below its 200-day average",
+       "29% below its 1-year high"
+      ],
+      "pe": 13.0,
+      "peg": 0.45,
+      "roe": 18.02,
+      "op_margin": 32.87,
+      "rev_g": 15.71,
+      "eps_g": 29.45,
+      "perf_y": -8.66,
+      "perf_5y": 66.07,
+      "from_high": -29.4
+     },
+     {
+      "symbol": "GS",
+      "name": "Goldman Sachs",
+      "sector": "Financials",
+      "score": 52,
+      "parts": {
+       "quality": 50,
+       "growth": 47,
+       "value": 77,
+       "trend": 30
+      },
+      "mcap": 231676431629.0,
+      "price": 799.1,
+      "why": [
+       "revenue up 12% in a year",
+       "earnings per share up 41%",
+       "P/E 11"
+      ],
+      "warns": [
+       "below its 200-day average",
+       "31% below its 1-year high"
+      ],
+      "pe": 11.49,
+      "peg": 0.28,
+      "roe": 17.78,
+      "op_margin": 39.64,
+      "rev_g": 11.97,
+      "eps_g": 41.27,
+      "perf_y": -9.61,
+      "perf_5y": 107.56,
+      "from_high": -30.75
+     }
+    ]
+   },
+   {
+    "name": "Industry and power",
+    "stocks": [
+     {
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "sector": "Industrials",
+      "score": 69,
+      "parts": {
+       "quality": 76,
+       "growth": 74,
+       "value": 65,
+       "trend": 47
+      },
+      "mcap": 213607620454.0,
+      "price": 794.187,
+      "why": [
+       "revenue up 17% in a year",
+       "earnings per share up 518%",
+       "return on equity 104%"
+      ],
+      "warns": [
+       "earnings up 518% in a year: may not last",
+       "below its 200-day average",
+       "34% below its 1-year high"
+      ],
+      "pe": 20.84,
+      "peg": 0.04,
+      "roe": 103.54,
+      "op_margin": 7.25,
+      "rev_g": 16.82,
+      "eps_g": 517.57,
+      "perf_y": 20.92,
+      "perf_5y": 590.6,
+      "from_high": -33.59
+     },
+     {
+      "symbol": "GE",
+      "name": "GE Aerospace",
+      "sector": "Industrials",
+      "score": 52,
+      "parts": {
+       "quality": 54,
+       "growth": 65,
+       "value": 18,
+       "trend": 64
+      },
+      "mcap": 363150860738.0,
+      "price": 343.065,
+      "why": [
+       "revenue up 20% in a year",
+       "earnings per share up 15%",
+       "return on equity 51%"
+      ],
+      "warns": [],
+      "pe": 39.63,
+      "peg": 2.66,
+      "roe": 50.65,
+      "op_margin": 18.12,
+      "rev_g": 19.62,
+      "eps_g": 15.42,
+      "perf_y": 9.91,
+      "perf_5y": 483.33,
+      "from_high": -11.77
+     },
+     {
+      "symbol": "CEG",
+      "name": "Constellation Energy",
+      "sector": "Utilities",
+      "score": 52,
+      "parts": {
+       "quality": 35,
+       "growth": 76,
+       "value": 53,
+       "trend": 41
+      },
+      "mcap": 95282381269.0,
+      "price": 268.23,
+      "why": [
+       "revenue up 25% in a year",
+       "earnings per share up 43%",
+       "P/E 21"
+      ],
+      "warns": [
+       "below its 200-day average",
+       "29% below its 1-year high"
+      ],
+      "pe": 21.49,
+      "peg": 0.52,
+      "roe": 18.57,
+      "op_margin": 13.67,
+      "rev_g": 25.07,
+      "eps_g": 42.92,
+      "perf_y": -25.02,
+      "perf_5y": 605.87,
+      "from_high": -29.13
+     },
+     {
+      "symbol": "CAT",
+      "name": "Caterpillar Inc.",
+      "sector": "Industrials",
+      "score": 50,
+      "parts": {
+       "quality": 50,
+       "growth": 56,
+       "value": 55,
+       "trend": 30
+      },
+      "mcap": 262713966806.0,
+      "price": 572.82,
+      "why": [
+       "revenue up 20% in a year",
+       "earnings per share up 31%",
+       "return on equity 56%"
+      ],
+      "warns": [
+       "below its 200-day average",
+       "47% below its 1-year high",
+       "high debt"
+      ],
+      "pe": 22.47,
+      "peg": 0.74,
+      "roe": 56.15,
+      "op_margin": 19.1,
+      "rev_g": 20.26,
+      "eps_g": 30.82,
+      "perf_y": -0.78,
+      "perf_5y": 177.8,
+      "from_high": -46.64
+     }
+    ]
+   }
+  ]
+ }
+}
