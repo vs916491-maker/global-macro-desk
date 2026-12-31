@@ -248,11 +248,13 @@ def us_universe() -> list[dict]:
         for _, r in sp.iterrows():
             t = str(r[sc]).strip().replace(".", "-")
             out[t] = {"symbol": t, "name": str(r.get("Security", t)), "sector": str(r.get("GICS Sector", "")),
+                      "industry": str(r.get("GICS Sub-Industry", "") or ""),
                       "index": "S&P 500"}
     nq = wiki_table("https://en.wikipedia.org/wiki/Nasdaq-100", "Ticker")
     if not nq.empty:
         tc = next(c for c in nq.columns if "ticker" in c.lower() or c.lower() == "symbol")
         secc = next((c for c in nq.columns if "sector" in c.lower()), None)
+        indc = next((c for c in nq.columns if "subsector" in c.lower() or "sub-industry" in c.lower()), None)
         namec = next((c for c in nq.columns if c.lower() in ("company", "security")), None)
         for _, r in nq.iterrows():
             t = str(r[tc]).strip().replace(".", "-")
@@ -260,7 +262,8 @@ def us_universe() -> list[dict]:
                 out[t]["index"] = "S&P 500 + Nasdaq 100"
             else:
                 out[t] = {"symbol": t, "name": str(r[namec]) if namec else t,
-                          "sector": str(r[secc]) if secc else "", "index": "Nasdaq 100"}
+                          "sector": str(r[secc]) if secc else "",
+                          "industry": str(r[indc]) if indc else "", "index": "Nasdaq 100"}
     return list(out.values())
 
 

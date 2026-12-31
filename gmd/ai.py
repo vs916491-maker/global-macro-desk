@@ -154,7 +154,7 @@ def build_input(docs: dict) -> dict:
                               "symbol": x["symbol"], "name": x.get("name"), "side": x["side"], "setup": x["setup_name"],
                               "score_0_100": x["score"], "entry": x["entry"], "stop": x["stop"], "target": x["target"],
                               "risk_pct": x["risk_pct"], "trend": x.get("trend"), "rsi": x.get("rsi"),
-                              "reasons": x.get("reasons"), "warnings": x.get("warns"), "sector": x.get("sector")})
+                              "reasons": x.get("reasons"), "warnings": x.get("warns"), "sector": x.get("sector"), "group": x.get("group")})
     ideas.sort(key=lambda x: -x["score_0_100"])
     return {"data": data, "headlines": heads, "ideas": ideas[:20]}
 

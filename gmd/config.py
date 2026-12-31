@@ -126,6 +126,25 @@ US_FALLBACK = ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "AVGO", "TSLA", 
                "DIS", "INTU", "QCOM", "IBM", "GE", "CAT", "TXN", "AMGN", "NOW", "PM", "GS", "ISRG", "UBER",
                "SPGI", "BKNG", "RTX", "HON", "PLTR", "AMAT", "MU", "LRCX", "PANW", "ANET", "KLAC", "CEG"]
 
+# Specific business group shown in bold on the US Top 5 cards (his request, 31 Dec 2026: "OKTA = Cybersecurity").
+# Hand-picked where the official GICS sub-industry is too vague; every other stock shows its sub-industry.
+US_GROUPS = {
+    "Cybersecurity": ["PANW", "FTNT", "CRWD", "OKTA", "GEN", "ZS", "CHKP", "NET"],
+    "AI and data software": ["PLTR", "SNOW", "DDOG", "MDB"],
+    "AI chips": ["NVDA", "AMD", "AVGO", "MRVL", "ARM"],
+    "Memory and storage": ["MU", "SNDK", "WDC", "STX", "NTAP", "PSTG"],
+    "Chip equipment": ["AMAT", "LRCX", "KLAC", "ASML", "TER"],
+    "Analog and power chips": ["TXN", "ADI", "NXPI", "MCHP", "ON", "MPWR"],
+    "Servers and networking": ["ANET", "CSCO", "DELL", "HPE", "SMCI", "CIEN"],
+    "Chip design software": ["SNPS", "CDNS"],
+    "Payments": ["V", "MA", "PYPL", "AXP", "FISV", "FIS", "GPN", "XYZ"],
+    "Crypto and trading platforms": ["COIN", "HOOD", "IBKR"],
+    "Power for data centres": ["CEG", "VST", "NRG"],
+    "Power equipment": ["GEV", "ETN", "HUBB", "PWR"],
+}
+US_DOC_V = 2                 # raise when gm_us gets new fields: the next scan then runs even if one ran recently
+US_GROUP_MIN = 3             # show the group's average move only when it has this many scanned stocks
+
 # US Top 5 (his choices, 31 Dec 2026): momentum + early trend in one list, best 5 by score, trailing stop.
 T5_N = 5
 T5_VIEW = "trend"

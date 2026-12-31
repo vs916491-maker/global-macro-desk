@@ -142,7 +142,7 @@ def analyse(macro: dict, us_fit: float, cached_universe: list[dict] | None) -> t
     doc = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "asof": spy.index[-1].strftime("%Y-%m-%d"),
            "trend": trend, "sentiment": {"score": senti, "label": label, "parts": parts}, "breadth": breadth,
-           "sectors": sectors, "fit": round(us_fit), "universe": len(meta), "scanned": len(prep),
+           "v": C.US_DOC_V, "sectors": sectors, "fit": round(us_fit), "universe": len(meta), "scanned": len(prep),
            "views": {C.T5_VIEW: {"ideas": found[:C.T5_N], "count": len(found), "weak_market": not spy_ok}},
            "leaders": leaders[:25]}
     return doc, frames, uni

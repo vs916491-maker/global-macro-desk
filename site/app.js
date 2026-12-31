@@ -280,6 +280,7 @@ function ideaCard(x, rank, interval, tab) {
     h("h3", null, h("span", null, h("span", { class: "rank" }, `#${rank}`), " ", x.symbol, " ", h("small", null, x.name && x.name !== x.symbol ? x.name : "")),
       h("span", { class: "idea-head-r" }, chartBtn(x.tv, iv), sideTag(x.side))),
     h("div", { class: "meta" }, x.view === "trend" ? h("span", { class: `tag kind-${x.setup.toLowerCase()}` }, x.setup_name) : x.setup_name,
+      x.group ? [" · ", h("strong", { class: "idea-group" }, x.group)] : null,
       x.view === "trend" ? ` · signal ${dayMon(x.signal)}` : ` · ${x.tf === "4h" ? "4-hour" : "daily"} candle ${when(x.candle)}`, `${x.sector ? ` · ${x.sector}` : ""} · score `, h("b", null, x.score), "/100",
       x.logged ? null : h("span", { class: "flag" }, "watch only")),
     h("div", { class: "lv" },
@@ -697,6 +698,9 @@ async function viewUS(app) {
   const N5 = Math.min(5, (v && v.ideas || []).length) || 5;
   const bySec = {};
   (v && v.ideas || []).forEach((x) => { bySec[x.sector] = (bySec[x.sector] || 0) + 1; });
+  const byGrp = {};
+  (v && v.ideas || []).forEach((x) => { byGrp[x.group] = (byGrp[x.group] || 0) + 1; });
+  const sameGrp = Object.entries(byGrp).find(([k, n]) => k && k !== "undefined" && n >= 2);
   const sameSec = Object.entries(bySec).find(([k, n]) => k && n >= 3);
   const running = (await loadIdeas().catch(() => [])).filter((r) => r.tab === "us" && r.view === "trend" && r.status === "open");
   const QC = { Leading: "q-leading", Weakening: "q-weakening", Lagging: "q-lagging", Improving: "q-improving" };
@@ -730,7 +734,7 @@ async function viewUS(app) {
           stat("Up / down today", `${b.adv} / ${b.dec}`)))),
     section(`Top ${N5} ideas`, `Momentum stocks and early trend starts in one list, best score first (${v ? v.count : 0} stocks qualified). Long only, daily candles. No fixed target: the stop follows the price up.`,
       v && v.weak_market ? h("p", { class: "banner" }, "The S&P 500 is below its 200-day average. In the backtest, ideas bought in that state made less on average: 4.6% a trade against 7.5%.") : null,
-      sameSec ? h("p", { class: "banner" }, `${sameSec[1]} of the ${N5} are in ${sameSec[0]}: they will tend to rise and fall together, so treat them as one bet when you size.`) : null,
+      sameSec ? h("p", { class: "banner" }, `${sameSec[1]} of the ${N5} are in ${sameSec[0]}${sameGrp ? ` (${sameGrp[1]} in ${sameGrp[0]})` : ""}: they will tend to rise and fall together, so treat them as one bet when you size.`) : null,
       ideasBlock(v, "D", "No stock qualifies on the latest candle. That is normal in a weak market: the rules wait for leaders and fresh trend starts.", "us")),
     section("Stops now", "Earlier Top 5 ideas that are still running, with today's trailing stop. It moves up after each US close and never down.",
       running.length ? panel(table("usrun", [
@@ -901,6 +905,7 @@ function viewReadme(app) {
       li("Early trend: at least a quarter of the last 6 months in a weak phase (price or 50 EMA below the 200 EMA); now a close above both, 20 EMA over a rising 50 EMA, the first 50-day high in 40 sessions, and 1-month strength in the top 30%."),
       li("A signal can stay on the list for 5 sessions while the price is within 1.5 ATR of the signal close and has not fallen back below the breakout level."),
       li("Score 0–100 = price strength only. Momentum: rank of the 3 and 6-month move (40% each) plus the 1-month move (20%). Early trend: half the 1-month rank, half how fast the rank improved in a month. The best 5 are shown and logged; both kinds compete."),
+      li("The bold name on each card is the stock's specific business group: our own list for themes such as Cybersecurity or AI chips, otherwise the official sub-industry. The group line shows the average 1-month move of its scanned stocks. It is information only and does not change the score; it is not a news reason for the move."),
       li("Left out: stocks whose average daily range is under 0.7% (usually an agreed takeover, so the price no longer trends)."),
       li("Exit: no target. The stop starts 6 ATR below the close and follows the highest close up at that distance, once a day after the US close; it never moves down. Safety limit 1 year."),
       li("Backtest (Jan 2018 to Dec 2026, 1,617 trades, after 0.2% costs): holding every open Top 5 idea in equal parts made about 18.5% a year with a worst fall of 25%, against 11.4% and 34% for the S&P 500 and 12 to 14% for random stocks from the same list with the same stop. Settings were chosen on 2018–2021; on 2022–2026 it made 16.7% a year, against 9.0% for the S&P 500."),

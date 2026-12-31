@@ -162,7 +162,7 @@ def add_euphoria(eu, cr, cm, fl):
 
 def us(db, force=False):
     st_all = get_doc(db, "gm_status") or {}
-    if not force and recently(st_all, "us", 300):
+    if not force and recently(st_all, "us", 300) and (get_doc(db, "gm_us") or {}).get("v") == C.US_DOC_V:
         print("US scan already ran in the last 5 hours: skipping")
         return
     st = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds")}

@@ -158,7 +158,7 @@ def update(db, tab: str, ideas: list[dict], frames: dict) -> dict:
                     "planned_entry": i["entry"], "stop": i["stop"], "target": i["target"], "status": "pending",
                     "max_days": i.get("max_days"),
                     "info": {"parts": i.get("parts"), "reasons": i.get("reasons"), "warns": i.get("warns"),
-                             "trend": i.get("trend"), "yahoo": i.get("yahoo"), "sector": i.get("sector"),
+                             "trend": i.get("trend"), "yahoo": i.get("yahoo"), "sector": i.get("sector"), "group": i.get("group"),
                              "risk_pct": i.get("risk_pct"), "rr": i.get("rr"),
                              **({"trail_atr": i["trail_atr"]} if i.get("trail_atr") else {})}})
     if new:

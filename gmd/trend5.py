@@ -108,6 +108,15 @@ def panel(feats: dict[str, pd.DataFrame], sector: dict[str, str], min_dvol: floa
             "vr": since(g["vr"]), "level": level, "close": c, "atr": g["atr"], "parts": parts}
 
 
+_GROUP = {s: g for g, members in C.US_GROUPS.items() for s in members}
+
+
+def group_of(sym: str, meta: dict) -> str:
+    """Specific business group: our own list first, else the official sub-industry."""
+    ind = str((meta.get(sym) or {}).get("industry") or "")
+    return _GROUP.get(sym) or ("" if ind.lower() == "nan" else ind)
+
+
 def ideas(data: dict[str, pd.DataFrame], meta: dict[str, dict]) -> list[dict]:
     """Today's ideas, best score first."""
     feats = {s: features(df) for s, df in data.items() if len(df) >= 220 and df.Close.iloc[-1] >= C.US_MIN_PRICE}
@@ -115,6 +124,11 @@ def ideas(data: dict[str, pd.DataFrame], meta: dict[str, dict]) -> list[dict]:
         return []
     p = panel(feats, {s: m.get("sector") for s, m in meta.items()})
     t = p["score"].index[-1]
+    grp = {s: group_of(s, meta) for s in feats}
+    moves = {}
+    for s, f in feats.items():
+        if grp[s] and f.index[-1] == t and f.r21.iloc[-1] == f.r21.iloc[-1]:
+            moves.setdefault(grp[s], []).append(float(f.r21.iloc[-1]) * 100)
     out = []
     for s, sc in p["score"].loc[t].dropna().items():
         f = feats[s]
@@ -136,6 +150,9 @@ def ideas(data: dict[str, pd.DataFrame], meta: dict[str, dict]) -> list[dict]:
             why = [f"new 20-day high, {abs(x.from_high) * 100:.1f}% below the 1-year high",
                    f"3 to 6-month strength: top {max(1, round(100 - rs * 100))}% of the scanned stocks"]
         why.append(f"price change: 1 month {x.r21 * 100:+.0f}%, 3 months {x.r63 * 100:+.0f}%, 6 months {x.r126 * 100:+.0f}%")
+        mv = moves.get(grp[s], [])
+        if len(mv) >= C.US_GROUP_MIN:
+            why.append(f"{grp[s]} group: average {sum(mv) / len(mv):+.0f}% in 1 month, {sum(m > 0 for m in mv)} of {len(mv)} stocks up")
         why.append(f"sector strength rank {p['sector'].at[t, s] * 100:.0f}/100")
         why.append("signal on the latest candle" if age == 0 else f"signal {age} session{'s' if age > 1 else ''} ago, price still near it")
         warns = []
@@ -148,7 +165,7 @@ def ideas(data: dict[str, pd.DataFrame], meta: dict[str, dict]) -> list[dict]:
         risk = (entry - stop) / entry * 100
         if risk > 20:
             warns.append(f"wide stop ({risk:.1f}%): use a smaller size")
-        out.append({"symbol": s, "name": meta.get(s, {}).get("name", s), "sector": meta.get(s, {}).get("sector") or "",
+        out.append({"symbol": s, "name": meta.get(s, {}).get("name", s), "sector": meta.get(s, {}).get("sector") or "", "group": grp[s],
                     "side": "Long", "setup": "ET" if et else "MO", "setup_name": SETUP_NAME["ET" if et else "MO"],
                     "view": C.T5_VIEW, "tf": "1d", "candle": t.isoformat(), "signal": sig_ts.strftime("%Y-%m-%d"), "age": age,
                     "entry": round(entry, 4), "stop": round(stop, 4), "target": None, "risk_pct": round(risk, 2), "rr": None,
