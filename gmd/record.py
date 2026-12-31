@@ -1,7 +1,8 @@
 """Track Record: every idea scoring >= MIN_SCORE is logged once (table gm_ideas), filled at the
 open of the next candle (no look-ahead), and closed at its stop, its target, or the time exit
 (swing 14 days, positional 90 days) on the same timeframe it was found on. A candle that reaches
-both the stop and the target is "unclear" and left out of every average."""
+both the stop and the target is "unclear" and left out of every average.
+US Top 5 ideas (view "trend") have no target: info.trail_atr makes the stop follow the highest close."""
 
 from __future__ import annotations
 
@@ -9,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 
-from . import sources
+from . import sources, ta
 
 TF_HOURS = {"4h": 4, "1d": 24}
 DAILY_END_H = {"us": 6.75, "crypto": 24, "commodities": 17.5}
@@ -36,6 +37,8 @@ def walk(row: dict, df: pd.DataFrame) -> dict | None:
     if df is None or df.empty:
         return None
     long = row["side"] == "Long"
+    if (row.get("info") or {}).get("trail_atr"):
+        return walk_trail(row, df)
     stop, tgt = float(row["stop"]), float(row["target"])
     upd = {}
     if row["status"] == "pending":
@@ -74,6 +77,38 @@ def walk(row: dict, df: pd.DataFrame) -> dict | None:
     return upd or None
 
 
+def walk_trail(row: dict, df: pd.DataFrame) -> dict | None:
+    """Trailing-stop idea (long): each evening the stop moves up to highest close - trail_atr x ATR and
+    counts from the next candle. Worked out from the entry again on every run, so a missed run changes nothing."""
+    info = dict(row["info"])
+    upd = {}
+    if row["status"] == "pending":
+        after = df[df.index >= _ts(row["entry_after"])]
+        if after.empty:
+            return None
+        upd = {"status": "open", "entry": float(after.iloc[0].Open), "entry_ts": after.index[0].isoformat() + "Z"}
+        row = {**row, **upd}
+    entry, stop = float(row["entry"]), float(row["stop"])
+    top = float(row["planned_entry"])
+    t0 = _ts(row["entry_ts"])
+    limit = t0 + pd.Timedelta(days=int(row.get("max_days") or 365))
+    atr = ta.atr(df)
+    last = None
+    for ts, b in df[df.index >= t0].iterrows():
+        if ts >= limit and last is not None:
+            return {**upd, "info": {**info, "stop_now": round(stop, 4)}, **close(row, last[1], last[0], "time")}
+        if b.Low <= stop:
+            return {**upd, "info": {**info, "stop_now": round(stop, 4)},
+                    **close(row, min(float(b.Open), stop), ts, "trail" if stop > float(row["stop"]) else "stop")}
+        top = max(top, float(b.Close))
+        stop = max(stop, top - info["trail_atr"] * float(atr.loc[ts]))
+        last = (ts, float(b.Close))
+    if last is None:
+        return upd or None
+    return {**upd, "info": {**info, "stop_now": round(stop, 4)}, "last_price": last[1], "last_ts": last[0].isoformat() + "Z",
+            "last_pct": round((last[1] / entry - 1) * 100, 2)}
+
+
 def close(row, exit_px, ts, result) -> dict:
     out = {"status": "closed", "result": result, "exit_ts": pd.Timestamp(ts).isoformat() + "Z"}
     if exit_px is None:
@@ -102,7 +137,6 @@ def update(db, tab: str, ideas: list[dict], frames: dict) -> dict:
                 continue
             tf = r.get("tf") or "1d"
             if (y, tf) not in cache:
-                from . import ta
                 raw = sources.yahoo(y, "1h" if tf == "4h" else "1d", "120d" if tf == "4h" else "1y")
                 cache[(y, tf)] = ta.resample(raw, "4h") if tf == "4h" and not raw.empty else raw
             df = cache[(y, tf)]
@@ -125,7 +159,8 @@ def update(db, tab: str, ideas: list[dict], frames: dict) -> dict:
                     "max_days": i.get("max_days"),
                     "info": {"parts": i.get("parts"), "reasons": i.get("reasons"), "warns": i.get("warns"),
                              "trend": i.get("trend"), "yahoo": i.get("yahoo"), "sector": i.get("sector"),
-                             "risk_pct": i.get("risk_pct"), "rr": i.get("rr")}})
+                             "risk_pct": i.get("risk_pct"), "rr": i.get("rr"),
+                             **({"trail_atr": i["trail_atr"]} if i.get("trail_atr") else {})}})
     if new:
         db.insert_new("gm_ideas", new, "key")
     return {"open": len([r for r in live if r["status"] != "closed"]), "closed_now": closed, "filled_now": filled,

@@ -175,7 +175,7 @@ def us(db, force=False):
     if res:
         doc, frames, uni = res
         st["record_us"] = step("US record", lambda: record.update(
-            db, "us", doc["views"]["swing"]["ideas"] + doc["views"]["positional"]["ideas"], frames), st)
+            db, "us", [i for v in doc["views"].values() for i in v["ideas"]], frames), st)
         doc["longterm"] = step("long-term ideas", lambda: longterm.analyse(uni, (get_doc(db, "gm_us") or {}).get("longterm")), st)
         db.put_doc("gm_us", doc)
         if len(uni) >= 300:

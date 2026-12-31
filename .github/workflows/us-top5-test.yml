@@ -21,11 +21,15 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Backtest
-        run: python tests/us_top5_backtest.py --grid 2>&1 | tee backtest.log
+        run: python tests/us_top5_backtest.py 2>&1 | tee backtest.log
+      - name: Dry run of the live jobs with today's data (no database writes)
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python -m gmd.run all --dry --force 2>&1 | tee run.log
       - name: Save results to branch us-top5-test-out
         if: always()
         run: |
-          mkdir -p /tmp/res && cp -r out/* backtest.log /tmp/res/ || true
+          mkdir -p /tmp/res && cp -r out/* backtest.log run.log /tmp/res/ || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan us-top5-test-out

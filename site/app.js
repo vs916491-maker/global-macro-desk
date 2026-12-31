@@ -262,6 +262,10 @@ async function problemsBanner(job) {
 // ------------------------------------------------------------------ idea card (all tabs)
 const PART_LABEL = { trend: "Trend", momentum: "Momentum", setup: "Setup", volume: "Volume", macro: "Macro fit" };
 const PART_MAX = { trend: 25, momentum: 20, setup: 25, volume: 10, macro: 20 };
+// US Top 5 ideas carry their own weights (part_max); there the last part is sector strength
+const SETUP = { MO: "Momentum", ET: "Early trend", BO: "Base breakout", PB: "Trend pullback", ML: "Momentum leader", BD: "Base breakdown", PS: "Rally into resistance (short)" };
+const VIEW_NAME = { swing: "Swing", positional: "Positional", trend: "Top 5" };
+const partMax = (x) => x.part_max || PART_MAX;
 function aiIdea(tab, x) {
   const c = AI && AI.ideas && AI.ideas[`${tab}|${x.view}|${x.symbol}|${x.side}|${x.setup}`];
   if (!c) return null;
@@ -269,20 +273,24 @@ function aiIdea(tab, x) {
   return h("div", { class: "ai-note" }, h("span", { class: "ai-badge" }, "AI"), h("span", { class: `tag ${cls}` }, c.verdict || "–"),
     c.supports ? h("p", null, h("b", null, "For: "), c.supports) : null, c.risks ? h("p", null, h("b", null, "Against: "), c.risks) : null);
 }
+const dayMon = (d) => (d ? new Date(`${String(d).slice(0, 10)}T00:00:00`).toLocaleDateString("en-IN", { day: "numeric", month: "short" }) : "–");
 function ideaCard(x, rank, interval, tab) {
   const iv = interval || (x.tf === "4h" ? "240" : "D");
   return h("div", { class: `idea ${rank === 1 ? "top" : ""}` },
     h("h3", null, h("span", null, h("span", { class: "rank" }, `#${rank}`), " ", x.symbol, " ", h("small", null, x.name && x.name !== x.symbol ? x.name : "")),
       h("span", { class: "idea-head-r" }, chartBtn(x.tv, iv), sideTag(x.side))),
-    h("div", { class: "meta" }, `${x.setup_name} · ${x.tf === "4h" ? "4-hour" : "daily"} candle ${when(x.candle)}${x.sector ? ` · ${x.sector}` : ""} · score `, h("b", null, x.score), "/100",
+    h("div", { class: "meta" }, x.view === "trend" ? h("span", { class: `tag kind-${x.setup.toLowerCase()}` }, x.setup_name) : x.setup_name,
+      x.view === "trend" ? ` · signal ${dayMon(x.signal)}` : ` · ${x.tf === "4h" ? "4-hour" : "daily"} candle ${when(x.candle)}`, `${x.sector ? ` · ${x.sector}` : ""} · score `, h("b", null, x.score), "/100",
       x.logged ? null : h("span", { class: "flag" }, "watch only")),
     h("div", { class: "lv" },
       h("div", null, h("span", null, "Entry (close)"), h("b", null, px(x.entry))),
       h("div", null, h("span", null, "Stop"), h("b", { class: "neg" }, px(x.stop)), h("span", null, `risk ${x.risk_pct}%`)),
-      h("div", null, h("span", null, `Target 1:${x.rr}`), h("b", { class: "pos" }, px(x.target)), h("span", null, `exit by ${x.max_days} days`))),
-    h("div", { class: "parts" }, Object.keys(PART_MAX).map((k) => h("div", null, h("span", null, PART_LABEL[k]),
-      h("span", { class: "bar" }, h("b", { style: `width:${Math.max(0, Math.min(100, ((x.parts || {})[k] || 0) / PART_MAX[k] * 100))}%` })),
-      h("em", null, `${Math.round((x.parts || {})[k] || 0)}/${PART_MAX[k]}`)))),
+      x.trail_atr
+        ? h("div", null, h("span", null, "Exit"), h("b", null, "Trailing"), h("span", null, `${x.trail_atr} ATR below the high`))
+        : h("div", null, h("span", null, `Target 1:${x.rr}`), h("b", { class: "pos" }, px(x.target)), h("span", null, `exit by ${x.max_days} days`))),
+    h("div", { class: "parts" }, Object.keys(partMax(x)).map((k) => h("div", null, h("span", null, k === "macro" && x.part_max ? "Sector" : PART_LABEL[k]),
+      h("span", { class: "bar" }, h("b", { style: `width:${Math.max(0, Math.min(100, ((x.parts || {})[k] || 0) / partMax(x)[k] * 100))}%` })),
+      h("em", null, `${Math.round((x.parts || {})[k] || 0)}/${partMax(x)[k]}`)))),
     h("ul", { class: "reasons" }, (x.reasons || []).map((r) => h("li", null, r))),
     (x.warns || []).length ? h("ul", { class: "warns" }, x.warns.map((w) => h("li", null, w))) : null,
     tab ? aiIdea(tab, x) : null,
@@ -685,7 +693,9 @@ async function viewUS(app) {
   const d = await doc("gm_us");
   if (!d) return missing(app, "US equity data");
   const t = d.trend || {}, se = d.sentiment || {}, b = d.breadth || {};
-  const v = (d.views || {})[state.view];
+  const v = (d.views || {}).trend;
+  const N5 = Math.min(5, (v && v.ideas || []).length) || 5;
+  const running = (await loadIdeas().catch(() => [])).filter((r) => r.tab === "us" && r.view === "trend" && r.status === "open");
   const QC = { Leading: "q-leading", Weakening: "q-weakening", Lagging: "q-lagging", Improving: "q-improving" };
   const secCols = [
     { k: "name", label: "Sector", l: true, fmt: (r) => h("span", { class: "name" }, r.name, h("small", null, r.etf)) },
@@ -715,19 +725,21 @@ async function viewUS(app) {
           stat("Above 200-day avg", isNum(b.above200) ? `${b.above200}%` : "–"),
           stat("New 52w highs / lows", `${b.new_highs} / ${b.new_lows}`),
           stat("Up / down today", `${b.adv} / ${b.dec}`)))),
-    section(`Top ${(v && v.ideas || []).length || 10} ideas`, state.view === "swing" ? "Daily candles; weekly trend as filter. Target 1:2, exit after 14 days. Long only." : "Daily candles with the 50 EMA and momentum leaders; weekly trend as filter. Target 1:3, exit after 90 days. Long only.",
-      h("div", { class: "filters" }, viewSeg()), ideasBlock(v, "D", null, "us"),
-      v && (v.more || []).length ? h("details", { class: "run" }, h("summary", null, `${v.more.length} more setups`), panel(table("usmore", [
-        { k: "symbol", label: "Stock", l: true, fmt: (r) => h("span", { class: "name" }, r.symbol, " ", tvLink(r.tv, "D", "↗"), h("small", null, `${r.name} · ${r.sector || ""}`)) },
-        { k: "setup_name", label: "Setup", l: true }, { k: "score", label: "Score", fmt: (r) => meterBar(r.score) },
-        { k: "entry", label: "Entry", fmt: (r) => px(r.entry) }, { k: "stop", label: "Stop", fmt: (r) => px(r.stop) },
-        { k: "target", label: "Target", fmt: (r) => px(r.target) }, { k: "risk_pct", label: "Risk", fmt: (r) => `${r.risk_pct}%` },
-      ], v.more))) : null),
+    section(`Top ${N5} ideas`, `Momentum stocks and early trend starts in one list, best score first (${v ? v.count : 0} stocks qualified). Long only, daily candles. No fixed target: the stop follows the price up.`,
+      ideasBlock(v, "D", "No stock qualifies on the latest candle. That is normal in a weak market: the rules wait for leaders and fresh trend starts.", "us")),
+    section("Stops now", "Earlier Top 5 ideas that are still running, with today's trailing stop. It moves up after each US close and never down.",
+      running.length ? panel(table("usrun", [
+        { k: "symbol", label: "Stock", l: true, fmt: (r) => h("span", { class: "name" }, r.symbol, " ", chartBtn(r.symbol, "D"), h("small", null, SETUP[r.setup] || r.setup)) },
+        { k: "entry_ts", label: "Entered", l: true, fmt: (r) => dayMon(r.entry_ts) }, { k: "entry", label: "Entry", fmt: (r) => px(+r.entry) },
+        { k: "last_price", label: "Last close", fmt: (r) => (r.last_price ? px(+r.last_price) : "–") },
+        { k: "last_pct", label: "Gain", sort: (r) => +r.last_pct, fmt: (r) => h("span", { class: sign(+r.last_pct) }, r.last_pct === null || r.last_pct === undefined ? "–" : pct(+r.last_pct, 1)) },
+        { k: "stop_now", label: "Stop now", sort: (r) => +((r.info || {}).stop_now || r.stop), fmt: (r) => px(+((r.info || {}).stop_now || r.stop)) },
+      ], running, { sort: { k: "last_pct", dir: "desc" } })) : h("p", { class: "empty" }, "None yet. Ideas appear here from the day after they are logged.")),
     longTermSection(d.longterm, ltNotes),
     section("Sector money flow", "Rotation vs the S&P 500 (RRG-style): Leading → Weakening → Lagging → Improving. Flow score = 40% relative strength + 30% Chaikin money flow + 30% rotation.",
       panel(table("sectors", secCols, (d.sectors || []).filter((x) => !x.style)))),
     section("Style flow", "Growth, small caps, equal-weight and Dow vs the S&P 500", panel(table("style", secCols.map((c) => (c.k === "name" ? { ...c, label: "Style" } : c)).filter((c) => c.k !== "breadth50"), (d.sectors || []).filter((x) => x.style)))),
-    section("Momentum leaders", "Top 10% relative strength over 3–6 months and in an uptrend: a watchlist, not entries",
+    h("details", { class: "run" }, h("summary", null, "Momentum leaders watchlist (top 10% strength over 3–6 months; not entries)"),
       panel(table("leaders", [
         { k: "symbol", label: "Stock", l: true, fmt: (r) => h("span", { class: "name" }, r.symbol, " ", tvLink(r.symbol, "D", "↗"), h("small", null, `${r.name} · ${r.sector}`)) },
         { k: "rs", label: "RS rank", fmt: (r) => `${Math.round(r.rs * 100)}` }, { k: "price", label: "Price", fmt: (r) => px(r.price) },
@@ -798,7 +810,6 @@ async function viewRecord(app) {
   };
   const tot = agg(done);
   const TAB = { crypto: "Crypto", commodities: "Commodities", us: "US equity" };
-  const SETUP = { BO: "Base breakout", PB: "Trend pullback", ML: "Momentum leader", BD: "Base breakdown", PS: "Rally into resistance (short)" };
   const group = (title, keyFn, labelFn) => {
     const g = {};
     done.forEach((r) => { (g[keyFn(r)] ||= []).push(r); });
@@ -813,28 +824,28 @@ async function viewRecord(app) {
   const status = (r) => {
     if (r.status === "pending") return h("span", { class: "muted" }, "waiting for the next candle");
     if (r.status === "open") return h("span", null, "open ", h("span", { class: sign(r.last_pct) }, isNum(+r.last_pct) && r.last_pct !== null ? pct(+r.last_pct, 2) : ""));
-    return h("span", { class: `res-tag ${r.result}` }, r.result);
+    return h("span", { class: `res-tag ${r.result}` }, r.result === "trail" ? "trailing stop" : r.result);
   };
   render(app,
-    pageHead("Track record", "Every idea scoring 50 or more is logged once, filled at the open of the next candle (no look-ahead) and closed at its stop, target or time exit on the same timeframe."),
+    pageHead("Track record", "Every idea scoring 50 or more (US: each day's Top 5) is logged once, filled at the open of the next candle (no look-ahead) and closed at its stop, target or time exit on the same timeframe. US Top 5 ideas have no target: they close at the trailing stop."),
     err ? h("div", { class: "banner" }, `Could not load: ${err}`) : null,
     h("div", { class: "filters" }, seg("recTab", state.recTab, [["all", "All"], ["crypto", "Crypto"], ["commodities", "Commodities"], ["us", "US equity"]]),
-      seg("recView", state.recView, [["all", "Both views"], ["swing", "Swing"], ["positional", "Positional"]])),
+      seg("recView", state.recView, [["all", "All views"], ["swing", "Swing"], ["positional", "Positional"], ["trend", "US Top 5"]])),
     h("div", { class: "stats" },
       stat("Finished", tot.n, `${openN} open or waiting`), stat("Win rate", isNum(tot.win) ? `${Math.round(tot.win)}%` : "–"),
       stat("Average", pct(tot.avg, 2), "per idea, before costs", sign(tot.avg)), stat("Average R", isNum(tot.r) ? tot.r.toFixed(2) : "–", "result ÷ risk to the stop"),
       stat("Profit factor", isNum(tot.pf) ? tot.pf.toFixed(2) : "–", "gains ÷ losses")),
     h("p", { class: "note" }, "Stop and target are checked on every candle's high and low; a candle that touches both is \"unclear\" and left out of every number. Gaps through a level exit at the open. Small groups (under 10) are greyed: too few to judge."),
-    group("By tab and view", (r) => `${r.tab}|${r.view}`, (k) => { const [a, b2] = k.split("|"); return `${TAB[a] || a} · ${b2}`; }),
+    group("By tab and view", (r) => `${r.tab}|${r.view}`, (k) => { const [a, b2] = k.split("|"); return `${TAB[a] || a} · ${VIEW_NAME[b2] || b2}`; }),
     group("By setup", (r) => `${r.setup}|${r.side}`, (k) => { const [a, b2] = k.split("|"); return `${SETUP[a] || a} (${b2.toLowerCase()})`; }),
     group("By score", (r) => band(+r.score), (k) => `Score ${k}`),
     section("All logged ideas", null, panel(table("rec", [
       { k: "signal_ts", label: "Signal", l: true, fmt: (r) => when(r.signal_ts) },
-      { k: "tab", label: "Tab", l: true, fmt: (r) => `${TAB[r.tab] || r.tab} · ${r.view}` },
+      { k: "tab", label: "Tab", l: true, fmt: (r) => `${TAB[r.tab] || r.tab} · ${VIEW_NAME[r.view] || r.view}` },
       { k: "symbol", label: "Symbol", l: true, fmt: (r) => h("span", { class: "name" }, r.symbol, h("small", null, `${SETUP[r.setup] || r.setup} · ${r.tf}`)) },
       { k: "side", label: "Side", l: true, fmt: (r) => sideTag(r.side) }, { k: "score", label: "Score" },
       { k: "entry", label: "Entry", fmt: (r) => (r.entry ? px(+r.entry) : `${px(+r.planned_entry)}*`) },
-      { k: "stop", label: "Stop", fmt: (r) => px(+r.stop) }, { k: "target", label: "Target", fmt: (r) => px(+r.target) },
+      { k: "stop", label: "Stop", fmt: (r) => px(+r.stop) }, { k: "target", label: "Target", fmt: (r) => (r.target === null || r.target === undefined ? "trailing" : px(+r.target)) },
       { k: "status", label: "Status", l: true, fmt: status },
       { k: "net_pct", label: "Result", fmt: (r) => h("span", { class: sign(+r.net_pct) }, r.net_pct !== null && r.net_pct !== undefined ? pct(+r.net_pct, 2) : "–"), sort: (r) => (r.net_pct === null ? null : +r.net_pct) },
       { k: "r_mult", label: "R", fmt: (r) => (r.r_mult !== null && r.r_mult !== undefined ? (+r.r_mult).toFixed(2) : "–"), sort: (r) => (r.r_mult === null ? null : +r.r_mult) },
@@ -849,7 +860,7 @@ function viewReadme(app) {
   render(app, pageHead("Readme", "How every score and idea is made. All numbers live in gmd/config.py: untested starting values, to be judged in the Track record."),
     blk("Data and timing",
       li("Hourly job (about 7 minutes past every hour, every day): market data and FRED, news, FII flows, Global macro, Money flow, Crypto, Commodities, Track record for crypto and commodities."),
-      li("US scan once a day after the US close (about 3:10 am IST, Tuesday–Saturday): S&P 500 + Nasdaq 100, sectors, Top 10 ideas, Track record for US ideas."),
+      li("US scan once a day after the US close (about 3:10 am IST, Tuesday–Saturday): S&P 500 + Nasdaq 100, sectors, Top 5 ideas, Track record for US ideas."),
       li("Sources are free and unofficial (Yahoo Finance, FRED, CoinGecko, alternative.me, NSE, RSS feeds). When one fails the run carries on and lists the problem at the top of the tab."),
       li("Only completed candles are used for ideas: the last 4-hour or daily candle still forming is ignored.")),
     blk("Global macro tab: asset-class cards and history",
@@ -880,13 +891,21 @@ function viewReadme(app) {
       li("Momentum 0–100: 50 + 25 × tanh(risk-adjusted return / 6) + 15 for an uptrend (−15 downtrend) + up to ±10 from Chaikin money flow. Risk-adjusted return = (30% 1m + 40% 3m + 30% 6m) ÷ volatility × 10."),
       li("Macro fit 0–100: weighted factors, e.g. gold = falling real yields 30%, weaker dollar 25%, risk-off 15%, gold news 15%, rising inflation 15%; crypto = global risk 30%, Fed liquidity 20%, weaker dollar 20%, falling yields 10%, crypto news 20%."),
       li("Score = 55% momentum + 45% macro fit. 62+ Overweight, below 45 Underweight. Suggested mix = base mix (Indian equity 35, US equity 15, US bonds 5, FD 20, gold 12, silver 5, crypto 8) × (1 + 0.5 × (score − 50) / 50), rescaled to 100%.")),
-    blk("Trade ideas (Crypto, Commodities, US equity)",
-      li("Swing: 4-hour candles for crypto and commodities, daily for US stocks; target 1:2, exit after 14 days. Positional: daily candles; target 1:3, exit after 90 days."),
+    blk("US Top 5 ideas (from 31 Dec 2026; replaces the US Swing and Positional lists)",
+      li("Momentum: price above the 50 EMA, 50 EMA above a rising 200 EMA; 3 to 6-month strength in the top 20% of the scanned stocks; within 10% of the 1-year high; a new 20-day closing high."),
+      li("Early trend: at least a quarter of the last 6 months in a weak phase (price or 50 EMA below the 200 EMA); now a close above both, 20 EMA over a rising 50 EMA, the first 50-day high in 40 sessions, and 1-month strength in the top 30%."),
+      li("A signal can stay on the list for 5 sessions while the price is within 1.5 ATR of the signal close and has not fallen back below the breakout level."),
+      li("Score 0–100 = price strength only. Momentum: rank of the 3 and 6-month move (40% each) plus the 1-month move (20%). Early trend: half the 1-month rank, half how fast the rank improved in a month. The best 5 are shown and logged; both kinds compete."),
+      li("Exit: no target. The stop starts 6 ATR below the close and follows the highest close up at that distance, once a day after the US close; it never moves down. Safety limit 1 year."),
+      li("Backtest __BT__"),
+      li("My trades does not move your stop by itself: copy \"Stops now\" into your trade when it moves.")),
+    blk("Trade ideas (Crypto and Commodities)",
+      li("Swing: 4-hour candles; target 1:2, exit after 14 days. Positional: daily candles; target 1:3, exit after 90 days."),
       li("Base breakout: a sideways base (swing 8–30 candles within 3× ATR; positional 15–60 within 4.5× ATR; first-to-last close within half the range), then a candle with body ≥ 50% closing 0.1 ATR beyond the base and the 50 EMA, previous close still inside. Stop beyond the base (or the breakout candle if the base is deeper than the stop limit)."),
       li("Trend pullback: uptrend (4 of 5: price over 20 EMA, over 50 EMA, 20 over 50, 50 over 200, 50 EMA rising), a dip to the 20 EMA (swing) or 50 EMA (positional) within 0.5 ATR in the last 5 candles after holding above it, then a bullish candle closing above the previous high. RSI 38–68. Stop below the pullback low."),
       li("Momentum leader (positional, long only): new 50-day closing high within 5% of the 1-year high, uptrend above the 200 EMA, relative strength in the top 30% of its group."),
-      li("US equity: long only. Crypto and commodities: longs and the mirror shorts (base breakdown, rally into a falling EMA). Crypto shorts need perpetual futures: every crypto short carries a squeeze warning, positional ones a funding-fee warning; Euphoria alerts only add warnings to longs."),
-      li("Score 0–100: trend 25 (trend points + ADX), momentum 20 (relative strength vs the group: crypto vs BTC, US vs the other stocks; RSI zone), setup quality 25, volume 10 (breakout volume vs 20-candle average), macro fit 20 (from Money flow; US stocks blend in their sector's flow score). Against the higher-timeframe trend: −5 and a warning."),
+      li("Longs and the mirror shorts (base breakdown, rally into a falling EMA). Crypto shorts need perpetual futures: every crypto short carries a squeeze warning, positional ones a funding-fee warning; Euphoria alerts only add warnings to longs."),
+      li("Score 0–100: trend 25 (trend points + ADX), momentum 20 (relative strength vs the group; RSI zone), setup quality 25, volume 10 (breakout volume vs 20-candle average), macro fit 20 (from Money flow). Against the higher-timeframe trend: −5 and a warning."),
       li("Ideas scoring 50+ are logged in the Track record; lower ones show as \"watch only\".")),
     blk("My trades",
       li("Your own trades (table gm_trades): add one by hand, or press \"I took this trade\" on any idea card and enter your real fill and quantity."),
@@ -1139,7 +1158,7 @@ function tookIdea(tab, x) {
   const r = (v) => (isNum(v) ? +v.toFixed(Math.abs(v) >= 1 ? 2 : 6) : null);   // tidy prices for the form
   tradeDialog({ asset: tab, symbol: x.symbol, name: x.name || null, side: x.side, view: x.view, setup: x.setup_name || x.setup,
     entry: r(x.entry), stop: r(x.stop), target: r(x.target), yahoo: x.yahoo || null, tv: x.tv || null,
-    source: `${x.view === "positional" ? "Positional" : "Swing"} idea` }, () => { location.hash = "#/trades"; });
+    source: x.view === "trend" ? `US Top 5 idea (${x.setup_name})` : `${x.view === "positional" ? "Positional" : "Swing"} idea` }, () => { location.hash = "#/trades"; });
 }
 function tradesLive(t, tp) {
   const p = tp && tp.prices && tp.prices[String(t.id)];

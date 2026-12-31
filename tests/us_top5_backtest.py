@@ -239,7 +239,7 @@ def main():
     if "--grid" in sys.argv:
         return grid(locals())
 
-    def run(k=4.0, only=None, mkt=False, top=5, rand=None, min_score=0):
+    def run(k=C.T5_TRAIL_ATR, only=None, mkt=False, top=5, rand=None, min_score=0):
         busy, rows = {}, []
         rg = np.random.default_rng(rand) if rand is not None else None
         for i in range(start, len(ix) - 1):
@@ -283,9 +283,14 @@ def main():
             print("  ", a, b)
         return t
 
-    base = show("TOP5 trail 4 ATR", run())
-    for kk in (2.5, 3.0, 5.0, 6.0):
-        show(f"TOP5 trail {kk} ATR", run(kk))
+    base = show("LIVE RULES Top 5", run())
+    b, cnt = basket(base, close)
+    b = b.iloc[start:]
+    print("basket of all open Top 5 trades", perf(b), perf(b[b.index < SPLIT]), perf(b[b.index >= SPLIT]), "open", round(cnt[start:].mean()))
+    print("basket by year", ((1 + b).groupby(b.index.year).prod() * 100 - 100).round(1).to_dict())
+    print("SPY by year", ((1 + sc_.pct_change().iloc[start:]).groupby(ix[start:].year).prod() * 100 - 100).round(1).to_dict())
+    print("first stop distance %", (atr[base.i, [cols.index(x) for x in base.sym]] * C.T5_TRAIL_ATR / base.entry * 100).describe().round(1).to_dict())
+    print("worst", base.sort_values("net").head(6)[["date", "sym", "net"]].to_string())
     show("TOP5 only when SPY > 200-day", run(mkt=True))
     show("Momentum only (top 5)", run(only=False))
     show("Early trend only (top 5)", run(only=True))

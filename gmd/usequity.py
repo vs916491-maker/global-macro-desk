@@ -1,5 +1,5 @@
 """US Equity tab: trend and sentiment scores, breadth, sector / style money flow, and the
-Top 10 ideas (Swing and Positional, long only) from the S&P 500 + Nasdaq 100, daily candles."""
+Top 5 ideas (momentum and early trend, long only) from the S&P 500 + Nasdaq 100, daily candles."""
 
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ import pandas as pd
 
 from . import config as C
 from . import macro as M
-from . import setups, sources, ta
+from . import sources, ta, trend5
 
 
 def analyse(macro: dict, us_fit: float, cached_universe: list[dict] | None) -> tuple[dict, dict, list[dict]]:
@@ -52,10 +52,9 @@ def analyse(macro: dict, us_fit: float, cached_universe: list[dict] | None) -> t
         if last < C.US_MIN_PRICE or dv < C.US_MIN_DOLLAR_VOL:
             continue
         r3, r6, r1 = ta.ret(c, 91), ta.ret(c, 182), ta.ret(c, 30)
-        rs_raw[sym] = {"pos": 0.4 * (r3 or 0) + 0.6 * (r6 or 0), "swing": 0.5 * (r1 or 0) + 0.5 * (r3 or 0)}
+        rs_raw[sym] = {"pos": 0.4 * (r3 or 0) + 0.6 * (r6 or 0)}
         prep[sym] = (df, dv, r1, r3, r6)
     rs_pos = pd.Series({k: v["pos"] for k, v in rs_raw.items()}).rank(pct=True).to_dict()
-    rs_sw = pd.Series({k: v["swing"] for k, v in rs_raw.items()}).rank(pct=True).to_dict()
     breadth = {"n": n, "above50": round(100 * a50 / n, 1) if n else None, "above200": round(100 * a200 / n, 1) if n else None,
                "new_highs": int(nh), "new_lows": int(nl), "adv": int(adv), "dec": int(dec),
                "sectors": {k: round(100 * v[0] / v[1]) for k, v in sec_b.items() if v[1] >= 5 and k}}
@@ -126,42 +125,25 @@ def analyse(macro: dict, us_fit: float, cached_universe: list[dict] | None) -> t
     label = None if senti is None else ("Extreme fear" if senti < 20 else "Fear" if senti < 40 else "Neutral" if senti < 60
                                         else "Greed" if senti < 80 else "Extreme greed")
 
-    # ---------------- ideas
-    spy_w = ta.trend_state(ta.add(ta.weekly(spy), 20))
-    views, frames, leaders = {"swing": [], "positional": []}, {}, []
+    # ---------------- ideas: one Top 5 list (momentum + early trend, trailing stop; rules in trend5.py)
+    spy_ok = float(spy_c.iloc[-1]) > float(spy_c.tail(200).mean())
+    found = trend5.ideas({k: v[0] for k, v in prep.items()}, meta, spy_ok)
+    # price frames for the Track record (swing/positional = ideas logged before the Top 5 list)
+    frames = {(v, k): x[0] for k, x in prep.items() for v in (C.T5_VIEW, "swing", "positional")}
+    leaders = []
     for sym, (df, dv, r1, r3, r6) in prep.items():
-        m = meta[sym]
-        sec = m.get("sector") or ""
-        fit = 0.5 * us_fit + 0.5 * sec_score.get(_etf_name(sec), 50)
-        wk = ta.weekly(df)
-        wt = ta.trend_state(ta.add(wk, 20)) if len(wk) >= 60 else {"state": "unknown"}
-        base = {"symbol": sym, "name": m.get("name", sym), "fit": fit, "tv": sym, "yahoo": sym, "max_risk_pct": 10, "htf": wt, "htf_name": "weekly",
-                "tf": "1d", "extra_warns": [] if spy_w["state"] != "down" else ["S&P 500 weekly trend is down"]}
-        d20 = ta.add(df, 20)
-        d50 = ta.add(df, 50)
-        frames[("swing", sym)] = df
-        frames[("positional", sym)] = df
-        for idea in setups.find(d20, "swing", {**base, "rs": rs_sw.get(sym)}):
-            idea.update({"sector": sec, "dollar_vol": round(dv / 1e6)})
-            views["swing"].append(idea)
-        for idea in setups.find(d50, "positional", {**base, "rs": rs_pos.get(sym)}):
-            idea.update({"sector": sec, "dollar_vol": round(dv / 1e6)})
-            views["positional"].append(idea)
-        if rs_pos.get(sym, 0) >= 0.9:
-            t = ta.trend_state(d50)
-            if t["state"] == "up":
-                leaders.append({"symbol": sym, "name": m.get("name", sym), "sector": sec, "rs": round(rs_pos[sym], 2),
-                                "m1": round(r1 or 0, 1), "m3": round(r3 or 0, 1), "m6": round(r6 or 0, 1),
-                                "from_high": round((float(df.Close.iloc[-1]) / float(df.High.tail(252).max()) - 1) * 100, 1),
-                                "price": round(float(df.Close.iloc[-1]), 2)})
-    for v in views:
-        views[v].sort(key=lambda x: x["score"], reverse=True)
+        if rs_pos.get(sym, 0) >= 0.9 and ta.trend_state(ta.add(df, 50))["state"] == "up":
+            m = meta[sym]
+            leaders.append({"symbol": sym, "name": m.get("name", sym), "sector": m.get("sector") or "", "rs": round(rs_pos[sym], 2),
+                            "m1": round(r1 or 0, 1), "m3": round(r3 or 0, 1), "m6": round(r6 or 0, 1),
+                            "from_high": round((float(df.Close.iloc[-1]) / float(df.High.tail(252).max()) - 1) * 100, 1),
+                            "price": round(float(df.Close.iloc[-1]), 2)})
     leaders.sort(key=lambda x: x["rs"], reverse=True)
     doc = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "asof": spy.index[-1].strftime("%Y-%m-%d"),
            "trend": trend, "sentiment": {"score": senti, "label": label, "parts": parts}, "breadth": breadth,
            "sectors": sectors, "fit": round(us_fit), "universe": len(meta), "scanned": len(prep),
-           "views": {k: {"ideas": v[:C.US_TOP_N], "more": v[C.US_TOP_N:C.US_TOP_N + 15], "count": len(v)} for k, v in views.items()},
+           "views": {C.T5_VIEW: {"ideas": found[:C.T5_N], "count": len(found)}},
            "leaders": leaders[:25]}
     return doc, frames, uni
 

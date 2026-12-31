@@ -134,10 +134,12 @@ def ideas(data: dict[str, pd.DataFrame], meta: dict[str, dict], spy_ok: bool = T
         else:
             why = [f"new 20-day high, {abs(x.from_high) * 100:.1f}% below the 1-year high",
                    f"3 to 6-month strength: top {max(1, round(100 - rs * 100))}% of the scanned stocks"]
+        why.append(f"price change: 1 month {x.r21 * 100:+.0f}%, 3 months {x.r63 * 100:+.0f}%, 6 months {x.r126 * 100:+.0f}%")
+        why.append(f"sector strength rank {p['sector'].at[t, s] * 100:.0f}/100")
         why.append("signal on the latest candle" if age == 0 else f"signal {age} session{'s' if age > 1 else ''} ago, price still near it")
         warns = []
         if not spy_ok:
-            warns.append("S&P 500 is below its 200-day average: breakouts fail more often")
+            warns.append("S&P 500 is below its 200-day average")
         if x.rsi > 75:
             warns.append(f"RSI {x.rsi:.0f}: stretched")
         if x.ext > 5:
@@ -145,16 +147,16 @@ def ideas(data: dict[str, pd.DataFrame], meta: dict[str, dict], spy_ok: bool = T
         if vr == vr and vr < 1:
             warns.append("signal-day volume below average")
         risk = (entry - stop) / entry * 100
-        if risk > 12:
+        if risk > 20:
             warns.append(f"wide stop ({risk:.1f}%): use a smaller size")
         out.append({"symbol": s, "name": meta.get(s, {}).get("name", s), "sector": meta.get(s, {}).get("sector") or "",
                     "side": "Long", "setup": "ET" if et else "MO", "setup_name": SETUP_NAME["ET" if et else "MO"],
                     "view": C.T5_VIEW, "tf": "1d", "candle": t.isoformat(), "signal": sig_ts.strftime("%Y-%m-%d"), "age": age,
                     "entry": round(entry, 4), "stop": round(stop, 4), "target": None, "risk_pct": round(risk, 2), "rr": None,
                     "trail_atr": C.T5_TRAIL_ATR, "max_days": C.T5_MAX_DAYS, "score": int(round(sc)),
-                    "parts": {**{k: round(float(v.at[t, s]), 1) for k, v in p["parts"].items()},
+                    "parts": {**{k: round(float(v.at[t, s]), 1) for k, v in p["parts"].items() if C.T5_W[k]},
                               "vol_ratio": None if vr != vr else round(float(vr), 2)},
-                    "part_max": C.T5_W, "reasons": why, "warns": warns,
+                    "part_max": {k: w for k, w in C.T5_W.items() if w}, "reasons": why, "warns": warns,
                     "trend": "up", "rsi": round(float(x.rsi), 1), "tv": s, "yahoo": s, "dollar_vol": round(float(x.dvol) / 1e6),
                     "level": round(float(p["level"].at[t, s]), 4), "logged": True, "_s": float(sc)})
     out.sort(key=lambda i: -i.pop("_s"))
