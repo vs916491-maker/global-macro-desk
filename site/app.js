@@ -705,7 +705,7 @@ function themeSection(d, secCols) {
       (r.stocks || []).length ? h("div", { class: "meta" }, cls === "out" ? "Weakest: " : "Leading: ", leaders(r, cls === "out" ? "weak" : "stocks")) : null))) : h("p", { class: "empty" }, none));
   const cols = secCols.filter((c) => c.k !== "breadth50" && c.k !== "m1").map((c) => (c.k === "name" ? { ...c, label: "Theme", fmt: (r) => h("span", { class: "name" }, r.name, " ", tvLink(r.etf, "D", "↗"), h("small", null, `${r.etf} · ${r.family}`)) } : c));
   cols.push({ k: "up", label: "Stocks up 1m", sort: (r) => (r.n ? r.up / r.n : null), fmt: (r) => (r.n ? `${r.up} of ${r.n}` : "–") },
-    { k: "lead", label: "Leading stocks (1 m)", l: true, nosort: true, fmt: (r) => h("span", null, leaders(r)) });
+    { k: "lead", label: "Leading stocks (1 m)", l: true, nosort: true, fmt: (r) => h("span", null, leaders({ stocks: (r.stocks || []).slice(0, 2) })) });
   return section("Where money is moving", "31 themes, each measured on a traded ETF. The number is the flow score (0–100); the arrow is its change in 1 week.",
     h("div", { class: "grid2" },
       list("Money coming in", "in", pick(["Money in", "Early buying"]), "No theme has both rising strength and buying volume now."),
