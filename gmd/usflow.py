@@ -14,16 +14,16 @@ from . import ta
 QV = {"Leading": 1, "Improving": 0.65, "Weakening": 0.35, "Lagging": 0}
 
 
-def label(score: float, cmf: float | None, rs1m: float | None) -> str:
+def label(score: float, cmf: float | None, rs1m: float | None, quadrant: str | None) -> str:
     if cmf is None:
         return "Neutral"
-    if cmf >= C.FLOW_CMF:
-        if score >= C.FLOW_IN:
+    if cmf >= C.FLOW_CMF:                       # buying volume
+        if score >= C.FLOW_IN and (rs1m or 0) > 0:
             return "Money in"
-        return "Early buying" if (rs1m or 0) > 0 else "Neutral"
-    if score >= C.FLOW_IN:
-        return "Price only" if cmf < 0 else "Neutral"
-    return "Money out" if score < C.FLOW_OUT and cmf < 0 else "Neutral"
+        return "Early buying" if quadrant in ("Leading", "Improving") else "Neutral"
+    if score >= C.FLOW_IN:                      # strong price, volume does not confirm
+        return "Price only"
+    return "Money out" if score < C.FLOW_OUT and cmf <= -C.FLOW_CMF else "Neutral"
 
 
 def rows(names: dict[str, str], data: dict[str, pd.DataFrame], spy_c: pd.Series, back: int = 0) -> list[dict]:
@@ -53,7 +53,7 @@ def rows(names: dict[str, str], data: dict[str, pd.DataFrame], spy_c: pd.Series,
         q = QV.get((s["rrg"] or {}).get("quadrant"), 0.5)
         cmq = 0.5 if s["cmf"] is None else max(0, min(1, 0.5 + s["cmf"] * 3))
         s["flow_score"] = round(100 * (0.4 * float(rk[s["etf"]]) + 0.3 * cmq + 0.3 * q))
-        s["flow"] = label(s["flow_score"], s["cmf"], s["rs1m"])
+        s["flow"] = label(s["flow_score"], s["cmf"], s["rs1m"], (s["rrg"] or {}).get("quadrant"))
         for k in ("w1", "m1", "m3", "obv"):
             s[k] = None if s[k] is None else round(s[k], 2)
     return sorted(out, key=lambda s: -s["flow_score"])
@@ -67,7 +67,7 @@ def with_change(names, data, spy_c) -> list[dict]:
 
 
 def themes(data: dict[str, pd.DataFrame], spy_c: pd.Series) -> list[dict]:
-    """Theme rows with their family and the strongest scanned stocks of the theme (1-month move)."""
+    """Theme rows with their family and the strongest and weakest scanned stocks of the theme (1-month move)."""
     out = with_change({k: v[0] for k, v in C.US_THEMES.items()}, data, spy_c)
     for s in out:
         _, s["family"], members = C.US_THEMES[s["etf"]]
@@ -78,5 +78,5 @@ def themes(data: dict[str, pd.DataFrame], spy_c: pd.Series) -> list[dict]:
             if r is not None:
                 mv.append({"s": m, "m1": round(r, 1)})
         mv.sort(key=lambda x: -x["m1"])
-        s["stocks"], s["up"], s["n"] = mv[:3], sum(x["m1"] > 0 for x in mv), len(mv)
+        s["stocks"], s["weak"], s["up"], s["n"] = mv[:3], mv[::-1][:3], sum(x["m1"] > 0 for x in mv), len(mv)
     return out
