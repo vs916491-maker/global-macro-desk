@@ -1003,5 +1003,227 @@
    "risk_pct": 9.0,
    "rr": 3.0
   }
+ },
+ {
+  "id": 25,
+  "done": false,
+  "key": "us|trend|T134|Long|MO|2026-12-31T00:00",
+  "tab": "us",
+  "view": "trend",
+  "symbol": "T134",
+  "name": "T134 Inc",
+  "side": "Long",
+  "setup": "MO",
+  "score": 100,
+  "tf": "1d",
+  "signal_ts": "2026-12-31T00:00:00Z",
+  "entry_after": "2026-12-31T06:45:00Z",
+  "planned_entry": 978.148,
+  "stop": 803.3438,
+  "target": null,
+  "status": "open",
+  "max_days": 365,
+  "info": {
+   "parts": {
+    "momentum": 99.7,
+    "vol_ratio": 0.22
+   },
+   "reasons": [
+    "new 20-day high, 1.9% below the 1-year high",
+    "3 to 6-month strength: top 1% of the scanned stocks",
+    "price change: 1 month +21%, 3 months +37%, 6 months +101%",
+    "sector strength rank 75/100",
+    "signal 3 sessions ago, price still near it"
+   ],
+   "warns": [
+    "signal-day volume below average"
+   ],
+   "trend": "up",
+   "yahoo": "T134",
+   "sector": "Energy",
+   "risk_pct": 17.87,
+   "rr": null,
+   "trail_atr": 6.0,
+   "stop_now": 883.68
+  },
+  "entry": 978.148,
+  "entry_ts": "2026-12-31T06:45:00Z",
+  "last_price": 1099.44,
+  "last_pct": 12.4
+ },
+ {
+  "id": 26,
+  "done": false,
+  "key": "us|trend|T277|Long|MO|2026-12-31T00:00",
+  "tab": "us",
+  "view": "trend",
+  "symbol": "T277",
+  "name": "T277 Inc",
+  "side": "Long",
+  "setup": "MO",
+  "score": 99,
+  "tf": "1d",
+  "signal_ts": "2026-12-31T00:00:00Z",
+  "entry_after": "2026-12-31T06:45:00Z",
+  "planned_entry": 1759.4251,
+  "stop": 1464.4835,
+  "target": null,
+  "status": "open",
+  "max_days": 365,
+  "info": {
+   "parts": {
+    "momentum": 99.4,
+    "vol_ratio": 1.48
+   },
+   "reasons": [
+    "new 20-day high, 1.0% below the 1-year high",
+    "3 to 6-month strength: top 1% of the scanned stocks",
+    "price change: 1 month +10%, 3 months +25%, 6 months +110%",
+    "sector strength rank 25/100",
+    "signal 1 session ago, price still near it"
+   ],
+   "warns": [],
+   "trend": "up",
+   "yahoo": "T277",
+   "sector": "Financials",
+   "risk_pct": 16.76,
+   "rr": null,
+   "trail_atr": 6.0,
+   "stop_now": 1464.48
+  },
+  "entry": 1759.4251,
+  "entry_ts": "2026-12-31T06:45:00Z",
+  "last_price": 1813.97,
+  "last_pct": 3.1
+ },
+ {
+  "id": 27,
+  "done": false,
+  "key": "us|trend|T051|Long|ET|2026-12-31T00:00",
+  "tab": "us",
+  "view": "trend",
+  "symbol": "T051",
+  "name": "T051 Inc",
+  "side": "Long",
+  "setup": "ET",
+  "score": 99,
+  "tf": "1d",
+  "signal_ts": "2026-12-31T00:00:00Z",
+  "entry_after": "2026-12-31T06:45:00Z",
+  "planned_entry": 203.6234,
+  "stop": 167.0045,
+  "target": null,
+  "status": "open",
+  "max_days": 365,
+  "info": {
+   "parts": {
+    "momentum": 98.6,
+    "vol_ratio": 0.43
+   },
+   "reasons": [
+    "first 50-day high in 40+ sessions, after 25% of the last 6 months in a weak phase",
+    "1-month strength: top 3% of the scanned stocks",
+    "strength rank up 42 places in a month",
+    "price change: 1 month +19%, 3 months +7%, 6 months +18%",
+    "sector strength rank 50/100",
+    "signal 3 sessions ago, price still near it"
+   ],
+   "warns": [
+    "signal-day volume below average"
+   ],
+   "trend": "up",
+   "yahoo": "T051",
+   "sector": "Health Care",
+   "risk_pct": 17.98,
+   "rr": null,
+   "trail_atr": 6.0,
+   "stop_now": 167.0
+  },
+  "entry": 203.6234,
+  "entry_ts": "2026-12-31T06:45:00Z",
+  "last_price": 199.14,
+  "last_pct": -2.2
+ },
+ {
+  "id": 28,
+  "done": false,
+  "key": "us|trend|T259|Long|MO|2026-12-31T00:00",
+  "tab": "us",
+  "view": "trend",
+  "symbol": "T259",
+  "name": "T259 Inc",
+  "side": "Long",
+  "setup": "MO",
+  "score": 97,
+  "tf": "1d",
+  "signal_ts": "2026-12-31T00:00:00Z",
+  "entry_after": "2026-12-31T06:45:00Z",
+  "planned_entry": 272.1279,
+  "stop": 228.8097,
+  "target": null,
+  "status": "pending",
+  "max_days": 365,
+  "info": {
+   "parts": {
+    "momentum": 97.5,
+    "vol_ratio": 2.11
+   },
+   "reasons": [
+    "new 20-day high, 3.3% below the 1-year high",
+    "3 to 6-month strength: top 3% of the scanned stocks",
+    "price change: 1 month +14%, 3 months +21%, 6 months +77%",
+    "sector strength rank 50/100",
+    "signal 2 sessions ago, price still near it"
+   ],
+   "warns": [],
+   "trend": "up",
+   "yahoo": "T259",
+   "sector": "Health Care",
+   "risk_pct": 15.92,
+   "rr": null,
+   "trail_atr": 6.0
+  }
+ },
+ {
+  "id": 29,
+  "done": false,
+  "key": "us|trend|T123|Long|MO|2026-12-31T00:00",
+  "tab": "us",
+  "view": "trend",
+  "symbol": "T123",
+  "name": "T123 Inc",
+  "side": "Long",
+  "setup": "MO",
+  "score": 97,
+  "tf": "1d",
+  "signal_ts": "2026-12-31T00:00:00Z",
+  "entry_after": "2026-12-31T06:45:00Z",
+  "planned_entry": 246.9838,
+  "stop": 207.6054,
+  "target": null,
+  "status": "pending",
+  "max_days": 365,
+  "info": {
+   "parts": {
+    "momentum": 96.8,
+    "vol_ratio": 1.17
+   },
+   "reasons": [
+    "new 20-day high, 0.7% below the 1-year high",
+    "3 to 6-month strength: top 3% of the scanned stocks",
+    "price change: 1 month +18%, 3 months +40%, 6 months +51%",
+    "sector strength rank 50/100",
+    "signal 2 sessions ago, price still near it"
+   ],
+   "warns": [
+    "RSI 75: stretched"
+   ],
+   "trend": "up",
+   "yahoo": "T123",
+   "sector": "Health Care",
+   "risk_pct": 15.94,
+   "rr": null,
+   "trail_atr": 6.0
+  }
  }
 ]

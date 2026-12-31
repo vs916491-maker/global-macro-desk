@@ -108,7 +108,7 @@ def panel(feats: dict[str, pd.DataFrame], sector: dict[str, str], min_dvol: floa
             "vr": since(g["vr"]), "level": level, "close": c, "atr": g["atr"], "parts": parts}
 
 
-def ideas(data: dict[str, pd.DataFrame], meta: dict[str, dict], spy_ok: bool = True) -> list[dict]:
+def ideas(data: dict[str, pd.DataFrame], meta: dict[str, dict]) -> list[dict]:
     """Today's ideas, best score first."""
     feats = {s: features(df) for s, df in data.items() if len(df) >= 220 and df.Close.iloc[-1] >= C.US_MIN_PRICE}
     if not feats:
@@ -139,8 +139,6 @@ def ideas(data: dict[str, pd.DataFrame], meta: dict[str, dict], spy_ok: bool = T
         why.append(f"sector strength rank {p['sector'].at[t, s] * 100:.0f}/100")
         why.append("signal on the latest candle" if age == 0 else f"signal {age} session{'s' if age > 1 else ''} ago, price still near it")
         warns = []
-        if not spy_ok:
-            warns.append("S&P 500 is below its 200-day average")
         if x.rsi > 75:
             warns.append(f"RSI {x.rsi:.0f}: stretched")
         if x.ext > 5:

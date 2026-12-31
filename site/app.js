@@ -288,7 +288,7 @@ function ideaCard(x, rank, interval, tab) {
       x.trail_atr
         ? h("div", null, h("span", null, "Exit"), h("b", null, "Trailing"), h("span", null, `${x.trail_atr} ATR below the high`))
         : h("div", null, h("span", null, `Target 1:${x.rr}`), h("b", { class: "pos" }, px(x.target)), h("span", null, `exit by ${x.max_days} days`))),
-    h("div", { class: "parts" }, Object.keys(partMax(x)).map((k) => h("div", null, h("span", null, k === "macro" && x.part_max ? "Sector" : PART_LABEL[k]),
+    Object.keys(partMax(x)).length < 2 ? null : h("div", { class: "parts" }, Object.keys(partMax(x)).map((k) => h("div", null, h("span", null, k === "macro" && x.part_max ? "Sector" : PART_LABEL[k]),
       h("span", { class: "bar" }, h("b", { style: `width:${Math.max(0, Math.min(100, ((x.parts || {})[k] || 0) / partMax(x)[k] * 100))}%` })),
       h("em", null, `${Math.round((x.parts || {})[k] || 0)}/${partMax(x)[k]}`)))),
     h("ul", { class: "reasons" }, (x.reasons || []).map((r) => h("li", null, r))),
@@ -729,6 +729,7 @@ async function viewUS(app) {
           stat("New 52w highs / lows", `${b.new_highs} / ${b.new_lows}`),
           stat("Up / down today", `${b.adv} / ${b.dec}`)))),
     section(`Top ${N5} ideas`, `Momentum stocks and early trend starts in one list, best score first (${v ? v.count : 0} stocks qualified). Long only, daily candles. No fixed target: the stop follows the price up.`,
+      v && v.weak_market ? h("p", { class: "banner" }, "The S&P 500 is below its 200-day average. In the backtest, ideas bought in that state made less on average: 4.6% a trade against 7.5%.") : null,
       sameSec ? h("p", { class: "banner" }, `${sameSec[1]} of the ${N5} are in ${sameSec[0]}: they will tend to rise and fall together, so treat them as one bet when you size.`) : null,
       ideasBlock(v, "D", "No stock qualifies on the latest candle. That is normal in a weak market: the rules wait for leaders and fresh trend starts.", "us")),
     section("Stops now", "Earlier Top 5 ideas that are still running, with today's trailing stop. It moves up after each US close and never down.",
@@ -902,7 +903,8 @@ function viewReadme(app) {
       li("Score 0–100 = price strength only. Momentum: rank of the 3 and 6-month move (40% each) plus the 1-month move (20%). Early trend: half the 1-month rank, half how fast the rank improved in a month. The best 5 are shown and logged; both kinds compete."),
       li("Left out: stocks whose average daily range is under 0.7% (usually an agreed takeover, so the price no longer trends)."),
       li("Exit: no target. The stop starts 6 ATR below the close and follows the highest close up at that distance, once a day after the US close; it never moves down. Safety limit 1 year."),
-      li("Backtest __BT__"),
+      li("Backtest (Jan 2018 to Dec 2026, 1,617 trades, after 0.2% costs): holding every open Top 5 idea in equal parts made about 18.5% a year with a worst fall of 25%, against 11.4% and 34% for the S&P 500 and 12 to 14% for random stocks from the same list with the same stop. Settings were chosen on 2018–2021; on 2022–2026 it made 16.7% a year, against 9.0% for the S&P 500."),
+      li("Read that with care: it uses today's index members (past losers are missing, so results look better than they were), only 44% of trades won, the middle trade lost about 2%, and a few very large winners made most of the profit. Early trend ideas on their own did no better than random stocks."),
       li("My trades does not move your stop by itself: copy \"Stops now\" into your trade when it moves.")),
     blk("Trade ideas (Crypto and Commodities)",
       li("Swing: 4-hour candles; target 1:2, exit after 14 days. Positional: daily candles; target 1:3, exit after 90 days."),

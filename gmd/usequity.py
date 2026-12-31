@@ -127,7 +127,7 @@ def analyse(macro: dict, us_fit: float, cached_universe: list[dict] | None) -> t
 
     # ---------------- ideas: one Top 5 list (momentum + early trend, trailing stop; rules in trend5.py)
     spy_ok = float(spy_c.iloc[-1]) > float(spy_c.tail(200).mean())
-    found = trend5.ideas({k: v[0] for k, v in prep.items()}, meta, spy_ok)
+    found = trend5.ideas({k: v[0] for k, v in prep.items()}, meta)
     # price frames for the Track record (swing/positional = ideas logged before the Top 5 list)
     frames = {(v, k): x[0] for k, x in prep.items() for v in (C.T5_VIEW, "swing", "positional")}
     leaders = []
@@ -143,7 +143,7 @@ def analyse(macro: dict, us_fit: float, cached_universe: list[dict] | None) -> t
            "asof": spy.index[-1].strftime("%Y-%m-%d"),
            "trend": trend, "sentiment": {"score": senti, "label": label, "parts": parts}, "breadth": breadth,
            "sectors": sectors, "fit": round(us_fit), "universe": len(meta), "scanned": len(prep),
-           "views": {C.T5_VIEW: {"ideas": found[:C.T5_N], "count": len(found)}},
+           "views": {C.T5_VIEW: {"ideas": found[:C.T5_N], "count": len(found), "weak_market": not spy_ok}},
            "leaders": leaders[:25]}
     return doc, frames, uni
 
