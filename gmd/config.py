@@ -119,7 +119,6 @@ US_SECTORS = {"XLK": "Technology", "XLF": "Financials", "XLE": "Energy", "XLV": 
 US_STYLE = {"QQQ": "Nasdaq 100 (growth)", "IWM": "Small caps", "RSP": "Equal-weight S&P", "DIA": "Dow 30"}
 US_MIN_PRICE = 10
 US_MIN_DOLLAR_VOL = 50e6    # 20-day average $ volume
-US_TOP_N = 10
 US_W = {"spx": 20, "ndx": 10, "b50": 15, "b200": 10, "nhnl": 10, "vix": 15, "credit": 10, "news": 10}
 US_FALLBACK = ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "AVGO", "TSLA", "BRK-B", "JPM", "LLY", "V",
                "UNH", "XOM", "MA", "COST", "HD", "PG", "JNJ", "NFLX", "ABBV", "BAC", "CRM", "ORCL", "AMD",
@@ -131,6 +130,7 @@ US_FALLBACK = ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "AVGO", "TSLA", 
 T5_N = 5
 T5_VIEW = "trend"
 T5_W = {"momentum": 35, "trend": 20, "setup": 15, "volume": 15, "macro": 15}   # macro = sector strength here
+T5_LONG_RS = False           # True = add 12-month strength to the 3/6-month rank
 T5_MO_RS = 0.80              # momentum: relative strength in the top 20%
 T5_NEAR_HIGH = 0.10          # momentum: within 10% of the 1-year high
 T5_ET_RS1 = 0.70             # early trend: 1-month strength in the top 30%

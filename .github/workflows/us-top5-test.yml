@@ -21,7 +21,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Backtest
-        run: python tests/us_top5_backtest.py --old 2>&1 | tee backtest.log
+        run: python tests/us_top5_backtest.py --grid 2>&1 | tee backtest.log
       - name: Save results to branch us-top5-test-out
         if: always()
         run: |

@@ -75,6 +75,22 @@ def curve(tr, close, slots):
     return pd.Series(ex, index=close.index), used
 
 
+def basket(tr, close):
+    """Every open trade held in equal weight each day (no slot limit, so no luck of the order). Net of costs."""
+    ret = close.pct_change(fill_method=None).to_numpy(); cl = close.to_numpy()
+    tot, cnt = np.zeros(len(close)), np.zeros(len(close))
+    loc = {s: n for n, s in enumerate(close.columns)}
+    for r in tr.itertuples():
+        a, b, m = r.i + 1, r.j, loc[r.sym]
+        x = np.nan_to_num(ret[a:b + 1, m].copy())
+        x[0] = (cl[a, m] if b > a else r.exit) / r.entry - 1
+        if b > a:
+            x[-1] = r.exit / cl[b - 1, m] - 1
+        x[0] -= COST / 100
+        tot[a:b + 1] += x; cnt[a:b + 1] += 1
+    return pd.Series(np.where(cnt > 0, tot / np.maximum(cnt, 1), 0), index=close.index), cnt
+
+
 def perf(r):
     if len(r) < 30:
         return {}
@@ -116,6 +132,89 @@ def old_one(a):
     return out
 
 
+def grid(L):
+    """Round 2: score weights x strength lookback x stop distance. Choose on "to21", check on "from22"."""
+    A, ix, cols, close, bull = L["A"], L["ix"], L["cols"], L["close"], L["bull"]
+    atr, spc, start, meta, feats = L["atr"], L["spc"], L["start"], L["meta"], L["feats"]
+    sec = np.array([meta[s].get("sector") or "?" for s in cols])
+    paths = {}
+
+    def trade(i, m, k):
+        if (i, m, k) not in paths:
+            paths[(i, m, k)] = walk_trail(A["Open"][:, m], A["High"][:, m], A["Low"][:, m], A["Close"][:, m], atr[:, m], i, k)
+        return paths[(i, m, k)]
+
+    def go(name, P, k, only=None, cap=None, rand=None, n=5):
+        S, K, ok = P["score"].to_numpy(), P["kind"].to_numpy(), P["rs"].notna().to_numpy()
+        rg = np.random.default_rng(rand) if rand is not None else None
+        busy, rows = {}, []
+        for i in range(start, len(ix) - 1):
+            idx = np.where(~np.isnan(S[i]))[0]
+            if only is not None:
+                idx = idx[K[i][idx] == only]
+            idx = idx[np.argsort(-S[i][idx])]
+            if cap:
+                c, kp = {}, []
+                for m in idx:
+                    c[sec[m]] = c.get(sec[m], 0) + 1
+                    if c[sec[m]] <= cap:
+                        kp.append(m)
+                idx = np.array(kp, int)
+            idx = idx[:n]
+            if rg is not None:
+                good = np.where(ok[i] & np.isfinite(atr[i]) & np.isfinite(A["Close"][i]))[0]
+                idx = rg.choice(good, size=min(n, len(good)), replace=False)
+            for rk, m in enumerate(idx):
+                if busy.get(m, -1) >= i:
+                    continue
+                t = trade(i, m, k)
+                if t is None:
+                    continue
+                j, x, s0 = t
+                e = A["Open"][i + 1, m]
+                busy[m] = j
+                rows.append({"i": i, "j": j, "date": ix[i], "sym": cols[m], "rank": rk, "entry": e, "exit": x, "kind": "ET" if K[i][m] else "MO",
+                             "net": (x / e - 1) * 100 - COST, "r": (x / e - 1) / max(.003, (e - s0) / e), "days": (ix[j] - ix[i]).days,
+                             "spy": (spc[j] / spc[i] - 1) * 100})
+        t = pd.DataFrame(rows)
+        b, cnt = basket(t, close)
+        b = b.iloc[start:]
+        s = stats(t)
+        ten = perf(curve(t, close, 10)[0].iloc[start:])
+        o = {"n": s["n"], "win": s["win%"], "avg": s["avg%"], "med": s["median%"], "PF": s["PF"], "days": s["days"], "worst": round(t.net.min()),
+             "avg21": round(t[t.date < SPLIT].net.mean(), 2), "avg22": round(t[t.date >= SPLIT].net.mean(), 2),
+             "no_top10_avg": round(t.net.sort_values().iloc[:-10].mean(), 2),
+             "basket": perf(b), "to21": perf(b[b.index < SPLIT]), "from22": perf(b[b.index >= SPLIT]), "open": round(cnt[start:].mean()), "ten_slots": ten}
+        OUT[name] = o
+        print(f"{name:44s}", json.dumps(o, default=float))
+        return t
+
+    secs = {s: m.get("sector") for s, m in meta.items()}
+    WS = {"W0": C.T5_W, "W60": {"momentum": 60, "trend": 10, "setup": 10, "volume": 10, "macro": 10},
+          "W100": {"momentum": 100, "trend": 0, "setup": 0, "volume": 0, "macro": 0}}
+    panels = {(w, lr): trend5.panel(feats, secs, weights=WS[w], long_rs=lr) for w in WS for lr in (False, True)}
+    for k in (4.0, 6.0, 8.0):
+        for sd in (1, 2, 3, 4, 5):
+            go(f"RANDOM k{k:.0f} #{sd}", panels[("W0", False)], k, rand=sd)
+        for (w, lr), P in panels.items():
+            go(f"{w} {'3/6+12m' if lr else '3/6m'} k{k:.0f}", P, k)
+    for (w, lr) in (("W0", False), ("W60", False), ("W60", True)):
+        P = panels[(w, lr)]
+        nm = f"{w} {'3/6+12m' if lr else '3/6m'} k6"
+        go(nm + " momentum only", P, 6.0, only=False)
+        go(nm + " early only", P, 6.0, only=True)
+        t = go(nm + " max 2 per sector", P, 6.0, cap=2)
+        print(t.groupby("kind").net.agg(["count", "mean", "median"]).round(2).to_string())
+        print(t.groupby(t.date.dt.year).net.agg(["count", "mean"]).round(2).T.to_string())
+    for nm, s in (("SPY", pd.Series(spc, index=ix)), ("RSP", L["rsp"].Close.reindex(ix))):
+        r = s.pct_change(fill_method=None).fillna(0).iloc[start:]
+        print(nm, perf(r), perf(r[r.index < SPLIT]), perf(r[r.index >= SPLIT]))
+    r = close.pct_change(fill_method=None).where(L["p"]["rs"].shift(1).notna()).mean(axis=1).fillna(0).iloc[start:]
+    print("ALL STOCKS HELD", perf(r), perf(r[r.index < SPLIT]), perf(r[r.index >= SPLIT]))
+    Path("out").mkdir(exist_ok=True)
+    Path("out/us_top5_grid.json").write_text(json.dumps(OUT, indent=1, default=float))
+
+
 def main():
     uni = sources.us_universe()
     meta = {u["symbol"]: u for u in uni}
@@ -136,6 +235,9 @@ def main():
     start = 260
     OUT["signals"] = {"days": len(ix) - start, "median ideas a day": float(np.median(n_day[start:])),
                       "days with 5+": round(100 * float((n_day[start:] >= 5).mean())), "days with 0": round(100 * float((n_day[start:] == 0).mean()))}
+
+    if "--grid" in sys.argv:
+        return grid(locals())
 
     def run(k=4.0, only=None, mkt=False, top=5, rand=None, min_score=0):
         busy, rows = {}, []

@@ -30,6 +30,7 @@ def features(df: pd.DataFrame) -> pd.DataFrame:
     f = pd.DataFrame(index=d.index)
     f["close"], f["atr"], f["rsi"], f["adx"] = c, d.atr, d.rsi, d.adx
     f["e20"], f["e50"], f["e200"] = d.e20, d.e50, d.e200
+    f["r12"] = c.shift(21) / c.shift(252) - 1        # 12-month move without the last month
     f["r21"], f["r63"], f["r126"] = c / c.shift(21) - 1, c / c.shift(63) - 1, c / c.shift(126) - 1
     hi252 = d.High.rolling(252, min_periods=200).max()
     f["from_high"] = c / hi252 - 1
@@ -58,13 +59,18 @@ def _wide(feats: dict, col: str) -> pd.DataFrame:
     return pd.DataFrame({s: f[col] for s, f in feats.items()})
 
 
-def panel(feats: dict[str, pd.DataFrame], sector: dict[str, str], min_dvol: float = None) -> dict[str, pd.DataFrame]:
+def panel(feats: dict[str, pd.DataFrame], sector: dict[str, str], min_dvol: float = None,
+          weights: dict = None, long_rs: bool = None) -> dict[str, pd.DataFrame]:
     """Dates x stocks tables: `score` (NaN = no idea that day), `kind`, `age` and the parts."""
-    W = C.T5_W
-    g = {k: _wide(feats, k) for k in ("close", "atr", "adx", "r21", "r63", "r126", "dvol", "vr", "clv", "cmf", "ext",
+    W = weights or C.T5_W
+    long_rs = C.T5_LONG_RS if long_rs is None else long_rs
+    g = {k: _wide(feats, k) for k in ("close", "atr", "adx", "r21", "r63", "r126", "r12", "dvol", "vr", "clv", "cmf", "ext",
                                       "mo", "et", "hh20", "hh50", "trend_pts")}
     ok = (g["dvol"] >= (C.US_MIN_DOLLAR_VOL if min_dvol is None else min_dvol)) & g["r126"].notna()
     rs = (0.2 * g["r21"] + 0.4 * g["r63"] + 0.4 * g["r126"]).where(ok).rank(axis=1, pct=True)
+    if long_rs:      # half 3/6-month, half 12-month strength (stocks with a shorter history: 3/6-month only)
+        r12 = g["r12"].where(ok).rank(axis=1, pct=True)
+        rs = (0.5 * rs + 0.5 * r12.fillna(rs)).rank(axis=1, pct=True)
     rs1 = g["r21"].where(ok).rank(axis=1, pct=True)
     gain = (rs - rs.shift(21)).clip(0, 0.4) / 0.4
     sec = pd.Series({s: sector.get(s) or "?" for s in rs.columns})
