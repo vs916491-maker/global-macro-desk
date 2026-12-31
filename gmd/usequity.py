@@ -9,7 +9,7 @@ import pandas as pd
 
 from . import config as C
 from . import macro as M
-from . import sources, ta, trend5
+from . import sources, ta, trend5, usflow
 
 
 def analyse(macro: dict, us_fit: float, cached_universe: list[dict] | None) -> tuple[dict, dict, list[dict]]:
@@ -18,7 +18,7 @@ def analyse(macro: dict, us_fit: float, cached_universe: list[dict] | None) -> t
         uni = cached_universe if cached_universe and len(cached_universe) >= 300 else \
             uni or [{"symbol": s, "name": s, "sector": "", "index": "fallback"} for s in C.US_FALLBACK]
     meta = {u["symbol"]: u for u in uni}
-    etfs = ["SPY", *C.US_SECTORS, *C.US_STYLE]
+    etfs = ["SPY", *C.US_SECTORS, *C.US_STYLE, *C.US_THEMES]
     data = sources.yahoo_many(list(meta) + etfs, "1d", "2y", workers=10)
     data = {k: ta.complete_daily(v, "us") for k, v in data.items()}
     spy = data.get("SPY")
@@ -60,32 +60,9 @@ def analyse(macro: dict, us_fit: float, cached_universe: list[dict] | None) -> t
                "sectors": {k: round(100 * v[0] / v[1]) for k, v in sec_b.items() if v[1] >= 5 and k}}
 
     # ---------------- sector & style money flow
-    spy_r = {d: ta.ret(spy_c, d) for d in (7, 30, 91)}
-    sectors = []
-    for etf, name in {**C.US_SECTORS, **C.US_STYLE}.items():
-        df = data.get(etf)
-        if df is None or len(df) < 80:
-            continue
-        r = {d: ta.ret(df.Close, d) for d in (7, 30, 91)}
-        rr = ta.rrg(df.Close, spy_c)
-        cm = ta.cmf(df, 20)
-        sectors.append({"etf": etf, "name": name, "style": etf in C.US_STYLE, "w1": r[7], "m1": r[30], "m3": r[91],
-                        "rs1m": None if r[30] is None else round(r[30] - (spy_r[30] or 0), 2),
-                        "rs3m": None if r[91] is None else round(r[91] - (spy_r[91] or 0), 2),
-                        "cmf": None if cm is None else round(cm, 3), "obv": ta.obv_slope(df, 20),
-                        "rrg": rr, "breadth50": breadth["sectors"].get(name)})
-    sec_only = [s for s in sectors if not s["style"]]
-    rk = pd.Series({s["etf"]: (s["rs1m"] or 0) + 0.5 * (s["rs3m"] or 0) for s in sec_only}).rank(pct=True).to_dict() if sec_only else {}
-    QV = {"Leading": 1, "Improving": 0.65, "Weakening": 0.35, "Lagging": 0}
-    for s in sectors:
-        q = QV.get((s["rrg"] or {}).get("quadrant"), 0.5)
-        cmq = 0.5 if s["cmf"] is None else max(0, min(1, 0.5 + s["cmf"] * 3))
-        s["flow_score"] = round(100 * (0.4 * rk.get(s["etf"], 0.5) + 0.3 * cmq + 0.3 * q))
-        s["flow"] = "Inflow" if s["flow_score"] >= 60 else "Outflow" if s["flow_score"] < 40 else "Neutral"
-        for k in ("w1", "m1", "m3", "obv"):
-            s[k] = None if s[k] is None else round(s[k], 2)
-    sectors.sort(key=lambda s: (s["style"], -s["flow_score"]))
-    sec_score = {s["name"]: s["flow_score"] for s in sec_only}
+    sectors = [{**r, "style": False, "breadth50": breadth["sectors"].get(r["name"])} for r in usflow.with_change(C.US_SECTORS, data, spy_c)] \
+        + [{**r, "style": True} for r in usflow.with_change(C.US_STYLE, data, spy_c)]
+    themes = usflow.themes(data, spy_c)
 
     # ---------------- index trend + sentiment
     def idx_trend(df):
@@ -142,7 +119,7 @@ def analyse(macro: dict, us_fit: float, cached_universe: list[dict] | None) -> t
     doc = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "asof": spy.index[-1].strftime("%Y-%m-%d"),
            "trend": trend, "sentiment": {"score": senti, "label": label, "parts": parts}, "breadth": breadth,
-           "v": C.US_DOC_V, "sectors": sectors, "fit": round(us_fit), "universe": len(meta), "scanned": len(prep),
+           "v": C.US_DOC_V, "sectors": sectors, "themes": themes, "fit": round(us_fit), "universe": len(meta), "scanned": len(prep),
            "views": {C.T5_VIEW: {"ideas": found[:C.T5_N], "count": len(found), "weak_market": not spy_ok}},
            "leaders": leaders[:25]}
     return doc, frames, uni

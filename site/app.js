@@ -689,6 +689,31 @@ function longTermSection(lt, notes) {
     h("div", { class: "lt-grid" }, themes));
 }
 
+// Money flow labels: price and volume must agree before it is called "Money in" (gmd/usflow.py)
+const FLOW_CLS = { "Money in": "pos", "Early buying": "early", "Price only": "warn", "Money out": "neg" };
+const moneyTag = (f) => h("span", { class: `tag ${FLOW_CLS[f] || "muted"}` }, f || "–");
+const chgTag = (c) => (isNum(c) ? h("span", { class: sign(c) }, c > 0 ? `▲ ${c}` : c < 0 ? `▼ ${-c}` : "0") : "–");
+function themeSection(d, secCols) {
+  const all = d.themes || [];
+  if (!all.length) return null;
+  const leaders = (r) => ((r.stocks || []).length ? r.stocks.map((x, i) => [i ? ", " : "", x.s, " ", h("span", { class: sign(x.m1) }, pct(x.m1, 0))]).flat() : ["–"]);
+  const pick = (want, asc) => all.filter((r) => want.includes(r.flow)).sort((a, b) => (asc ? 1 : -1) * (a.flow_score - b.flow_score)).slice(0, 6);
+  const list = (title, cls, rows, none) => h("div", { class: `panel flow-col ${cls}` }, h("h3", null, title),
+    rows.length ? h("ul", null, rows.map((r) => h("li", null,
+      h("div", { class: "flow-top" }, h("strong", null, r.name), moneyTag(r.flow), h("span", { class: "flow-sc" }, r.flow_score, " ", chgTag(r.chg5))),
+      h("div", { class: "meta" }, `${r.etf} ${pct(r.m1)} in 1 month, ${pct(r.rs1m)} vs S&P 500`),
+      (r.stocks || []).length ? h("div", { class: "meta" }, "Leading: ", leaders(r)) : null))) : h("p", { class: "empty" }, none));
+  const cols = secCols.filter((c) => c.k !== "breadth50").map((c) => (c.k === "name" ? { ...c, label: "Theme", fmt: (r) => h("span", { class: "name" }, r.name, " ", chartBtn(r.etf, "D"), h("small", null, `${r.etf} · ${r.family}`)) } : c));
+  cols.push({ k: "up", label: "Stocks up 1m", sort: (r) => (r.n ? r.up / r.n : null), fmt: (r) => (r.n ? `${r.up} of ${r.n}` : "–") },
+    { k: "lead", label: "Leading stocks (1 m)", l: true, nosort: true, fmt: (r) => h("span", null, leaders(r)) });
+  return section("Where money is moving", "31 themes, each measured on a traded ETF. The number is the flow score (0–100); the arrow is its change in 1 week.",
+    h("div", { class: "grid2" },
+      list("Money coming in", "in", pick(["Money in", "Early buying"]), "No theme has both rising strength and buying volume now."),
+      list("Money leaving", "out", pick(["Money out"], true), "No theme shows clear selling now.")),
+    h("p", { class: "note" }, "Money in = strong and bought on volume. Early buying = volume is coming in before the price is strong. Price only = strong price but volume does not confirm. Money out = weak and sold."),
+    h("details", { class: "run", open: true }, h("summary", null, `All ${all.length} themes`), panel(table("themes", cols, all))));
+}
+
 // ------------------------------------------------------------------ tab: US equity
 async function viewUS(app) {
   const d = await doc("gm_us");
@@ -707,7 +732,8 @@ async function viewUS(app) {
   const secCols = [
     { k: "name", label: "Sector", l: true, fmt: (r) => h("span", { class: "name" }, r.name, h("small", null, r.etf)) },
     { k: "flow_score", label: "Flow score", fmt: (r) => meterBar(r.flow_score) },
-    { k: "flow", label: "Money", fmt: (r) => h("span", { class: `tag ${r.flow === "Inflow" ? "pos" : r.flow === "Outflow" ? "neg" : "muted"}` }, r.flow) },
+{ k: "chg5", label: "vs 1 week ago", fmt: (r) => chgTag(r.chg5) },
+    { k: "flow", label: "Money", fmt: (r) => moneyTag(r.flow) },
     { k: "quad", label: "Rotation", sort: (r) => (r.rrg || {}).ratio, fmt: (r) => (r.rrg ? h("span", { class: `q ${QC[r.rrg.quadrant]}` }, h("i"), r.rrg.quadrant) : "–") },
     { k: "rs1m", label: "vs S&P 1m", fmt: (r) => h("span", { class: sign(r.rs1m) }, pct(r.rs1m)) },
     { k: "rs3m", label: "vs S&P 3m", fmt: (r) => h("span", { class: sign(r.rs3m) }, pct(r.rs3m)) },
@@ -745,6 +771,7 @@ async function viewUS(app) {
         { k: "stop_now", label: "Stop now", sort: (r) => +((r.info || {}).stop_now || r.stop), fmt: (r) => px(+((r.info || {}).stop_now || r.stop)) },
       ], running, { sort: { k: "last_pct", dir: "desc" } })) : h("p", { class: "empty" }, "None yet. Ideas appear here from the day after they are logged.")),
     longTermSection(d.longterm, ltNotes),
+    themeSection(d, secCols),
     section("Sector money flow", "Rotation vs the S&P 500 (RRG-style): Leading → Weakening → Lagging → Improving. Flow score = 40% relative strength + 30% Chaikin money flow + 30% rotation.",
       panel(table("sectors", secCols, (d.sectors || []).filter((x) => !x.style)))),
     section("Style flow", "Growth, small caps, equal-weight and Dow vs the S&P 500", panel(table("style", secCols.map((c) => (c.k === "name" ? { ...c, label: "Style" } : c)).filter((c) => c.k !== "breadth50"), (d.sectors || []).filter((x) => x.style)))),
@@ -935,7 +962,9 @@ function viewReadme(app) {
     blk("US equity scores",
       li("Trend score per index (S&P 500 via SPY, Nasdaq 100 via QQQ, Russell 2000 via IWM): 50 + 30 × trend points + 10 for the 3-month move + 10 for distance from the 1-year high."),
       li("Sentiment 0–100: S&P trend 20, Nasdaq trend 10, % of stocks above the 50-day 15 and 200-day 10, new highs vs lows 10, VIX 15, credit spreads 10, US news 10. Below 20 extreme fear … above 80 extreme greed."),
-      li("Sector flow score: 40% relative strength vs the S&P (1m + half of 3m), 30% Chaikin money flow (20 days), 30% rotation quadrant (Leading 1, Improving 0.65, Weakening 0.35, Lagging 0). 60+ inflow, below 40 outflow."),
+      li("Flow score (sectors, styles and themes): 40% relative strength vs the S&P (1m + half of 3m, ranked inside its own table), 30% Chaikin money flow (20 days), 30% rotation quadrant (Leading 1, Improving 0.65, Weakening 0.35, Lagging 0). \"vs 1 week ago\" = change over 5 sessions."),
+      li("Money labels (changed 31 Dec 2026): Money in = score 55+ and money flow +0.05 or more. Early buying = money flow +0.05 or more and ahead of the S&P over 1 month, but score still below 55. Price only = score 55+ with negative money flow. Money out = score below 40 with negative money flow. Before, the label used the score alone and could say inflow while volume showed selling."),
+      li("Themes are measured on one ETF each; some overlap (chips are in several). Money flow is worked out from price and volume, it is not actual fund deposits. Leading stocks = best 1-month moves among the theme's stocks that are in our scan. Untested as a trading signal; it does not change any idea score."),
       li("Earnings dates are not checked: look before you enter.")),
     blk("US long-term ideas",
       li("Only S&P 500 and Nasdaq 100 companies worth $50 billion or more that are profitable. Company figures from TradingView, refreshed with the daily US scan. Untested starting weights: no backtest, and not logged in the Track record."),

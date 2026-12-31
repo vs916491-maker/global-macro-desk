@@ -117,6 +117,42 @@ US_SECTORS = {"XLK": "Technology", "XLF": "Financials", "XLE": "Energy", "XLV": 
               "XLY": "Consumer Discretionary", "XLP": "Consumer Staples", "XLI": "Industrials",
               "XLB": "Materials", "XLU": "Utilities", "XLRE": "Real Estate", "XLC": "Communication Services"}
 US_STYLE = {"QQQ": "Nasdaq 100 (growth)", "IWM": "Small caps", "RSP": "Equal-weight S&P", "DIA": "Dow 30"}
+# Money flow by theme (his request, 31 Dec 2026): ETF -> (theme, family, stocks looked at for "leading stocks").
+# The flow is measured on the ETF; only stocks in the daily scan can be shown as leaders.
+US_THEMES = {
+    "SMH": ("Semiconductors", "Technology", ["NVDA", "AVGO", "AMD", "MU", "AMAT", "LRCX", "KLAC", "TXN", "ADI", "QCOM", "INTC", "MRVL", "MPWR", "ON", "TER"]),
+    "IGV": ("Software", "Technology", ["MSFT", "ORCL", "CRM", "NOW", "ADBE", "INTU", "PLTR", "SNPS", "CDNS", "WDAY", "ADSK", "DDOG"]),
+    "CIBR": ("Cybersecurity", "Technology", ["PANW", "FTNT", "CRWD", "OKTA", "ZS", "GEN"]),
+    "SKYY": ("Cloud computing", "Technology", ["AMZN", "GOOGL", "MSFT", "ORCL", "ANET", "AKAM", "DELL", "HPE", "NTAP"]),
+    "BOTZ": ("Robotics and AI", "Technology", ["NVDA", "ISRG", "ROK", "TER", "EMR", "CGNX"]),
+    "QTUM": ("Quantum computing", "Technology", ["IBM", "HON", "GOOGL", "NVDA", "AMD"]),
+    "XLC": ("Media and internet", "Technology", ["META", "GOOGL", "NFLX", "DIS", "TTWO", "EA", "WBD", "LYV"]),
+    "BLOK": ("Blockchain and crypto stocks", "Financials", ["COIN", "HOOD", "XYZ", "CME", "IBKR"]),
+    "KRE": ("Regional banks", "Financials", ["TFC", "PNC", "USB", "FITB", "HBAN", "RF", "CFG", "KEY", "MTB"]),
+    "KBWB": ("Large banks", "Financials", ["JPM", "BAC", "WFC", "C", "GS", "MS"]),
+    "KIE": ("Insurance", "Financials", ["PGR", "TRV", "CB", "ALL", "AIG", "MET", "PRU", "HIG"]),
+    "XOP": ("Oil and gas producers", "Energy and power", ["XOM", "CVX", "COP", "EOG", "OXY", "DVN", "FANG", "EQT", "APA"]),
+    "OIH": ("Oil services", "Energy and power", ["SLB", "HAL", "BKR"]),
+    "URA": ("Uranium and nuclear", "Energy and power", ["CEG", "VST", "BWXT"]),
+    "GRID": ("Power grid equipment", "Energy and power", ["ETN", "GEV", "PWR", "HUBB", "EMR"]),
+    "TAN": ("Solar", "Energy and power", ["FSLR", "ENPH"]),
+    "GDX": ("Gold miners", "Metals", ["NEM"]),
+    "SIL": ("Silver miners", "Metals", []),
+    "COPX": ("Copper miners", "Metals", ["FCX"]),
+    "SLX": ("Steel", "Metals", ["NUE", "STLD"]),
+    "REMX": ("Rare earths and lithium", "Metals", ["ALB"]),
+    "ITA": ("Defence and aerospace", "Industry", ["GE", "RTX", "LMT", "NOC", "GD", "BA", "HWM", "LHX", "TDG", "AXON"]),
+    "PAVE": ("US infrastructure", "Industry", ["CAT", "DE", "URI", "PWR", "VMC", "MLM", "ETN", "TT"]),
+    "IYT": ("Transport", "Industry", ["UBER", "UNP", "UPS", "FDX", "CSX", "NSC", "ODFL"]),
+    "JETS": ("Airlines", "Industry", ["DAL", "UAL", "LUV"]),
+    "XBI": ("Biotech", "Healthcare", ["VRTX", "REGN", "GILD", "AMGN", "BIIB", "MRNA", "INCY"]),
+    "IHI": ("Medical devices", "Healthcare", ["ISRG", "ABT", "MDT", "SYK", "BSX", "EW", "DXCM"]),
+    "PPH": ("Large drug makers", "Healthcare", ["LLY", "JNJ", "MRK", "ABBV", "PFE", "BMY", "MCK", "COR"]),
+    "XRT": ("Retail", "Consumer", ["AMZN", "WMT", "COST", "TGT", "ROST", "TJX", "BBY", "ULTA"]),
+    "ITB": ("Home builders", "Consumer", ["DHI", "LEN", "PHM", "NVR", "HD", "LOW", "SHW"]),
+    "PEJ": ("Travel and leisure", "Consumer", ["BKNG", "MAR", "HLT", "RCL", "CCL", "ABNB", "EXPE"]),
+}
+FLOW_IN, FLOW_OUT, FLOW_CMF = 55, 40, 0.05   # money labels, see gmd/usflow.py
 US_MIN_PRICE = 10
 US_MIN_DOLLAR_VOL = 50e6    # 20-day average $ volume
 US_W = {"spx": 20, "ndx": 10, "b50": 15, "b200": 10, "nhnl": 10, "vix": 15, "credit": 10, "news": 10}
@@ -142,7 +178,7 @@ US_GROUPS = {
     "Power for data centres": ["CEG", "VST", "NRG"],
     "Power equipment": ["GEV", "ETN", "HUBB", "PWR"],
 }
-US_DOC_V = 2                 # raise when gm_us gets new fields: the next scan then runs even if one ran recently
+US_DOC_V = 3                 # raise when gm_us gets new fields: the next scan then runs even if one ran recently
 US_GROUP_MIN = 3             # show the group's average move only when it has this many scanned stocks
 
 # US Top 5 (his choices, 31 Dec 2026): momentum + early trend in one list, best 5 by score, trailing stop.

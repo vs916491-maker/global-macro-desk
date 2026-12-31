@@ -606,3 +606,16 @@ td.name .chart-btn { margin: 0 4px; padding: 1px 6px; font-size: 11.5px; vertica
 .an-points li { margin: 0 0 9px; }
 .an-points .meta, .an-points .meta a { font-size: 12px; color: var(--muted); }
 .idea .meta .idea-group { color: var(--ink); font-weight: 700; font-size: 14px; }
+
+/* US money flow by theme */
+.tag.early { color: var(--q-improving); border-color: var(--q-improving); }
+.tag.warn { color: var(--ink-2); border-color: var(--q-weakening); }
+.flow-col { min-width: 0; border-top: 4px solid var(--axis); }
+.flow-col.in { border-top-color: var(--q-leading); } .flow-col.out { border-top-color: var(--q-lagging); }
+.flow-col h3 { margin: 0 0 4px; font-size: 16px; }
+.flow-col ul { list-style: none; margin: 0; padding: 0; }
+.flow-col li { padding: 8px 0; border-top: 1px solid var(--grid); }
+.flow-col li:first-child { border-top: 0; }
+.flow-col .meta { font-size: 12.5px; color: var(--ink-2); margin-top: 2px; }
+.flow-top { display: flex; align-items: center; gap: 8px; }
+.flow-top .flow-sc { margin-left: auto; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }

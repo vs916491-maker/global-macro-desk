@@ -67,6 +67,11 @@ Built 22 Nov 2026. Sister sites: F&O Desk (`fno-desk`), Sector Strength, NSE Fun
 - Cards show the specific business group in bold black (his request, 31 Dec 2026): `C.US_GROUPS` hand-picked themes, else GICS sub-industry (`trend5.group_of`); group 1-month average as a reason line. Information only, not in the score.
 - Pinned stocks (average daily range < 0.7%, agreed takeovers, e.g. PTC Dec 2026) are left out. Check: `python tests/us_top5_check.py`.
 
+## US money flow by theme (his request, 31 Dec 2026: "more specific and thematic view of Sector money flow, easy to identify where money is moving")
+- `gmd/usflow.py` scores sectors, styles and 31 theme ETFs (`C.US_THEMES`: ETF, theme, family, stocks) with one formula; doc `gm_us.themes`. Site section "Where money is moving": Money coming in / Money leaving + full table; the sector table stays below.
+- Money label fixed at the same time: price AND volume must agree (Money in / Early buying / Price only / Money out, `label()`); the old label used the score alone and said Inflow on negative CMF. ETF price-volume estimate, not fund deposits; untested; never feeds idea scores.
+- Raise `C.US_DOC_V` when `gm_us` gets new fields, so the next scan is not skipped.
+
 ## Long-term ideas (US equity tab, his request 24 Dec 2026)
 - His choices: balanced score (quality and growth first, then valuation and long-term price trend); large and mega caps ($50B+, S&P 500 + Nasdaq 100); Top 15 (max 3 per sector) plus themes; weekly AI note (text only).
 - `gmd/longterm.py` runs inside the daily US job; figures from TradingView's screener (unofficial; previous list kept and marked stale on failure). Stored in `gm_us.longterm`; AI notes in `gm_longterm_ai` (made by `gmd/ai.py` about weekly). Numbers `LT_*` in `gmd/config.py`, theme lists hand-picked there. Untested; not in the Track record.
